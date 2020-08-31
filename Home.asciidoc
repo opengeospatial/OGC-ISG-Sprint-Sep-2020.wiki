@@ -1,0 +1,5 @@
+== Welcome to the OGC-ISG-Sprint-Sep-2020 wiki
+
+This particular page uses AsciiDoc "Edit mode". Another option would have been "Markdown".
+
+
