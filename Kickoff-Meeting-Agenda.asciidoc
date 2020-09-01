@@ -1,9 +1,7 @@
-== (DRAFT) ISG Sprint Kickoff Agenda
+== ISG Sprint Kickoff Agenda
 === Tuesday, September 1, 2020
 
-(Revised August 31 14:03)
-
-All times EDT = UTC-4.
+(Revised Sep. 1 06:23. All times EDT = UTC-4)
 
 Link to https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
 
