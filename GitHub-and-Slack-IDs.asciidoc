@@ -1,0 +1,38 @@
+# GitHub and Slack IDs
+
+[cols="6,4,2,2",options="header",]
+|===
+|*Organization* |*Name* |*GitHub* |*Slack*
+|CAE |Holly Black |holly-black |
+|  |Jay Freeman |  |
+|Cesium |Sean Lilley |lilleyse |
+|  |Youssef Victor |  |
+|Cognitics |Aaron Brinton |abrinton |
+|  |Kyle Anderson |  |
+|  |Michala Hill |  |
+|Ecere |Jerome St-Louis |  |
+|  |  |  |
+|Helyx |Anneley Hadland  |helyx-amcmillan |
+|  |Dan Bala |  |
+|Hexagon |Emeric Beaufays |  |
+|  |Tom Crauwels |  |
+|InfoDao  |Joshua Rentrope |  |
+|  |  |  |
+|SimBlocks |Jordan Dauble |jdauble |
+|  |Glen Johnson |  |
+|Steinbeis/STT |Volker Coors |volkercoors |
+|  |Harpreet Singh |  |
+|  |Joe |  |
+|  |Martin Storz |  |
+|  |Patrick Würstle |  |
+|Sponsor Team |Crystal Nedik |  |
+|  |Ryan Gauthier |  |
+|  |Tom Myers |  |
+|  |Vaughn Whisker |  |
+|  |Susan Raymie  |  |
+|Khronos |Leonard Daly |DrX3D |
+|OGC  |Scott Serich  |sserich  |serich
+|  |Scott Simmons |  |
+|===
+
+.
