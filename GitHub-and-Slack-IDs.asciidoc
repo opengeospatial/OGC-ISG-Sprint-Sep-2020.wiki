@@ -3,36 +3,36 @@
 [cols="6,4,2,2",options="header",]
 |===
 |*Organization* |*Name* |*GitHub* |*Slack*
-|CAE |Holly Black |holly-black |
+|CAE |Holly Black |holly-black |Holly Black
 |  |Jay Freeman |  |
-|Cesium |Sean Lilley |lilleyse |
-|  |Youssef Victor |  |
-|Cognitics |Aaron Brinton |abrinton |
+|Cesium |Sean Lilley |lilleyse |Sean Lilley
+|  |Youssef Victor |  |Youssef Victor
+|Cognitics |Aaron Brinton |abrinton |Aaron Brinton
 |  |Kyle Anderson |  |
 |  |Michala Hill |  |
 |Ecere |Jerome St-Louis |  |
 |  |  |  |
-|Helyx |Anneley Hadland  |helyx-amcmillan |
+|Helyx |Anneley Hadland |helyx-amcmillan |Anneley Hadland
 |  |Dan Bala |  |
 |Hexagon |Emeric Beaufays |  |
 |  |Tom Crauwels |  |
-|InfoDao  |Joshua Rentrope |  |
+|InfoDao  |Joshua Rentrope |  |Joshua Rentrope
 |  |  |  |
-|SimBlocks |Jordan Dauble |jdauble |
-|  |Glen Johnson |  |
+|SimBlocks |Jordan Dauble |jdauble |Jordan Dauble
+|  |Glen Johnson |  |Glen Johnson
 |Steinbeis/STT |Volker Coors |volkercoors |
 |  |Harpreet Singh |  |
 |  |Joe |  |
 |  |Martin Storz |  |
 |  |Patrick Würstle |  |
-|Sponsor Team |Crystal Nedik |  |
+|Sponsor Team |Crystal Nedik |  |crystal nedik
 |  |Ryan Gauthier |  |
 |  |Tom Myers |  |
 |  |Vaughn Whisker |  |
 |  |Susan Raymie  |  |
-|Khronos |Leonard Daly |DrX3D |
+|Khronos |Leonard Daly |DrX3D |DrXR
 |OGC  |Scott Serich  |sserich  |serich
-|  |Scott Simmons |  |
+|  |Scott Simmons |  |Scott Simmons
 |===
 
 .
