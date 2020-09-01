@@ -3,9 +3,7 @@
 
 ---
 
-Link to Agenda.
-Link to https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Kickoff[Kickoff folder].
-Link to https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
+Links to https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Agenda[Agenda], https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Kickoff[Kickoff folder], and https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
 
 ---
 
