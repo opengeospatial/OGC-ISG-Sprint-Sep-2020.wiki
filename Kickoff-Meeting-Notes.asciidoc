@@ -1,0 +1,13 @@
+=== Kickoff Meeting Notes
+
+==== September 1, 2020
+
+* bullet 1
+** sub-bullet 1
+** sub-bullet 2
+* bullet 2
+* bullet 3
+
+---
+
+.
