@@ -1,0 +1,23 @@
+== Server Links
+
+Participants in the 3D Data Container and Tiles API Pilot work stood up several servers that can be used for the Sprint. Please contact the listed organization if you have any questions.
+
+
+[cols="2,4,8a",options="header",]
+|===
+|*Organization* |*URL*  |*Notes* 
+|Cesium |https://3d.hypotheticalhorse.com | Server
+|Cesium | https://map.hypotheticalhorse.com/ | Client
+|Cognitics |http://cdb.cognitics.net:3000/ | _n/a_
+|Ecere | http://maps.ecere.com/geoapi |/collections/CampPendleton in particular, but only supporting Tiles API approach so far, no 3D Tiles yet 
+|Ecere |https://maps.ecere.com/3DAPI/ |New York City 3D Tiles dataset 
+|Helyx |http://helyxapache2.eastus.azurecontainer.io/ | _n/a_
+|Skymantics |http://13.82.99.186:5050/ | _n/a_
+|Steinbeis |http://steinbeis-3dps.eu:8080/3DContainer/ | _n/a_
+|Steinbeis |http://steinbeis-3dps.eu:8080/3DContainerTile/ | _n/a_
+|Steinbeis |http://steinbeis-3dps.eu/STT3DClient/ |STT 3D Client (based on CesiumJS & ArcGIS for JavaScript)
+|Steinbeis |https://ogc3dc.igd.fraunhofer.de/ |STT 3D Client (by Fraunhofer and GeoRocket)
+|===
+
+Source material from https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki#component-guides[Component Guides]
+
