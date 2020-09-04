@@ -6,6 +6,7 @@
 |CAE |Holly Black |holly-black |Holly Black
 |  |Jay Freeman |  |
 |Cesium |Sean Lilley |lilleyse |Sean Lilley
+|  |Bao Tran |baothientran |Bao Tran
 |  |Youssef Victor |YoussefV |Youssef Victor
 |Cognitics |Aaron Brinton |abrinton |Aaron Brinton
 |  |Kyle Anderson |  |
