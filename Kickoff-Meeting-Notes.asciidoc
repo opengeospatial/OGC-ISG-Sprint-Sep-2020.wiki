@@ -1,15 +1,18 @@
 == ISG Sprint Kickoff Meeting Notes
 === Tuesday, September 1, 2020
 
-https://transcripts.gotomeeting.com/#/s/41f74e4573035414cd7357b4a34a125cbf54daa815a1798028ad1687dff17f78[Link to the GoToMeeting Recording and Transcript].
+.
 
-https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/GitHub-and-Slack-IDs[GitHub and Slack IDs wiki page].
+=== Links
 
----
+*  https://transcripts.gotomeeting.com/#/s/41f74e4573035414cd7357b4a34a125cbf54daa815a1798028ad1687dff17f78[Link to the GoToMeeting Recording and Transcript].
+*  https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
+*  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Agenda[Agenda].
+*  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Kickoff[Kickoff folder].
+*  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/GitHub-and-Slack-IDs[GitHub and Slack IDs wiki page].
+*  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Sprint%20Report[Sprint Report folder].
 
-Links to https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Agenda[Agenda], https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Kickoff[Kickoff folder], https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Sprint%20Report[Sprint Report folder], and https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
-
----
+=== Notes
 
 * Round-Robin Introductions
 ** CAE, Cesium, Cognitics, Ecere, Helyx, Hexagon, InfoDao, SimBlocks, Steinbeis, Sponsor reps, IP Team.
