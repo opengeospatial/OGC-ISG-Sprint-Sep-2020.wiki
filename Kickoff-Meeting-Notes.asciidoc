@@ -22,12 +22,12 @@
 * Sponsor Remarks.
 * Review of Goals, Activities, Deliverables.
 * Resources and Tools.
-** Participants should *use the window of time between Kickoff and Sprint Week to document your intentions*:
+** Participants should *_use the window of time between Kickoff and Sprint Week to document your intentions_*:
 *** What do you intend to do... please identify primary and stretch goals.
 *** Which portions of the draft spec will an implementation be attempted (recall that this is one of your Report inputs).
 *** What particular problems do you intend to address?
 *** Include a draft architecture and/or wiring diagrams so dependencies on other participants can be identified.
-** *Sprint Week Telecon Schedule (mostly starting at 09:30 EDT each day)*.
+** *_Sprint Week Telecon Schedule (mostly starting at 09:30 EDT each day)_*.
 *** Monday Sep. 21, 09:30-11:00 EDT.
 **** Participant presentations of what you created between Kickoff and Sprint Week.
 **** Then later in the week present daily status against your primary and stretch goals.
