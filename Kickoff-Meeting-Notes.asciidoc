@@ -21,6 +21,11 @@
 * Sponsor Remarks.
 * Review of Goals, Activities, Deliverables.
 * Resources and Tools.
+** Sprint Week Telecon Schedule
+*** Monday Sep. 21: 09:30-11:00 EDT (will include Participant presentations of primary, secondary, tertiary goals to status later in the week).
+*** Tuesday-Thursday 09:30 EDT start, duration TBD (depending on how much progress has been made).
+*** Friday Sep. 25 09:30 EDT start for tech team.
+*** Friday Sep. 25 afternoon EDT: TBD ... show-and-tell demo to external marketing/management VIPs.
 * Wrap-Up and Next Steps.
 
 ---
