@@ -11,7 +11,7 @@
 *  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/GitHub-and-Slack-IDs[GitHub and Slack IDs wiki page].
 *  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Sprint%20Report[Sprint Report folder].
 
-=== Notes
+=== Meeting Notes
 
 * Round-Robin Introductions
 ** CAE, Cesium, Cognitics, Ecere, Helyx, Hexagon, InfoDao, SimBlocks, Steinbeis, Sponsor reps, IP Team.
