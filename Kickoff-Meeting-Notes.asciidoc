@@ -42,6 +42,8 @@
 **** ...so the Friday morning team meeting might be very brief.
 *** Friday Sep. 25, afternoon EDT: TBD.
 **** Show-and-tell demo to external marketing/management VIPs.
+* Participant Presentations (starting at about the 1:30 mark of the https://transcripts.gotomeeting.com/#/s/41f74e4573035414cd7357b4a34a125cbf54daa815a1798028ad1687dff17f78[G2M recording]).
+** CAE, Steinbeis, Helyx, Ecere, Cognitics, Cesium, Hexagon, SimBlocks, InfoDao.
 * Wrap-Up and Next Steps.
 
 ---
