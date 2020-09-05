@@ -14,7 +14,8 @@
 === Meeting Notes
 
 * Round-Robin Introductions
-** Participant Primary & Secondary POCs: CAE, Cesium, Cognitics, Ecere, Helyx, Hexagon, InfoDao, SimBlocks, Steinbeis.
+** Participant Primary & Secondary POCs.
+*** CAE, Cesium, Cognitics, Ecere, Helyx, Hexagon, InfoDao, SimBlocks, Steinbeis.
 ** Sponsor reps: Susan, Crystal, Ryan, Tom, Vaughn.
 ** IP Team: Leonard, Scott Serich, Scott Simmons.
 * Policy Framework & Participant Code of Conduct.
