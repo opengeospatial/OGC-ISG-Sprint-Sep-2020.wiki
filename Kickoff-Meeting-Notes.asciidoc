@@ -22,7 +22,7 @@
 * Sponsor Remarks.
 * Review of Goals, Activities, Deliverables.
 * Resources and Tools.
-** Participants should use the window of time between Kickoff and Sprint Week to document your intentions:
+** Participants should *use the window of time between Kickoff and Sprint Week to document your intentions*:
 *** What do you intend to do... please identify primary, secondary, tertiary goals.
 *** Which portions of the draft spec will an implementation be attempted (recall that this is one of your Report inputs).
 *** What particular problems do you intend to address?
