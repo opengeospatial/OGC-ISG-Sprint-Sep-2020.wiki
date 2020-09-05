@@ -30,7 +30,7 @@
 ** *Sprint Week Telecon Schedule (mostly starting at 09:30 EDT each day)*.
 *** Monday Sep. 21: 09:30-11:00 EDT.
 **** Participant presentations of what you created between Kickoff and Sprint Week.
-**** Present daily status against your primary and stretch goals.
+**** Then later in the week present daily status against your primary and stretch goals.
 *** Tuesday-Thursday 09:30 EDT start.
 **** Duration TBD, depending on how much progress has been made (could be as little as 15 minutes).
 *** Friday Sep. 25 09:30 EDT start for tech team.
