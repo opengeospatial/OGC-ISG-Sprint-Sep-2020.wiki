@@ -46,6 +46,8 @@
 *** Friday Sep. 25, afternoon EDT: TBD.
 **** Show-and-tell demo to external marketing/management VIPs.
 * Participant Presentations (starting at about the 1:30:00 mark of the https://transcripts.gotomeeting.com/#/s/41f74e4573035414cd7357b4a34a125cbf54daa815a1798028ad1687dff17f78[G2M recording]).
+** The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Kickoff[Kickoff folder] contains the slide decks.
+** Here's the link to the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki#component-guides[Pilot Component Guides]. Most of these services are still running and can be used in the Sprint.
 ** CAE:
 *** San Diego dataset expertise lives here.
 ** Steinbeis:
@@ -59,7 +61,6 @@
 ** SimBlocks:
 ** InfoDao:
 * Wrap-Up and Next Steps.
-** Here's the link to the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki#component-guides[Pilot Component Guides].
 
 ---
 
