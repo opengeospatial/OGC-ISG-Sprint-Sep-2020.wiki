@@ -44,7 +44,16 @@
 *** Friday Sep. 25, afternoon EDT: TBD.
 **** Show-and-tell demo to external marketing/management VIPs.
 * Participant Presentations (starting at about the 1:30:00 mark of the https://transcripts.gotomeeting.com/#/s/41f74e4573035414cd7357b4a34a125cbf54daa815a1798028ad1687dff17f78[G2M recording]).
-** CAE, Steinbeis, Helyx, Ecere, Cognitics, Cesium, Hexagon, SimBlocks, InfoDao.
+** CAE: 
+** Steinbeis: 
+*** Note: Here's the link to the http://docs.opengeospatial.org/per/19-012r1.html[Testbed-15 Delta Updates (ChangeSets) ER].
+** Helyx: 
+** Ecere: 
+** Cognitics: 
+** Cesium: 
+** Hexagon: 
+** SimBlocks: 
+** InfoDao: 
 * Wrap-Up and Next Steps.
 
 ---
