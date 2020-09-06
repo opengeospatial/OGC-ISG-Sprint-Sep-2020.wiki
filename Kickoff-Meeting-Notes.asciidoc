@@ -9,6 +9,7 @@
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Kickoff[Kickoff folder].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/GitHub-and-Slack-IDs[GitHub and Slack IDs wiki page].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Sprint%20Report[Sprint Report folder].
+* https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki#component-guides[Pilot Component Guides].
 * https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
 ** https://portal.ogc.org/files/?artifact_id=94059#Table4[Deep Link to CFP Table 4 pointing to Pilot Engineering Reports].
 ** https://portal.ogc.org/files/?artifact_id=94059#SprintScenario[Deep Link to CFP Sprint Scenario].
