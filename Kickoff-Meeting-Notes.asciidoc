@@ -48,14 +48,14 @@
 ** CAE: 
 ** Steinbeis: 
 *** Note: The Testbed-15 ChangeSet work is described in the http://docs.opengeospatial.org/per/19-070.html[Images and ChangesSet API ER] and in the http://docs.opengeospatial.org/per/19-012r1.html[Delta Updates ER].
-** Helyx: 
-** Ecere: 
-*** Note: See new https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues/8[Issue #8 Need to settle which version of CDB"].
-** Cognitics: 
-** Cesium: 
-** Hexagon: 
-** SimBlocks: 
-** InfoDao: 
+** Helyx:
+** Ecere:
+*** Note: See new https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues/8[Issue #8 Need to settle which version of CDB].
+** Cognitics:
+** Cesium:
+** Hexagon:
+** SimBlocks:
+** InfoDao:
 * Wrap-Up and Next Steps.
 
 ---
