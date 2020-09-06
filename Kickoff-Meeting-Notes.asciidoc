@@ -26,6 +26,7 @@
 * Sponsor Remarks.
 * Review of Goals, Activities, Deliverables.
 * Resources and Tools.
+** Feel free to update your info in the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/GitHub-and-Slack-IDs[GitHub and Slack IDs].
 ** Participants should *_use the window of time between Kickoff and Sprint Week to document your intentions_*:
 *** What do you intend to do... please identify primary and stretch goals.
 *** Which portions of the draft spec will an implementation be attempted (recall that this is one of your Report inputs).
@@ -49,6 +50,8 @@
 *** Note: The Testbed-15 ChangeSet work is described in the http://docs.opengeospatial.org/per/19-070.html[Images and ChangesSet API ER] and in the http://docs.opengeospatial.org/per/19-012r1.html[Delta Updates ER].
 ** Helyx: 
 ** Ecere: 
+*** Note: There are additional datasets out there, but we'll remain focused on the San Diego 
+*** Note: There are additional datasets out there, but we'll remain focused on the San Diego 
 ** Cognitics: 
 ** Cesium: 
 ** Hexagon: 
