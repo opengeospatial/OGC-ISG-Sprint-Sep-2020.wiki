@@ -12,7 +12,7 @@
 |  |Kyle Anderson |  |
 |  |Michala Hill |  |
 |Ecere |Jerome St-Louis | jerstlouis | Jerome St-Louis
-|  |  |  |
+|  |Patrick Dion  |slothtrop  |
 |Helyx |Anneley Hadland |helyx-amcmillan |Anneley Hadland
 |  |Dan Bala |  |
 |Hexagon |Emeric Beaufays | ebeaufays | Emeric Beaufays
