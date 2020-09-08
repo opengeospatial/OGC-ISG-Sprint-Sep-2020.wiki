@@ -11,6 +11,8 @@
 ** *_Each participant_* should examine the San Diego CDB dataset and earn the checkmark confirming suitability of this dataset for their own purposes.
 * Leonard will create a new wiki page to document narrative scenario summary, an architecture / wiring diagram, and a sequence diagram.
 ** *_Each participant_* should create these three items for their own purposes.
+** Consider using https://plantuml.com/[PlantUML], which is simple but can be interpreted as AsciiDoc.
+** Alternatively, use a more sophisticated tool and upload screen shots.
 * Follow Emeric's pattern: create a sprint report chapter for each participant.
 ** Then later (in the more mature report) cut and paste over to scenario-based chapters (not yet available).
 
