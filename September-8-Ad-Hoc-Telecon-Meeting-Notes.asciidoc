@@ -5,7 +5,8 @@
 ** Portal Event name: "ISG Sprint very brief optional ad hoc status telecon".
 ** Portal Event https://portal.ogc.org/index.php?m=calendar&a=view&&event_id=68361[link].
 ** GoToMeeting https://www4.gotomeeting.com/join/699863837[link].
-* The Kickoff Meeting Notes contain https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Notes#links[many links].
+* Everyone should review the Kickoff Meeting Notes for accuracy.
+** They also contain https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Notes#links[many links].
 * Scott will set up a checklist to confirm suitability of San Diego dataset for each participant.
 ** *_Each participant_* should examine the San Diego CDB dataset and earn the checkmark confirming suitability of this dataset for their own purposes.
 * Leonard will create a new wiki page to document narrative scenario summary, an architecture / wiring diagram, and a sequence diagram.
