@@ -11,7 +11,7 @@
 |Cognitics |Aaron Brinton |abrinton |Aaron Brinton
 |  |Kyle Anderson |  |
 |  |Michala Hill |  |
-|Ecere |Jerome St-Louis |  |
+|Ecere |Jerome St-Louis | jerstlouis | Jerome St-Louis
 |  |  |  |
 |Helyx |Anneley Hadland |helyx-amcmillan |Anneley Hadland
 |  |Dan Bala |  |
