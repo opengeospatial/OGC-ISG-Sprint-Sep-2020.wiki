@@ -21,7 +21,7 @@
 |  |  |  |
 |SimBlocks |Jordan Dauble |jdauble |Jordan Dauble
 |  |Glen Johnson |  |Glen Johnson
-|Steinbeis/STT |Volker Coors |volkercoors |
+|Steinbeis/STT |Volker Coors |volkercoors | Volker Coors
 |  |Harpreet Singh |  |
 |  |Joe |  |
 |  |Martin Storz |  |
