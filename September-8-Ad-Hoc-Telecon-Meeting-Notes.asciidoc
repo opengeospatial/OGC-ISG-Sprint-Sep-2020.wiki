@@ -1,11 +1,16 @@
 === September 8 Ad Hoc Telecon Meeting Notes
 
-* Admin
-** The Kickoff Meeting Notes contain https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Notes#links[many links].
-** In future g2m sessions, please include an organization name in parentheses after your name.
-* Scott set up a checklist to confirm suitability of San Diego data for each participant.
-** .
-* (Leonard will create a new wiki page where each participant can go create a narrative scenario summary, an architecture / wiring diagram, and a sequence diagram.
-* Follow Emeric's pattern: create a sprint report chapter per participant, then later cut and paste over to scenario-based chapters.
+* In future g2m sessions, please include your organization name in parentheses after your name.
+* Next week, Tuesday, Sep. 15 starting 09:30, we'll hold a very brief stand-up telecon to check on status.
+** Portal Event name: "ISG Sprint very brief optional ad hoc status telecon".
+** Portal Event https://portal.ogc.org/index.php?m=calendar&a=view&&event_id=68361[link].
+** GoToMeeting https://www4.gotomeeting.com/join/699863837[link].
+* The Kickoff Meeting Notes contain https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Notes#links[many links].
+* Scott will set up a checklist to confirm suitability of San Diego dataset for each participant.
+** *_Each participant_* should examine the San Diego CDB dataset and earn the checkmark confirming suitability of this dataset for their own purposes.
+* Leonard will create a new wiki page to document narrative scenario summary, an architecture / wiring diagram, and a sequence diagram.
+** *_Each participant_* should create these three items for their own purposes.
+* Follow Emeric's pattern: create a sprint report chapter for each participant.
+** Then later (in the more mature report) cut and paste over to scenario-based chapters (not yet available).
 
 .
