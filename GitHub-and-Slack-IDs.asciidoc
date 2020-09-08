@@ -15,8 +15,8 @@
 |  |  |  |
 |Helyx |Anneley Hadland |helyx-amcmillan |Anneley Hadland
 |  |Dan Bala |  |
-|Hexagon |Emeric Beaufays | ebeaufays |
-| Emeric Beaufays |Tom Crauwels |  |
+|Hexagon |Emeric Beaufays | ebeaufays | Emeric Beaufays
+| |Tom Crauwels |  |
 |InfoDao  |Joshua Rentrope |  |Joshua Rentrope
 |  |  |  |
 |SimBlocks |Jordan Dauble |jdauble |Jordan Dauble
