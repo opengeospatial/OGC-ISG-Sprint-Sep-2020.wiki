@@ -34,6 +34,9 @@
 *** What particular problems do you intend to address?
 *** Include a draft architecture and/or wiring diagrams so dependencies on other participants can be identified.
 *** ...maybe even sequence diagrams too.
+
+STT: our proposal is in the repository: https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Kickoff/Steinbeis/OGC-ISG_Proposal-final-update.pdf
+
 ** *_Sprint Week Telecon Schedule (mostly starting at 09:30 EDT each day)_*.
 *** Monday Sep. 21, 09:30-11:00 EDT.
 **** Participant presentations of what you created between Kickoff and Sprint Week.
