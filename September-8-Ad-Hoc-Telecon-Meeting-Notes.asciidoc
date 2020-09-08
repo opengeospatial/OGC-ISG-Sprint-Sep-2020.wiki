@@ -1,0 +1,11 @@
+=== September 8 Ad Hoc Telecon Meeting Notes
+
+* Admin
+** The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Kickoff-Meeting-Notes[Kickoff Meeting Notes] contain many links.
+** In future g2m sessions, please include an organization name in parentheses after your name.
+* Scott set up a checklist to confirm suitability of San Diego data for each participant.
+** .
+* (Leonard will create a new wiki page where each participant can go create a narrative scenario summary, an architecture / wiring diagram, and a sequence diagram.
+* Follow Emeric's pattern: create a sprint report chapter per participant, then later cut and paste over to scenario-based chapters.
+
+.
