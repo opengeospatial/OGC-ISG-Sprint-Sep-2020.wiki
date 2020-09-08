@@ -29,7 +29,7 @@
 |Sponsor Team |Crystal Nedik |  |crystal nedik
 |  |Ryan Gauthier |  |
 |  |Tom Myers |  |
-|  |Vaughn Whisker |  |
+|  |Vaughn Whisker | vwhisker | Vaughn Whisker
 |  |Susan Raymie  |  |
 |Khronos |Leonard Daly |DrX3D |DrXR
 |OGC  |Scott Serich  |sserich  |serich
