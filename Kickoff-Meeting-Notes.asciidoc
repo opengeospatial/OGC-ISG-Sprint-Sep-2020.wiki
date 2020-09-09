@@ -62,6 +62,23 @@ Steinbeis: our proposal is in the repository: https://github.com/opengeospatial/
 ** Cesium:
 ** Hexagon:
 ** SimBlocks:
+
+*** SimBlocks has created a whole-earth visualization tool using the COTS Unity game engine capable of rendering the entire globe at any location at multiple levels of detail for imagery and elevation data. Within the context of the OGC Service Architecture, the One World SDK for Unity can be considered a 3D Globe Client with a WGS-84 compatible model. Our approach for this sprint is to insert high-detailed content insets onto the world terrain by connecting to a 3D server using the OGC GeoVolumes API. We will test with several servers developed by previous sprint participants.
+
+*** Test models from multiple servers.
+* Identify model processing issues.
+* Identify performance bottlenecks.
+* Identify model loading and rendering optimizations.
+
+*** Implement selected features of OGC API – GeoVolumes draft specification.
+* Support loading 3D geospatial data in One World SDK for Unity.
+* Investigate bounding volume scale and shape tradeoffs.
+* Investigate potential issues with Virtual Reality device deployment.
+
+*** Stretch Goals:
+* Investigate the feasibility of integrating the OGC API – GeoVolumes with Unreal Engine 4 utilizing a streaming CDB capability.
+
+
 ** InfoDao:
 * Wrap-Up and Next Steps.
 
