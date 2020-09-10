@@ -8,39 +8,7 @@ Each participant should select the appropriate check box(es) and provide the bri
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
-Provide brief description here:
-
-### Steinbeis / STT
-
-- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
-
-Provide brief description here:
-
-### Helyx
-
-- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
-
-Provide brief description here:
-
-### Ecere
-
-- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
-
-Provide brief description here:
-
-### Cognitics
-
-- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
-
-Provide brief description here:
+Provide brief description(s) here:
 
 ### Cesium
 
@@ -48,7 +16,31 @@ Provide brief description here:
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
-Provide brief description here:
+Provide brief description(s) here:
+
+### Cognitics
+
+- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
+
+Provide brief description(s) here:
+
+### Ecere
+
+- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
+
+Provide brief description(s) here:
+
+### Helyx
+
+- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
+
+Provide brief description(s) here:
 
 ### Hexagon
 
@@ -56,7 +48,7 @@ Provide brief description here:
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
-Provide brief description here:
+Provide brief description(s) here:
 
 ### InfoDao
 
@@ -64,7 +56,7 @@ Provide brief description here:
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
-Provide brief description here:
+Provide brief description(s) here:
 
 ### SimBlocks
 
@@ -72,6 +64,14 @@ Provide brief description here:
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
-Provide brief description here:
+Provide brief description(s) here:
+
+### Steinbeis / STT
+
+- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
+- [x] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
+
+Provide brief description(s) here:
 
 .
