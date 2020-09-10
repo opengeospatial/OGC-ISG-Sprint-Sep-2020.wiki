@@ -4,6 +4,8 @@ Each participant should examine the San Diego CDB dataset (under [Items to be Pr
 
 Report the result by ***editing*** this wiki page, selecting the appropriate check box(es) and providing the brief description(s) as needed. Please indicate whether your need relates to a primary goal or a stretch goal.
 
+If you don't feel comfortable editing the wiki page, just email your feedback to Leonard and Scott (thanks).
+
 ### CAE (if needed)
 
 - [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
