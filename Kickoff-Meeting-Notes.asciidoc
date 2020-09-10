@@ -14,7 +14,7 @@
 ** https://portal.ogc.org/files/?artifact_id=94059#Table4[Deep Link to CFP Table 4 pointing to Pilot Engineering Reports].
 ** https://portal.ogc.org/files/?artifact_id=94059#SprintScenario[Deep Link to CFP Sprint Scenario].
 ** https://portal.ogc.org/files/?artifact_id=94059#SprintActivities[Deep Link to CFP Activities].
-** https://portal.ogc.org/files/?artifact_id=94059#SprintDeliverables[Deep Link to CFP Deliverables, including Sprint Report input requirements].
+** https://portal.ogc.org/files/?artifact_id=94059#SprintDeliverables[Deep Link to CFP Deliverables], including Sprint Report input requirements and link to San Diego CDB Dataset (under _Items to be Provided_).
 
 === Meeting Notes
 
