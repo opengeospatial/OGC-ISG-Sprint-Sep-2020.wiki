@@ -1,6 +1,6 @@
 ## Participant San Diego Dataset Assessments
 
-Each participant should examine the San Diego CDB dataset (under https://portal.ogc.org/files/?artifact_id=94059#SprintDeliverables[Items to be Provided]) and provide an assessment of whether it will meet their needs. 
+Each participant should examine the San Diego CDB dataset (under [Items to be Provided](https://portal.ogc.org/files/?artifact_id=94059#SprintDeliverables)) and provide an assessment of whether it will meet their needs. 
 
 Please report the result by selecting the appropriate check box(es) and providing the brief description(s) as needed. Indicate whether the description relates to a primary goal or a stretch goal.
 
