@@ -1,0 +1,10 @@
+Cognitics' scenario and plans going into the Sprint
+
+== Scenario Summary Descrcption
+
+
+== Architecture / Wiring Diagram
+
+
+== Sequence Diagram
+
