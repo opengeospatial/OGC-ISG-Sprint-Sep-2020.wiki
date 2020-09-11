@@ -74,7 +74,7 @@ Provide brief description(s) here:
 
 - [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
-- [x] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
+- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
 Provide brief description(s) here:
 
