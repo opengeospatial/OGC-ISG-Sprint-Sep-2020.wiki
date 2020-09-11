@@ -1,10 +1,10 @@
 Hexagon's scenario and plans going into the Sprint
 
-## Scenario Summary Descrption
+== Scenario Summary Description
 
 
-## Architecture / Wiring Diagram
+== Architecture / Wiring Diagram
 
 
-## Sequence Diagram
+== Sequence Diagram
 
