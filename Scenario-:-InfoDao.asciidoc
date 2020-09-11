@@ -1,6 +1,6 @@
 Steinbeis' scenario and plans going into the Sprint
 
-== Scenario Summary Descrption
+== Scenario Summary Description
 
 
 == Architecture / Wiring Diagram
