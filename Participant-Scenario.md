@@ -13,5 +13,5 @@ The scenario summary is text. The two diagrams can be embedded diagrams (see [As
 * Helyx
 * Hexagon
 * InfoDao
-* [SimBlocks](Scenario-:-SimBlocks)
+* [SimBlocks](./Scenario-:-SimBlocks)
 * Steinbeis / STT
