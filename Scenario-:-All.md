@@ -3,7 +3,7 @@ These collection of pages collect the participant scenario descriptions. Each pa
 * an architecture / wiring diagram
 * a sequence diagram
 
-The scenario summary is text. The two diagrams can be embedded diagrams (see [Asciidoctor Diagram](https://asciidoctor.org/docs/asciidoctor-diagram/) and [Embedding Diagrams Into Documentation in AsciiDoctor](https://germaniumhq.com/2019/02/24/2019-02-24-Embedding-Diagrams-Into-Documentation-in-AsciiDoctor/)) or a separate image, typically PNG or GIF.
+The scenario summary is text. The two diagrams need to external (to this file) images. See [OGC's AsciiDoc Sprint Guide](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/5-example.adoc) for instructions on how to insert an image and automatically number figures and tables.
 
 ### Alphabetical Participant List
 * [CAE](./Scenario-:-CAE)
