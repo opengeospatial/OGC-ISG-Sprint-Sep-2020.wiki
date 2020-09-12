@@ -1,10 +1,10 @@
 Participant's scenario and plans going into the Sprint
 
-NOTE: This is an example (inspired by the OGC Testbed-16 Aviation Task) showing a _Scenario Summary Description_, an _Architecture / Wiring Diagram_ (called an _Interaction Diagram_ in the testbed task), and a somewhat detailed _Sequence Diagram_.
+NOTE: This is an example (inspired by the OGC Testbed-16 Aviation Task) showing a _Scenario Summary Description_, an _Architecture / Wiring Diagram_ (called an _Interaction Diagram_ in the testbed), and a fairly detailed _Sequence Diagram_.
 
 === Scenario Summary Description
 
-IMPORTANT: The scenario on this example is actually a set of detailed workflows, which could be summarized to produce a _Scenario Summary Description_.
+IMPORTANT: This example might contain more detail than is necessary for the Sprint. Consider creating something at more of a summary level.
 
 ==== Workflow 1
 
@@ -40,11 +40,15 @@ IMPORTANT: The scenario on this example is actually a set of detailed workflows,
 
 === Architecture / Wiring Diagram
 
+IMPORTANT: This example might contain more detail than is necessary for the Sprint. Consider creating something at more of a summary level.
+
 [#img_ExampleInteractionDiagram,reftext='{figure-caption} {counter:figure-num}']
 .Example Wiring Diagram
 image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/Example-Interaction-Diagram.png[width=600,align="center"]
 
 === Sequence Diagram
+
+IMPORTANT: This example might contain more detail than is necessary for the Sprint. Consider creating something at more of a summary level.
 
 [#img_ExampleSequenceDiagram,reftext='{figure-caption} {counter:figure-num}']
 .Example Sequence Diagram
