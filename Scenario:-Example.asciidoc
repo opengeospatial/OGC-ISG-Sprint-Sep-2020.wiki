@@ -1,6 +1,6 @@
 Participant's scenario and plans going into the Sprint
 
-NOTE: This is an example (inspired by the OGC Testbed-16 Aviation Task) showing a _Scenario Summary Description_, an _Architecture / Wiring Diagram_ (called an _Interaction Diagram_ in the testbed), and a fairly detailed _Sequence Diagram_.
+NOTE: These examples were inspired by the OGC Testbed-16 Aviation Task.
 
 === Scenario Summary Description
 
