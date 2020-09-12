@@ -1,0 +1,54 @@
+Participant's scenario and plans going into the Sprint
+
+'''
+Note: This is an example (inspired by the OGC Testbed-16 Aviation Task) showing a _Scenario Summary Description_, an _Architecture / Wiring Diagram_ (called an _Interaction Diagram_ in the testbed task), and finally a somewhat detailed _Sequence Diagram_.
+
+'''
+
+=== Scenario Summary Description
+
+'''
+Note: The scenario on this example is actually a set of detailed workflows, which could be summarized to produce a _Scenario Summary Description_.
+
+'''
+
+==== Workflow 1
+
+. The user performs a search for assets in the client (D106). 
+. The client delegates the search to the semantic registry (D101) to discover the assets of interests using metadata criteria entered by the user.
+. The semantic registry (D101) returns a set of matching assets that provide access information (distribution, services)
+. The client accesses the access points (OGC APIs) (D100)
+. The OGC API (D100) returns the information content to the client (D105)
+. The client (D106) displays the search results to the user
+
+==== Workflow 2
+
+. The triple builder service searches for assets of interest in the semantic registry (D101) using search criteria
+. The semantic registry  (D101)returns a set of matching assets that provide access information (distribution, services)
+. The triple builder accesses the access points (OGC APIs) (D100)
+. The OGC API returns the information content to the triple builder (D103)
+. The triple builder (D103) scrapes/converts the data to linked data
+. The triple builder (D103) saves the results RDF data in the Triple Store (D103)
+
+==== Workflow 3
+
+. The end-user performs a search of information in the Semantic Client (D105)
+. The client sends a GeoSPARQL query to the triple store (D103)
+. The triple store (D103) returns SPARQL Results
+. Results are displayed in the client (D105)
+
+==== Workflow 4
+
+. The harvester (D101) subscribes to a messaging queue for a specific topic
+. The SWIM publishes information as they come to the queue
+. the Harvester (D101) is notified of the publication and scrape the information
+. The harvester (D101) persists the asset information in the Semantic Registry  (D101)
+
+=== Architecture / Wiring Diagram
+
+uploads/5ee1011c3d4327062e6303426e501c8f/Testbed16-Aviation-Component-Interaction.png[Example Wiring Diagram]
+
+=== Sequence Diagram
+
+
+.
