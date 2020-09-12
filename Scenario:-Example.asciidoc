@@ -1,14 +1,14 @@
 Participant's scenario and plans going into the Sprint
 
 '''
-Note: This is an example (inspired by the OGC Testbed-16 Aviation Task) showing a _Scenario Summary Description_, an _Architecture / Wiring Diagram_ (called an _Interaction Diagram_ in the testbed task), and a somewhat detailed _Sequence Diagram_.
+IMPORTANT: This is an example (inspired by the OGC Testbed-16 Aviation Task) showing a _Scenario Summary Description_, an _Architecture / Wiring Diagram_ (called an _Interaction Diagram_ in the testbed task), and a somewhat detailed _Sequence Diagram_.
 
 '''
 
 === Scenario Summary Description
 
 '''
-Note: The scenario on this example is actually a set of detailed workflows, which could be summarized to produce a _Scenario Summary Description_.
+NOTE: The scenario on this example is actually a set of detailed workflows, which could be summarized to produce a _Scenario Summary Description_.
 
 '''
 
