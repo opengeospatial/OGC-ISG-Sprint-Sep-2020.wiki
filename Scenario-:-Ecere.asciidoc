@@ -21,21 +21,26 @@ GNOSIS Cartographer 3D Globe client
 
 Things we could focus on during the sprint:
 
+### Primary goals
+
 - Improve 3D Tiles tileset generation, e.g.
   ** avoid listing empty tiles
   ** clarify vertical datum implications
   ** multiple LODs
   ** improve bounding volume accuracy
-- Work on OpenAPI document describing our API
 - Improve 3D Tiles visualization support in client
 - Resolve models culling issues with Tiles API & internal data store approach
 - Improve interoperability / resolve issues with other components
 - Test and visualize data from new end-points set up by other participants
 - Support for generating textured glTF models & 3D Tiles
-- Support for subset parameter on data query
-- Improve Tiles API approach with reference points e.g. list of available 3D models, textures
+
+### Stretch goals
+
 - Implement support for quantized terrain mesh and/or binary glTF / Batched 3D Model
 - Demonstrate updates with versioned CDB data
+- Support for subset parameter on data query
+- Improve Tiles API approach with reference points e.g. list of available 3D models, textures
+- Work on OpenAPI document describing our API
 
 ## Architecture / Wiring Diagram
 
