@@ -55,7 +55,7 @@ Things we could focus on during the sprint:
  GeoTIFF, PNG,      /  \            \               /
  MVT, GeoJSON, GMT)/    \            \             /
       /\          /      \            \           /
-     /  \--------/--------\------ GNOSIS Cartographer (Viewer)
+     /  \________/________\_______ GNOSIS Cartographer (Viewer)
    ?/?          /
   Other Client Components
 
