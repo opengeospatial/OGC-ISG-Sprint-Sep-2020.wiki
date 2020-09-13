@@ -61,7 +61,6 @@ Things we could focus on during the sprint:
 
  GNOSIS Data Store ===[GNOSIS Map Server]===> OGC API / 3D Tiles tileset ===> 3D Tiles client
                                                                    (e.g. CesiumJS, GNOSIS Cartographer)
-
                                          ===> OGC API - Tiles ===> Tiles API client
                                                                    (e.g. GNOSIS Cartographer)
 
