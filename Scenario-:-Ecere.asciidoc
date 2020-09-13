@@ -21,7 +21,11 @@ GNOSIS Cartographer 3D Globe client
 
 Things we could focus on during the sprint:
 
-- Improve 3D Tiles tileset generation e.g. avoid listing empty tiles, multiple LODs; Improve bounding volume accuracy
+- Improve 3D Tiles tileset generation, e.g.
+  - avoid listing empty tiles
+  - clarify vertical datum implications
+  - multiple LODs
+  - improve bounding volume accuracy
 - Work on OpenAPI document describing our API
 - Improve 3D Tiles visualization support in client
 - Resolve model culling issues with Tiles API & internal data store approach
