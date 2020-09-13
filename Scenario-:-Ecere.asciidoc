@@ -4,7 +4,7 @@ Ecere's scenario and plans going into the Sprint
 
 _(Static)_ Apache Server with New York 3D Buildings: http://maps.ecere.com/3DAPI (GeoVolumes / 3D Tiles)
 
-_(Dynamic)_ GNOSIS Map Server with CDB dataset: http://maps.ecere.com/ogcapi ( http://maps.ecere.com/ogcapi/collections/SanDiegoCDB )
+_(Dynamic)_ GNOSIS Map Server with CDB dataset: http://maps.ecere.com/ogcapi (http://maps.ecere.com/ogcapi/collections/SanDiegoCDB)
 
 - GeoVolumes / 3D Tiles support
 - OGC API - Tiles Support including referenced 3D models access (as described in http://docs.opengeospatial.org/per/18-025.html#ClientServerCommunication, but now with binary glTF in addition to E3D support)
