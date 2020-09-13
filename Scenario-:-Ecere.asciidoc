@@ -23,16 +23,16 @@ Things we could focus on during the sprint:
 
 ### Primary goals
 
+- Support for generating textured glTF models & 3D Tiles
 - Improve 3D Tiles tileset generation, e.g.
   ** avoid listing empty tiles
   ** clarify vertical datum implications
   ** multiple LODs
   ** improve bounding volume accuracy
 - Improve 3D Tiles visualization support in client
-- Resolve models culling issues with Tiles API & internal data store approach
 - Improve interoperability / resolve issues with other components
 - Test and visualize data from new end-points set up by other participants
-- Support for generating textured glTF models & 3D Tiles
+- Resolve models culling issues with Tiles API & internal data store approach
 
 ### Stretch goals
 
