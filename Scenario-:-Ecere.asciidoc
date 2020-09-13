@@ -68,7 +68,7 @@ Things we could focus on during the sprint:
                                          ===> OGC API - Tiles ===> Tiles API client
                                                                    (e.g. GNOSIS Cartographer)
 
-## API End-points
+## OGC API End-points
 
 ### Common
 
