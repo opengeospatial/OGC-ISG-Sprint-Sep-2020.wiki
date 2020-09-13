@@ -1,10 +1,148 @@
 Ecere's scenario and plans going into the Sprint
 
+## Components
+
+_(Static)_ Apache Server with New York 3D Buildings: http://maps.ecere.com/3DAPI (GeoVolumes / 3D Tiles)
+
+_(Dynamic)_ GNOSIS Map Server with CDB dataset: http://maps.ecere.com/ogcapi ( http://maps.ecere.com/ogcapi/collections/SanDiegoCDB )
+
+- GeoVolumes / 3D Tiles support
+- OGC API - Tiles Support including referenced 3D models access (as described in http://docs.opengeospatial.org/per/18-025.html#ClientServerCommunication, but now with binary glTF in addition to E3D support)
+
+GNOSIS Cartographer 3D Globe client
+
+- GeoVolumes / 3D Tiles support
+- OGC API - Tiles Support (as with server)
+
 ## Scenario Summary Description
 
+- Focus on Scenario 1: 3D models and elevation data updates
+- Proposed approach: working from gridded elevation and points referencing 3D models internally, delivering 3D Tiles on-the-fly clamping models to terrain
+
+Things we could focus on during the sprint:
+
+- Improve 3D Tiles tileset generation e.g. avoid listing empty tiles, multiple LODs; Improve bounding volume accuracy
+- Work on OpenAPI document describing our API
+- Improve 3D Tiles visualization support in client
+- Resolve model culling issues with Tiles API & internal data store approach
+- Improve interoperability issues with other components
+- Test and visualize data from new end-points set up by other participants
+- Support for generating textured glTF models & 3D Tiles
+- Support for subset parameter on data query
+- Improve Tiles API approach with reference points e.g. list of available 3D models, textures
+- Implement support for quantized terrain mesh and/or binary glTF / Batched 3D Model
+- Demonstrate updates with versioned CDB data
 
 ## Architecture / Wiring Diagram
 
+                San Diego CDB
+(Shapefile, GeoTIFF, JPEG-2000, OpenFlight)
+                      |
+                      |
+               GNOSIS Data Store                         Other Server Components
+(GNOSIS Map Tiles, SQLite attributes DB, E3D Models)        /
+              /              \                             /
+             /                \                           /
+     GNOSIS Map Server         \          GeoVolumes API / 3D Tiles 
+           /    \               \                       /
+          /      \               \                     /
+  Tiles API      GeoVolumes API   \                   /
+ (glTF, E3D,    (3D Tiles / B3DM)  \                 /
+ GeoTIFF, PNG,      /  \            \               /
+ MVT, GeoJSON, GMT)/    \            \             /
+      /\          /      \            \           /
+     /  \--------/--------------- GNOSIS Cartographer (Viewer)
+   ?/?          /
+  Other Client Components
 
 ## Sequence Diagram
 
+ San Diego CDB ===[GNOSIS Cartographer]===> GNOSIS Data Store
+
+ GNOSIS Data Store ===[GNOSIS Map Server]===> OGC API / 3D Tiles tileset ===> 3D Tiles client (e.g. CesiumJS, GNOSIS Cartographer)
+
+                                         ===> OGC API - Tiles ===> Tiles API client (e.g. GNOSIS Cartographer)
+
+## API End-points
+
+### Common
+
+Landing Page: https://maps.ecere.com/ogcapi
+
+List of data layers: https://maps.ecere.com/ogcapi/collections
+
+SanDiegoCDB composite data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB
+
+_Component layers are separate data layers, but hierarchy is implied from the `:` separator, as proposed at https://github.com/opengeospatial/oapi_common/issues/11#issuecomment-677947387:_
+
+SanDiegoCDB elevation data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Elevation
+
+SanDiegoCDB geotypical trees data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Trees
+
+SanDiegoCDB geospecific buildings data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings
+
+SanDiegoCDB hydrography vector data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Hydrography
+
+SanDiegoCDB roads vector data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Roads
+
+SanDiegoCDB lower resolution imagery data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:ImageryL07
+
+SanDiegoCDB higher resolution imagery data layer: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:ImageryL09
+
+### 3D Tiles
+
+3D Buildings 3D Tiles tileset: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/3DTiles/tileset.json
+
+Example Batched 3D Model 3D Tile: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/tiles/GNOSISGlobalGrid/13/5229/5730.b3dm
+
+### Tiles API
+
+3D Buildings Tiles API tilesets: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/tiles
+
+3D Buildings Tiles API GNOSIS Global Grid tileset: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/tiles/GNOSISGlobalGrid
+
+Example Batched glTF Model: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/tiles/GNOSISGlobalGrid/13/5229/5730.glb
+
+Example referencing vector tile: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/tiles/GNOSISGlobalGrid/13/5229/5730.mvt
+
+Example referencing GeoJSON tile: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/tiles/GNOSISGlobalGrid/13/5229/5730.json
+
+Example 3D Model (E3D): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/models/1476625110.e3d
+
+Example 3D Model (glTF): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/models/1476625110.glb
+
+_Currently model IDs are stored in `ums::feature::modelID` property of vector points._
+
+Example texture: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/textures/2.jpg
+
+Example Elevation Tile (GeoTIFF): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Elevation/tiles/GNOSISGlobalGrid/16/41700/45700.tif
+
+Example Elevation Map Tile (PNG): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Elevation/map/tiles/GNOSISGlobalGrid/16/41700/45700.png
+
+Example Imagery Tile (PNG): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:ImageryL09/tiles/GNOSISGlobalGrid/16/41700/45700.png
+
+Example Roads Map Tile (JPG): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Roads/map/tiles/GNOSISGlobalGrid/11/1300/1430.jpg
+
+### Features
+
+Buildings Features: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/items
+
+Trees Features: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Trees/items
+
+Roads Features: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Roads/items
+
+Hydrography Features: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Hydrography/items
+
+### Maps
+
+Imagery Map: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:ImageryL09/map/default.png
+
+Elevation Map: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Elevation/map/default.png
+
+Hydrography Map: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Hydrography/map/default.jpg
+
+Roads Map: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Roads/map/default.jpg?width=2048
+
+### Coverage
+
+Elevation (GeoTIFF): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Elevation/coverage.tif
