@@ -28,8 +28,8 @@ Things we could focus on during the sprint:
   ** improve bounding volume accuracy
 - Work on OpenAPI document describing our API
 - Improve 3D Tiles visualization support in client
-- Resolve model culling issues with Tiles API & internal data store approach
-- Improve interoperability issues with other components
+- Resolve models culling issues with Tiles API & internal data store approach
+- Improve interoperability / resolve issues with other components
 - Test and visualize data from new end-points set up by other participants
 - Support for generating textured glTF models & 3D Tiles
 - Support for subset parameter on data query
