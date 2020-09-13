@@ -144,6 +144,6 @@ Hydrography Map: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Hydrograp
 
 Roads Map: https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Roads/map/default.jpg?width=2048
 
-### Coverage
+### Coverages
 
 Elevation (GeoTIFF): https://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Elevation/coverage.tif
