@@ -22,10 +22,12 @@ It would also be useful to discuss from a GeoINT perspective, so perhaps we can 
 
 = Client sequence diagram
 Server publishes alternate sub-resources > client queries server > client returns datasets that it can 
--	What is the client using to query – is it only the media type, or does the link relation factor in?
--	How are these differentiated if they are named the same (example in one of the clients from the pilot?)
+
+- What is the client using to query – is it only the media type, or does the link relation factor in?
+- How are these differentiated if they are named the same (example in one of the clients from the pilot?)
 
 = API sequence diagram
 UML diagram of draft 3d specification is created, with a couple of demonstration datasets > this is fed into shapechange > output JSON is formed > this is taken into openapi to create api
--	Can the alternate resource occur at any level (e.g. collection, sub-resource, nested resource)
--	If the resource is the same in all but the ref, does this have any issues for implementation
+
+- Can the alternate resource occur at any level (e.g. collection, sub-resource, nested resource)
+- If the resource is the same in all but the ref, does this have any issues for implementation
