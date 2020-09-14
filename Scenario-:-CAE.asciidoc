@@ -8,4 +8,4 @@ The glTF model will be created by processing full motion video translated to CDB
 image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/CAE_scenario_wiring.png
 
 == Sequence Diagram
-image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/CAE_scenario+sequence.PNG[CAE  Sequence Diagram]
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/CAE_scenario_sequence.PNG[CAE  Sequence Diagram]
