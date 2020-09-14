@@ -6,8 +6,9 @@ Within this sprint we aim to explore in more detail Challenge 2: Alternate Distr
 We have a static server from the 3d tiles pilot: http://helyxapache2.eastus.azurecontainer.io/collections/ that we can adapt to a certain extent to show different examples of alternate distributions. 
 The main areas to discuss are likely to be the Link relations section of OGC Common, the hierarchy level at which alternate distributions can be used (e.g. collection, sub-resource, within sub-resource).
 The implications can be considered from a couple of different perspectives:
--	An end client perspective 
--	API automation tools (e.g. shapechange) 
+
+- An end client perspective 
+- API automation tools (e.g. shapechange) 
 
 == Scenario Summary Description
 We would like to discuss the implications in relation to the two perspectives of an end client and as an internal OGC API developer.
