@@ -5,7 +5,7 @@ CAE's scenario and plans going into the Sprint
 The glTF model will be created by processing full motion video translated to CDB.  The glTF will then be exported from the new CDB.))
 
 == Architecture / Wiring Diagram
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/CAE_scenario_wiring.png
 
 == Sequence Diagram
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/CAE_scenario_sequence.png
