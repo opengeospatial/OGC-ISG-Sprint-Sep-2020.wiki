@@ -19,9 +19,9 @@ In preparation for the ISG Sprint, our team is adding support for requesting bui
 ** Investigate the feasibility of integrating the OGC API – GeoVolumes with Unreal Engine 4 utilizing a streaming CDB capability.
 
 
-
 == Architecture / Wiring Diagram
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/SimBlocks_ISG_Architecture_Diagram.PNG[SimBlocks.io Architecture Diagram]
 
 
 == Sequence Diagram
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/SimBlocks_Seq_Diagram_3DGeoVolumes.png[SimBlocks.io Sequence Diagram]
