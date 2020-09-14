@@ -9,3 +9,5 @@
 * [InfoDao](./Scenario-:-InfoDao)
 * [SimBlocks](./Scenario-:-SimBlocks)
 * [Steinbeis / STT](./Scenario-:-Steinbeis)
+
+[San Diego Dataset Assessments](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Participant-San-Diego-Dataset-Assessments)
