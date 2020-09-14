@@ -16,7 +16,7 @@ It would also be useful to discuss from a GeoINT perspective, so perhaps we can 
 
 
 == Architecture / Wiring Diagram
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/Alternate%20Distributions.png[Mind map to begin discussions around Alternate Distributions]
 
 == Sequence Diagram
 
