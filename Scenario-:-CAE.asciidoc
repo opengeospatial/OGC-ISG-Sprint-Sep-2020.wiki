@@ -1,9 +1,11 @@
 CAE's scenario and plans going into the Sprint
 
 == Scenario Summary Description
-(( Our use case will cover aspects of Sprint Scenario 1, focused on the translation of CDB to glTF and 3D Tiles.  We will evaluate the resultant 3D Tiles in a web browser with the glTF model injected into the scene.
-The glTF model will be created by processing full motion video translated to CDB.  The glTF will then be exported from the new CDB. 
-The web browser will be retrieving its data through the GeoVolumes API implemented by Cognitics through a joint venture with CAE. ))
+(( Our use case will cover aspects of Sprint Scenario 1, focused on the translation of CDB to glTF and 3D Tiles.  We will evaluate the resultant 3D Tiles in a web browser with the glTF model injected into the scene.))
+
+((The glTF model will be created by processing full motion video translated to CDB.  The glTF will then be exported from the new CDB.)) 
+
+((The web browser will be retrieving its data through the GeoVolumes API implemented by Cognitics through a joint venture with CAE. ))
 
 == Architecture / Wiring Diagram
 image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/CAE_scenario_wiring.png[CAE  Wiring Diagram]
