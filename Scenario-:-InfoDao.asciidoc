@@ -1,10 +1,16 @@
-Steinbeis' scenario and plans going into the Sprint
+InfoDao's scenario and plans going into the Sprint
 
 == Scenario Summary Description
 
+Our use cases will cover Scenario 2 (and optionally Scenario 3) that combines GEOINT with other data analytics. Our end goal is to see how the CDB and GLTF standards can be used to communicate and visualize analytics without losing data or semantics. The following Use Case(s) and Diagram(s) will be updated accordingly.
+
+Use case 1: Summarizing Environemtal Assets/Vectorized Overlays
+The first case will be experimenting with fusing data from the San Diego CDB with other data in the same area. Data sources could include sources like BIM data or analytics like traffic congestion, and ideally it should be data that can be displayed in a 3D visual.
 
 == Architecture / Wiring Diagram
 
+image::https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/figures%20for%20wiki%20pages%20(not%20ER)/ISG%20InfoDao%20Interaction%20Diagram.png[Simple Architecture]
 
 == Sequence Diagram
 
+image::https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/figures%20for%20wiki%20pages%20(not%20ER)/ISG%20InfoDao%20Sequencing%20Diagram.png[Sequencing Diagram]
