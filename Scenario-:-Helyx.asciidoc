@@ -1,6 +1,17 @@
 Helyx's scenario and plans going into the Sprint
 
+== Components
+
+Within this sprint we aim to explore in more detail Challenge 2: Alternate Distributions. This will predominantly use thought experiments, conceptual diagrams and analysis of the current draft specifications to understand whether there are particular implications with structuring alternate distributions within a collection in different ways.
+We have a static server from the 3d tiles pilot: http://helyxapache2.eastus.azurecontainer.io/collections/ that we can adapt to a certain extent to show different examples of alternate distributions. 
+The main areas to discuss are likely to be the Link relations section of OGC Common, the hierarchy level at which alternate distributions can be used (e.g. collection, sub-resource, within sub-resource).
+The implications can be considered from a couple of different perspectives:
+-	An end client perspective 
+-	API automation tools (e.g. shapechange) 
+
 == Scenario Summary Description
+We would like to discuss the implications in relation to the two perspectives of an end client and as an internal OGC API developer.
+It would also be useful to discuss from a GeoINT perspective, so perhaps we can discuss within the scenario of two clients that want to ingest data for a situational awareness application. One client can use an i3s version of the data, and one can use a 3d tiles version of the data, but it is crucial that both use the same API and are looking at the same data for consistency reasons. They both need to know information about the resource such as whether it is the original dataset or an alternative.
 
 
 == Architecture / Wiring Diagram
@@ -8,3 +19,12 @@ Helyx's scenario and plans going into the Sprint
 
 == Sequence Diagram
 
+= Client sequence diagram
+Server publishes alternate sub-resources > client queries server > client returns datasets that it can 
+-	What is the client using to query – is it only the media type, or does the link relation factor in?
+-	How are these differentiated if they are named the same (example in one of the clients from the pilot?)
+
+= API sequence diagram
+UML diagram of draft 3d specification is created, with a couple of demonstration datasets > this is fed into shapechange > output JSON is formed > this is taken into openapi to create api
+-	Can the alternate resource occur at any level (e.g. collection, sub-resource, nested resource)
+-	If the resource is the same in all but the ref, does this have any issues for implementation
