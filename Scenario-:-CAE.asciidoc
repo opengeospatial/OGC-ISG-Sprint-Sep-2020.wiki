@@ -1,7 +1,8 @@
 CAE's scenario and plans going into the Sprint
 
 == Scenario Summary Description
-
+(( Our use case will cover aspects of Sprint Scenario 1, focused on the translation of CDB to glTF and 3D Tiles.  We will evaluate the resultant 3D Tiles in a Cesium supported web browser with the glTF model injected into the scene.
+The glTF model will be created by processing full motion video translated to CDB.  The glTF will then be exported from the new CDB.))
 
 == Architecture / Wiring Diagram
 
