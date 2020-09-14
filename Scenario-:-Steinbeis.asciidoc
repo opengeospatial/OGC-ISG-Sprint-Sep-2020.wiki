@@ -2,8 +2,10 @@ Steinbeis' scenario and plans going into the Sprint
 
 == Scenario Summary Description
 
+In the ISG Sprint, we will develop the 3D web application called 3D Simulator (3DMS) for simulating the future city mobility such as air-taxi or E-Vehicles in the 3D urban environment. This client will be developed by the CesiumJS digital globe integrating various datasets from the available GeoVolumes API servers. The dynamic data from the moving sensors from vehicles can be managed using the SensorThings. Then, the client can access and render these datasets from SensorThings to simulate the 3D urban mobility. The overview of the concept is shown in the architecture diagram.
 
 == Architecture / Wiring Diagram
+
 
 
 == Sequence Diagram
