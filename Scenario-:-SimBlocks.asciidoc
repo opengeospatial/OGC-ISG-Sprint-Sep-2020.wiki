@@ -1,6 +1,23 @@
 SimBlocks' scenario and plans going into the Sprint
 
-== Scenario Summary Description
+== Scenario Summary Description  
+SimBlocks has created a whole-earth visualization tool using the COTS Unity game engine capable of rendering the entire globe at any location at multiple levels of detail for imagery and elevation data. The One World SDK for Unity can consume geospatial data from cloud providers using web services technologies to process imagery, elevation data, and vector data. We have tested ingesting data over web services including as Microsoft Bing Maps, OpenStreetMap, and a CDB web service provider. The One World SDK for Unity also supports high-detailed content insets using a variety of modeling formats, including OpenFlight, CDB, and GeoPackage. We have also recently prototyped solutions to integrate 3D Tiles and glTF models in Unity by connecting to Cesium Ion.
+
+In preparation for the ISG Sprint, our team is adding support for requesting building models through the GeoVolumes API and improving our processing of Batched 3D Models (.b3dm) for visualization in Unity.
+
+* Test models from multiple servers.
+** Identify model processing issues.
+** Identify performance bottlenecks.
+** Identify model loading and rendering optimizations.
+
+* Implement selected features of OGC API – GeoVolumes draft specification.
+** Support loading 3D geospatial data in One World SDK for Unity.
+** Investigate bounding volume scale and shape tradeoffs.
+** Investigate potential issues with Virtual Reality device deployment.
+
+* Stretch Goals:
+** Investigate the feasibility of integrating the OGC API – GeoVolumes with Unreal Engine 4 utilizing a streaming CDB capability.
+
 
 
 == Architecture / Wiring Diagram
