@@ -15,6 +15,7 @@ Link to https://transcripts.gotomeeting.com/#/s/b1a2ecfbf8dcf8dc630fc6d661573967
 ** Apparently Slack also has a telecon feature if you feel comfortable using that.
 ** If you are aware that you'll need a telecon (for example, for a joint debugging session), and want help scheduling it, please ***let us know***.
 ** It would help if you could identify (in your Scenario page) any dependencies on other participants.
-* Please continue to use the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[GitHub Issues] and Slack as needed.
+* Scott will send out an invite for another stand up telecon Friday morning (EDT).
+** Please continue to use the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[GitHub Issues] and Slack as needed.
 
 .
