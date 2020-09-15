@@ -15,7 +15,7 @@ In this sprint, we intend to:
 This provides a realistic scenario for the sprint while also solving a real SOCOM need.
 
 == Architecture / Wiring Diagram
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Cognitics/Architecture-Dragonfly-GeoVolumes.jpg[Dragonfly Scenario Diagram]
 
 == Sequence Diagram
 
