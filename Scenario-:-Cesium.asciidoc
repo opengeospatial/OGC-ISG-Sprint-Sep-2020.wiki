@@ -1,10 +1,12 @@
 Cesium's scenario and plans going into the Sprint
 
 == Scenario Summary Description
-
+For this Sprint, we will focus on Scenario 1. We will explore methods of serving geospatial content from a CDB data store to a runtime environment via 3D Tiles. We also aim to demonstrate the interoperability between CDB and 3D Tiles through an exercise where any changes in CDB are propagated back to the runtime environment as 3D Tiles.
+​
+Our plan is to export 3D Tiles from a CDB data store. Then, CesiumJS will retrieve the tileset and render on the browser. Any changes in the CDB will be propagated back to CesiumJS and are rendered to the users.
 
 == Architecture / Wiring Diagram
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/Cesium_Diagram.png[Cesium diagram]
 
 == Sequence Diagram
 
