@@ -3,7 +3,7 @@ These collection of pages collect the participant scenario descriptions. Each pa
 * an architecture / wiring diagram
 * a sequence diagram
 
-The scenario summary is text. The two diagrams need to external (to this file) images. See [OGC's AsciiDoc Sprint Guide](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/5-example.adoc) for instructions on how to insert an image and automatically number figures and tables.
+The scenario summary is text. The two diagrams need to be external (to this file) images. See [OGC's AsciiDoc Sprint Guide](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/5-example.adoc) for instructions on how to insert an image and automatically number figures and tables.
 
 ### Alphabetical Participant List
 * [CAE](./Scenario-:-CAE)
