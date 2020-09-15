@@ -1,10 +1,10 @@
 === September 15 Ad Hoc Telecon Meeting Notes
 
-* Contrary to last week's recommendation, DO NOT use https://plantuml.com/[PlantUML]... it won't render in the GitHub wiki pages.
-* Urgent Homework Assignments
+* Contrary to last week's recommendation, DO NOT use PlantUML. it won't render in the GitHub wiki pages.
+* High-Priority Homework Assignments (to be completed ASAP):
 ** Each participant should (if not already done) complete their section of the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Participant-San-Diego-Dataset-Assessments[Participant-San-Diego-Dataset-Assessments] checklist to confirm suitability of San Diego dataset.
 ** Each participant should (if not already done) complete their Scenario Page. Links to individual participant pages are listed in the  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Scenario-:-All[Scenario-All Page].
-* After completing those homework assignments
+* After completing the high-priority homework assignments:
 ** Create a separate Sprint Report chapter for each participant in the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Sprint%20Report[Sprint Report folder].
 *** If you're unsure how to do this, follow the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/Hexagon.adoc[Hexagon example].
 ** Then later (in the more mature report) we'll cut and paste over to scenario-based chapters (not yet available).
