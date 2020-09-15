@@ -1,5 +1,7 @@
 === September 15 Ad Hoc Telecon Meeting Notes
 
+Link to https://transcripts.gotomeeting.com/#/s/b1a2ecfbf8dcf8dc630fc6d66157396708d6f7ca12cab3080c164cd7f02b51bf[GoToMeeting recording].
+
 * Contrary to last week's recommendation, DO NOT use PlantUML. it won't render in the GitHub wiki pages.
 * High-Priority Homework Assignments (to be completed ASAP):
 ** Each participant should (if not already done) complete their section of the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Participant-San-Diego-Dataset-Assessments[Participant-San-Diego-Dataset-Assessments] checklist to confirm suitability of San Diego dataset.
