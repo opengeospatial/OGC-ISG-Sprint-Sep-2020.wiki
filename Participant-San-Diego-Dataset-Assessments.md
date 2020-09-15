@@ -24,11 +24,12 @@ Provide brief description(s) here:
 
 ### Cognitics
 
-- [x] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
-- [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
+- [ ] The San Diego CDB dataset is sufficient to meet all our anticipated needs.
+- [x] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of what we propose as an alternative.
 - [ ] The San Diego CDB dataset will not meet all of our needs, and we're providing a brief description of the help we need to find an alternative.
 
-Provide brief description(s) here:
+**We will be using data produced in Rapid3D via the GSA Dragonfly user interface.**
+
 
 ### Ecere
 
