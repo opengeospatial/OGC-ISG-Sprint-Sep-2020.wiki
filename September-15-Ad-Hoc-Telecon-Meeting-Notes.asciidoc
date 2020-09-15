@@ -4,9 +4,15 @@
 * High-Priority Homework Assignments (to be completed ASAP):
 ** Each participant should (if not already done) complete their section of the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Participant-San-Diego-Dataset-Assessments[Participant-San-Diego-Dataset-Assessments] checklist to confirm suitability of San Diego dataset.
 ** Each participant should (if not already done) complete their Scenario Page. Links to individual participant pages are listed in the  https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Scenario-:-All[Scenario : All Page].
+*** It would help if you could also identify here any ***dependencies on other participants***.
 * After completing the high-priority homework assignments:
 ** Create a separate Sprint Report chapter for each participant in the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Sprint%20Report[Sprint Report folder].
 *** If you're unsure how to do this, follow the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/Hexagon.adoc[Hexagon example].
 ** Then later (in the more mature report) we'll cut and paste over to scenario-based chapters (not yet available).
+* A SOFWERX Zoom capability will be made available as a standing telecon during Sprint Week.
+** Apparently Slack also has a telecon feature if you feel comfortable using that.
+** If you are aware that you'll need a telecon (for example, for a joint debugging session), and want help scheduling it, please ***let us know***.
+** It would help if you could identify (in your Scenario page) any dependencies on other participants.
+* Please continue to use the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[GitHub Issues] and Slack as needed.
 
 .
