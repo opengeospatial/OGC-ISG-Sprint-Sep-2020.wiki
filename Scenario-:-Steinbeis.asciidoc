@@ -8,9 +8,13 @@ In the ISG Sprint, we will develop the 3D web application called 3D Simulator (3
 
 In OGC 3D Container and Tiles API pilot, Steinbeis had successfully implemented the GeoVolumes API server to deliver geospatial resources supporting 3D Tiles, I3S, and CityGML formats in the area of New York City and other cities. This server (http://steinbeis-3dps.eu:8080/3DContainerTile/) supports the hierarchy and bounding box query through the collections and containers.  
 
-In this ISG sprint, we will expand the API mentioned above in the new server (http://steinbeis-3dps.eu/3DGeoVolumes) to serve the provided dataset given by OGC in the San Diego area and an open-source CityGML dataset of LoD 1 buildings of California. The dataset in the API will be available in standard formats such as 3D Tiles, I3S, glTF. The available geospatial datasets which are not in the visualization-ready formats such as CDB will be first converted to either glTF, 3D Tiles, or I3S before serving through the API. The draft hierarchical collections of Steinbeis GeoVolumes API is illustrated in the figure below. Different hierarchical structures can be added to this server to observe the most suitable and advantageous one.  
+In this ISG sprint, we will expand the API mentioned above in the new server (http://steinbeis-3dps.eu/3DGeoVolumes) to serve the provided dataset given by OGC in the San Diego area and an open-source CityGML dataset of LoD 1 buildings of California. The dataset in the API will be available in standard formats such as 3D Tiles, I3S, glTF. The available geospatial datasets which are not in the visualization-ready formats such as CDB will be first converted to either glTF, 3D Tiles, or I3S before serving through the API. The draft hierarchical collections of Steinbeis GeoVolumes API is illustrated in the figure below.
 
 image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/Steinbeis_structure1.JPG[Steinbeis Structure]
+
+Moreover, the different hierarchical structures of the GeoVolumes API can be added to the server to observe the most suitable and advantageous one. For example, the diagram below shows two ways of organizing the 3D models in the San Diego area on the server: 1. separate tree and building models and 2. combined tree and building models.
+
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/figures%20for%20wiki%20pages%20(not%20ER)/Steinbeis_Folder_Structure.png[Steinbeis Sample 3DGeoVolumes Structure]
 
 
 
