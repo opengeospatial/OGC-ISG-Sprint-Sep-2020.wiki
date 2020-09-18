@@ -80,44 +80,34 @@ NOTE: Here's the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pi
 | 3dContainerBboxQuery  | Query published 3dContainers by bbox extent | Client adds bbox parameter to 3dContainer URL, sends GET request to server. | Server receives GET request from client, returns 3dContainer document with "children" array of only highest level 3dContainer children whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered 3dContainer document
 |===
 
-== TIE Reports
+= TIE Reports
 
-=== *Cognitics*
+== *Cognitics*
 
 anchor:Cognitics-Cesium[]
 
 .*Cognitics-Cesium*
 20.09.21:: TBD
 
-=== *Cognitics*
-
 anchor:Cognitics-Cognitics[]
 
 .*Cognitics-Cognitics*
 20.09.21:: TBD
-
-=== *Cognitics*
 
 anchor:Cognitics-Ecere[]
 
 .*Cognitics-Ecere*
 20.09.21:: TBD
 
-=== *Cognitics*
-
 anchor:Cognitics-Helyx[]
 
 .*Cognitics-Helyx*
 20.09.21:: TBD
 
-=== *Cognitics*
-
 anchor:Cognitics-Steinbeis_New[]
 
 .*Cognitics-Steinbeis New*
 20.09.21:: TBD
-
-=== *Cognitics*
 
 anchor:Cognitics-Steinbeis_Existing[]
 
