@@ -71,9 +71,9 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
  
 
-= TIE Reports (will be expanded later)
+== TIE Reports (will be expanded later)
 
-== *Cognitics*
+=== *Cognitics*
 
 anchor:Cognitics-Cesium[]
 
