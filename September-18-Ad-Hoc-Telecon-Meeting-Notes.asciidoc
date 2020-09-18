@@ -17,7 +17,7 @@ Reminder: this repo is open to the public, so anything you share here is like sh
 === Roles
 
 * The role participants should play is not that of a "developer" but rather a "bug-fixing tester".
-* ... who can also describe GeoVolumes in plain English to non-experts.
+* ... who can also describe GeoVolumes implementations in plain English to non-experts.
 * ... and demonstrate end-user experiences in demos and video recordings.
 
 === (tentative) Report Inputs
