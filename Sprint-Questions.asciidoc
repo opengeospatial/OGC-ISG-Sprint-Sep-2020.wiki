@@ -5,6 +5,6 @@ The goal of this Sprint is to determine the robustness and completeness of the d
 1. Did you test any gaps in what was tested in the Pilot (and what was the outcome)?
 1. Did you test any extensions to the Pilot Spec?
 1. Did you test anything in cooperation with another participant?
-1. In cases where the Pilot Spec is defective or contains a gap or needs to be extended, did you document your findings so that a Change Request can be written against the Pilot Spec?
+1. In cases where the Pilot Spec was defective or confusing, contained a gap, or needs to be extended, did you document your findings so that a Change Request can be written against the Pilot Spec?
 1. Did you conduct any performance testing to gain insight into what bottlenecks might hinder scalability?
 1. Other testing that doesn't fall into any of these categories?
