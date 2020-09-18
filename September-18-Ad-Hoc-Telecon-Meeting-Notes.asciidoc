@@ -7,14 +7,10 @@ Link to   [GoToMeeting recording].
 * Monday 09:30 EDT Sprint Week mini-kickoff.
 * Tuesday-Thursday 09:30 "Morning" Stand Up Telecon.
 * Tuesday-Thursday time TBD "Afternoon" Stand Up Telecon.
-* Friday time TBD "Morning" Stand Up Telecon .
+* Friday time TBD "Morning" Stand Up Telecon.
 * Friday 12:30-15:00 Demo with Invited Guests.
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Standing-Zoom-Telecon-for-Sprint-Week[Standing Zoom telecon].
-** https://defensewerx.zoom.us/j/94824671708?pwd=ZVZPOWNrTVJ4UzBHVkg3ZVVtclg5QT09&from=msft[URL]
-** Phone: 312 626 6799
-** ID: 948 2467 1708
-** Passcode: 662860.
-* ... can also use Slack for multi-attendee telecons.
+** ... can also use Slack for multi-attendee telecons.
 
 ==== Roles
 
