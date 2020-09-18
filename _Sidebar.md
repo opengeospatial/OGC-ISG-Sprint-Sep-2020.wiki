@@ -1,4 +1,4 @@
-#### Scenarios - Alphabetical Participant List
+#### Participant Scenarios
 
 * [CAE](./Scenario-:-CAE)
 * [Cesium](./Scenario-:-Cesium)
