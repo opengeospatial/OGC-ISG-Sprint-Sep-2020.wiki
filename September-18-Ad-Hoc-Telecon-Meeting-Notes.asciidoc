@@ -1,6 +1,6 @@
 == September 18 Ad Hoc Telecon Meeting Notes "ISG Sprint Week prep: full team 'til 10:00 EDT, then core team"
 
-Link to   [GoToMeeting recording].
+Link to https://transcripts.gotomeeting.com/#/s/724b648fa198bb73196ff6369a809afdf262e0607855515377e390182ca15103[GoToMeeting recording].
 
 === Actions
 
