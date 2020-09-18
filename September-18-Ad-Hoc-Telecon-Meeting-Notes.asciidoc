@@ -2,7 +2,15 @@
 
 Link to   [GoToMeeting recording].
 
-Reminder: this repo is open to the public, so anything you share here is like sharing it with the whole world.
+=== Actions
+
+* *Scott* will send out calendar invites for the Daily Stand Up Telecon (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Standing-Zoom-Telecon-for-Sprint-Week[SOFWERX Zoom]).
+* *Scott* will create a TIE Table and Reports page (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports[draft]) using the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/TIE-Table-and-Reports[Pilot TIE Table and Reports] page as a pattern.
+* *Leonard* will create participant Daily Status Update wiki pages using the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] as a pattern.
+* *Participants* please review the Daily Status Update and TIE Table pages (once completed) and *_be prepared to discuss them on Monday's Stand Up_* call.
+* We've allocated 2.5 hours for next Friday's demo event (12:30-15:00), so there should be plenty of time to demonstrate work from all nine participants.
+** We might allow multiple demos per participant... just let Leonard and me know so we can plan the time accordingly.
+* Reminder: this repo is open to the public, so anything you share here is like sharing it with the whole world.
 
 === Sprint Week Schedule
 
