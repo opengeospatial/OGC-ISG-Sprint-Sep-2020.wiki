@@ -110,14 +110,14 @@ anchor:Cognitics-Helyx[]
 
 === *Cognitics*
 
-anchor:Cognitics-Steinbeis New[]
+anchor:Cognitics-Steinbeis_New[]
 
 .*Cognitics-Steinbeis New*
 20.09.21:: TBD
 
 === *Cognitics*
 
-anchor:Cognitics-Steinbeis Existing[]
+anchor:Cognitics-Steinbeis_Existing[]
 
 .*Cognitics-Steinbeis Existing*
 20.09.21:: TBD
