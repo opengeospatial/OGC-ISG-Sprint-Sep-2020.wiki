@@ -2,6 +2,8 @@
 
 == TIE Table
 
+The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services. These may be revised.
+
 [cols="6",width="90%",options="header"]
 |===
 | Service\Client | *Cognitics* | *Ecere* | *Helyx* | *Hexagon* | *Steinbeis*
