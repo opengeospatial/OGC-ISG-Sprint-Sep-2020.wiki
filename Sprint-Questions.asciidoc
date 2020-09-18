@@ -1,5 +1,6 @@
-The goal of this Sprint is to determine the robustness and completeness of the draft specification produced by the 3D Tiles API Pilot, aka GeoVolumes API. In the course of your work during the week you may come across issues or deficiencies in the draft specification. OGC needs these documented in the Sprint Report so the draft specification can be made better. In particular you should be able to answer each of the questions listed below. In some cases your answer may be _no_ or _not relevant_.
+The goal of this Sprint is to determine the robustness and completeness of the draft specification produced by the 3D Tiles API Pilot, aka GeoVolumes API. In the course of your work during the week you may come across issues or deficiencies in the draft specification. OGC needs these documented in the Sprint Report so the draft specification can be made better. In particular you should be able to answer each of the questions listed below. In some cases your answer may be *_no_* or *_not relevant_*.
 
+=== Questions
 1. Did you retest anything that was tested in the Pilot, but with a slight variation (and what was the outcome)?
 1. Did you test any gaps in what was tested in the Pilot (and what was the outcome)?
 1. Did you test any extensions to the Pilot Spec?
