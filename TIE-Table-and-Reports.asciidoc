@@ -1,0 +1,828 @@
+= DRAFT STILL UNDER CONSTRUCTION
+
+
+== TIE Table
+
+[cols="6",width="90%",options="header"]
+|===
+| Service\Client | *Ecere2D3D* | *Cognitics2D3D* | *Skymantics2D3D* | *Steinbeis3D* | *Cesium2D3D*
+
+
+| *SOCOM2D3D*
+
+  | link:#Ecere-SOCOM2D3D[TBD]
+  | link:#Cognitics-SOCOM2D3D[TBD]
+  | link:#Skymantics-SOCOM2D3D[TBD]
+  | link:#Steinbeis-SOCOM2D3D[TBD]
+  | link:#Cesium-SOCOM2D3D[TBD]
+| *SOCOM2D*
+
+  | link:#Ecere-SOCOM2D[TBD]
+  | link:#Cognitics-SOCOM2D[TBD]
+  | link:#Skymantics-SOCOM2D[TBD]
+  | link:#Steinbeis-SOCOM2D[TBD]
+  | link:#Cesium-SOCOM2D[TBD]
+| *Helyx*
+
+  | link:#Ecere-Helyx[+4/4]
+  | link:#Cognitics-Helyx[+4/6]
+  | link:#Skymantics-Helyx[+6/6]
+  | link:#Steinbeis-Helyx[+5/6]
+  | link:#Cesium-Helyx[+5/6]
+
+| *Ecere*
+
+  | link:#Ecere-Ecere[+4/4]
+  | link:#Cognitics-Ecere[+6/6]
+  | link:#Skymantics-Ecere[+4/6]
+  | link:#Steinbeis-Ecere[+4/6]
+  | link:#Cesium-Ecere[+5/6]
+
+| *Cognitics*
+
+  | link:#Ecere-Cognitics[+4/4]
+  | link:#Cognitics-Cognitics[+6/6]
+  | link:#Skymantics-Cognitics[+6/6]
+  | link:#Steinbeis-Cognitics[+6/6]
+  | link:#Cesium-Cognitics[+6/6]
+
+| *Skymantics*
+
+  | link:#Ecere-Skymantics[+4/4]
+  | link:#Cognitics-Skymantics[+6/6]
+  | link:#Skymantics-Skymantics[+6/6]
+  | link:#Steinbeis-Skymantics[+6/6]
+  | link:#Cesium-Skymantics[+6/6]
+
+
+| *Steinbeis*
+
+  | link:#Ecere-Steinbeis[+4/4]
+  | link:#Cognitics-Steinbeis[+6/6]
+  | link:#Skymantics-Steinbeis[+6/6]
+  | link:#Steinbeis-Steinbeis[+6/6]
+  | link:#Cesium-Steinbeis[+6/6]
+
+
+| *Cesium*
+
+  | link:#Ecere-Cesium[+4/4]
+  | link:#Cognitics-Cesium[+6/6]
+  | link:#Skymantics-Cesium[+6/6]
+  | link:#Steinbeis-Cesium[+6/6]
+  | link:#Cesium-Cesium[+6/6]
+
+
+| *Jenkins*
+
+  | link:#Ecere-Jenkins[TBD]
+  | link:#Cognitics-Jenkins[TBD]
+  | link:#Skymantics-Jenkins[TBD]
+  | link:#Steinbeis-Jenkins[TBD]
+  | link:#Cesium-Jenkins[TBD]
+
+|===
+
+== TIE Functions
+
+[cols="5",width="90%",options="header"]
+|===
+| Function | Description | Client Action | Server Response | Success Criterion
+| LandingPage | Request, receive, parse landing page | Form landing page request, parse response, display and/or act on it | Receive landing page request, response with accepted / requested format (f=json, html) | Client displays API "data" link and/or navigates to it
+| CollectionsInfo | Request, receive, parse array of 3dContainer json objects in Collections document | Follow "data" link in landing page and receive / parse / display Collections document | Receive URL dereference from client, return Collections document | Client displays in menu and/or map form the Collections document and constituent 3dContainers
+| 3dContainerInfo | Request, receive, parse a 3dContainer json document | Form 3dContainer request, parse response, display in client for user selection as menu and/or map | Receive request, form and return requested / acceptable format | Client displays and/or navigates to 3dContainer spatial extent, displays links to "contents" and "children"
+| 3dContentDistribution | Parse and resolve links in 3dContainer "content" array| Parse 3dContainer "content" array for user selection, then dereference selection and parse media returned by dereference | Return media referenced by the client with the media type specified in the link item. | Client displays content described and/or contained by the returned 2d / 3d media 
+| CollectionsBboxQuery  | Query published Collections by bbox extent | Client adds bbox parameter to Collections URL, sends GET request to server. | Server receives GET request from client, returns Collections document with collections array of only the highest level 3dContainers whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered Collections document.
+| 3dContainerBboxQuery  | Query published 3dContainers by bbox extent | Client adds bbox parameter to 3dContainer URL, sends GET request to server. | Server receives GET request from client, returns 3dContainer document with "children" array of only highest level 3dContainer children whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered 3dContainer document
+|===
+
+ 
+
+= TIE Reports
+
+== *Ecere2D3D*
+
+
+anchor:Ecere-SOCOM2D3D[]
+
+.*Ecere-SOCOM2D3D*
+
+
+20.04.03:: TBD
+
+anchor:Ecere-SOCOM2D[]
+
+.*Ecere-SOCOM2D*
+
+
+20.04.03:: TBD
+
+anchor:Ecere-Helyx[]
+
+.*Ecere-Helyx*
+
+20.04.10:: 1 -- Can go to Collections, follow to 3dtiles format, consume 3dtiles data
+20.05.29:: 4/4 -- Can go to Landing page, Follow to Collections, follow to 3dtiles format, consume 3dtiles data
+
+anchor:Ecere-Ecere[]
+
+.*Ecere-Ecere*
+
+20.04.03:: TBD
+20.05.04:: 1 -- Initial support for Tiles API approach (with CampPendleton CDB sample dataset).  Can go to Collections, follow to /tiles resource to discover links for tiles, download tiles (containing imagery, elevation, and points referencing 3D models). Can request models based on ums::feature::modelID property at /models/{modelID} (in E3D format for now). Can request textures used by models at /textures/{textureID}.{format} (in jpg, png or etc2 format) used by models. Client tesselates the elevation coverage into a terrain mesh, drapes imagery on it, and renders the models.
+20.05.29:: 4/4 -- Tested with new static server for NYC Buildings (maps.ecere.com/3DAPI). Can go to Landing page, follow to collections, follow to 3dtiles format, consume 3dtiles data. Tiles API approach with referenced buildings and textures still working as well (CampPendleton). 
+
+anchor:Ecere-Cognitics[]
+
+.*Ecere-Cognitics*
+
+20.04.03:: TBD
+20.05.03:: 1 -- Can go to Collections, follow to 3dtiles format, consume 3dtiles data.
+20.05.29:: 4/4 -- Can go to Landing page, Follow to collections, follow to 3dtiles format, consume 3dtiles data.
+
+anchor:Ecere-Skymantics[]
+
+.*Ecere-Skymantics*
+
+20.04.10:: Can go to Collections, follow to 3dtiles format, consume 3dtiles data
+20.04.17:: 0 -- No longer able to integrate. http://13.82.99.186:5050/ no longer has a /collections that the client is looking for, and even if it followed the rel=data link the format no longer match what the client supports.
+20.05.01:: 1 -- Can go to Collections, follow to 3dtiles format, consume 3dtiles data.
+20.05.29:: 4/4 -- Can go to Landing page, Follow to collections, follow to 3dtiles format, consume 3dtiles data.
+
+anchor:Ecere-Cesium[]
+
+.*Ecere-Cesium*
+
+20.04.10:: 1 -- Can go to Collections, follow to 3dtiles format, consume 3dtiles data
+20.05.29:: 4/4 -- Can go to Landing page, follow to collections, follow to 3dtiles format, consume 3dtiles data
+
+anchor:Ecere-Jenkins[]
+
+.*Ecere-Steinbeis*
+
+20.05.03:: 1 -- Can go to Collections, follow to 3dtiles format, consume 3dtiles data.
+20.05.29:: 4/4 -- Can go to Landing page, Follow to collections, follow to 3dtiles format, consume 3dtiles data.
+
+.*Ecere-Jenkins*
+
+20.04.03:: TBD
+
+== *Cognitics2D3D*
+
+
+anchor:Cognitics-SOCOM2D3D[]
+
+.*Cognitics-SOCOM2D3D*
+
+20.04.03:: TBD
+
+anchor:Cognitics-SOCOM2D[]
+
+.*Cognitics-SOCOM2D*
+
+20.04.03:: TBD
+
+anchor:Cognitics-Helyx[]
+
+.*Cognitics-Helyx*
+
+20.04.23:: 0 - cannot access helyx because they have pages that return html, not json
+
+Hi it's Anneley - we return both, you need to put an Accept: application/json in the HTTP Header - e.g.
+curl -H "Accept: application/json" -H "application/json+3dtiles" -H "application/json+i3s" 'http://helyxapache2.eastus.azurecontainer.io/collections/NewYork/NewYork-buildings/'
+
+Hi Anneley, it's Aaron Brinton. I can add this to our client, but it seems like this is a compliance problem for an API implementation. A client implementation of the API should be complete given only the API -- requiring a header doesn't provide interoperability.
+
+Hi Aaron, I asked this as issue #42 to see where to go from here - according to consensus so far how we've implemented it is in keeping with OGC API Common - is this an issue you need to raise with OGC API Common? Either way, I have tried implementing something with parameter weightings to see if you can return json as standard on your client side, whilst still returning html to the browser... can you let me know if this has made a difference? Might have to clear any cache
+
+20.05.08:: 0 - doesn't use spatial bbox object (oapi_common)
+20.05.14:: +1/6
+- LandingPage: PASS (had to accept data element with missing link type in landing page)
+- CollectionsInfo: FAIL: missing content array
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: TODO
+- CollectionsBboxQuery: TODO
+- 3dContainerBboxQuery: UNUSED
+
+20.05.21::
+Hi, I've implemented the content array I believe, can you check whether this passes now? Thanks
+20.05.21:: +1/6 status/results identical to last week - will retest
+20.05.21::
+Believe it might have been where I put the content in the JSON that wasn't right. I've adapted, let's see if it works now.
+20.05.22::
++3/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: FAIL (no filtering by bbox)
+- 3dContainerBboxQuery: UNUSED
+
+20.05.28::
++4/6
+- CollectionsBboxQuery: FAIL: no bbox filtering
+- 3dContainerBboxQuery: FAIL: no bbox filtering
+
+20.06.03::
+bbox functionality now added, please check at your end
+
+anchor:Cognitics-Ecere[]
+
+.*Cognitics-Ecere*
+
+20.05.08:: 0 - doesn't contain any rel=data links
+20.05.14:: +1/6
+- LandingPage: PASS
+- CollectionsInfo: FAIL: missing content array
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: TODO
+- CollectionsBboxQuery: TODO
+- 3dContainerBboxQuery: UNUSED
+20.05.21:: +1/6 status/results identical to last week
+20.05.28::
++1/6 (unchanged from last week)
+- LandingPage: PASS
+- CollectionsInfo: FAIL: missing content array
+- 3dContainerInfo: BLOCKED
+- 3dContentDistribution: BLOCKED
+- CollectionsBboxQuery: BLOCKED
+- 3dContainerBboxQuery: BLOCKED
+20.05.29:: +6/6
+
+anchor:Cognitics-Cognitics[]
+
+.*Cognitics-Cognitics*
+
+20.04.23:: +1
+20.05.08:: +1
+20.05.14:: +1
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: UNUSED
+20.05.21:: +6/6 status/results identical to last week
+20.05.28:: +6/6
+
+anchor:Cognitics-Skymantics[]
+
+.*Cognitics-Skymantics*
+
+20.04.23:: 0 - cannot access skymantics because they don't have collections
+20.05.08:: +1
+20.05.14:: +1/6
+- LandingPage: PASS
+- CollectionsInfo: FAIL: internal server error (it appears to require a 3D bbox and is failing on a 2D bbox)
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: TODO
+- CollectionsBboxQuery: TODO
+- 3dContainerBboxQuery: UNUSED
+20.05.15:: +6/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS (had to modify client bbox query to be 3D rather than 2D)
+- 3dContainerBboxQuery: PASS
+20.05.21:: +6/6 status/results identical to last week
+20.05.28:: +6/6
+
+anchor:Cognitics-Steinbeis[]
+
+.*Cognitics-Steinbeis*
+
+20.04.23:: 0 - cannot access steinbeis because their spatial element is a dictionary (bbox) rather than an array of arrays
+20.05.08:: 0 - doesn't contain any rel=data links (only rel=item)
+20.05.14:: +2/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: FAIL: content object link is 'url' instead of 'uri'
+    ref: https://github.com/CesiumGS/3d-tiles/blob/master/specification/schema/tile.content.schema.json
+- CollectionsBboxQuery: FAIL: no filtering by bbox
+- 3dContainerBboxQuery: UNUSED
+20.05.21:: +2/6 status/results identical to last week
+20.05.28::
++5/6
+- 3dContentDistribution: FAIL: content object link is 'url' instead of 'uri'
+anchor:Cognitics-Cesium[]
+20.05.29:: +6/6 added hack to accept url as an alternative to uri in 3d-tiles - Aaron Brinton
+
+.*Cognitics-Cesium*
+
+20.04.23:: +1 - can successfully retrieve the collections and 3dtiles nyc buildings for hypotheticalhorse
+20.05.08:: 0 - doesn't use spatial bbox object (oapi_common)
+20.05.14:: +1/6
+- LandingPage: PASS
+- CollectionsInfo: FAIL: doesn't use spatial bbox object (oapi_common)
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: TODO
+- CollectionsBboxQuery: TODO
+- 3dContainerBboxQuery: UNUSED
+20.05.21:: +1/6 status/results identical to last week
+20.05.22::
++4/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: UNUSED
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: UNUSED
+20.05.28:: +6/6
+
+anchor:Cognitics-Jenkins[]
+
+.*Cognitics-Jenkins*
+
+20.04.03:: TBD
+
+== *Skymantics2D3D*
+
+anchor:Skymantics-SOCOM2D3D[]
+
+.*Skymantics-SOCOM2D3D*
+
+20.04.03:: TBD
+
+anchor:Skymantics-SOCOM2D[]
+
+.*Skymantics-SOCOM2D*
+
+20.04.03:: TBD
+
+anchor:Skymantics-Helyx[]
+
+.*Skymantics-Helyx*
+
+20.04.24:: Got an error "Cross-Origin Request Blocked [...] CORS header 'Access-Control-Allow-Origin' missing"
+Please try now - I think we fixed this on Friday. Make sure you clear your cache.
+
+… Having just looked at the client it looks like it's working? For the New York buildings anyway.
+
+20.04.30:: I can go to Collections, follow the links and consume 3dtiles data. There seems to be a problem with Montreal/Montreal-lidar collection but it looks like a format compatibility issue with Luciad RIA and not a matter for the TIEs. I will discuss it with Luciad support staff.
+I am also experimenting with the i3s-to-3dtiles transformation tool by Cesium, to test the possibility of adding I3S support for Luciad RIA.
+
+20.05.08:: Skymantics client starts now at landing page and browses through the API to find the data. It finds the Collections, follows the links and consumes the data. Rendering issues with the Montreal/Montreal-lidar collection that are being reported to Luciad's product team.
+
+I found the problem with the Montreal/Montreal-lidar collection: the data link does not provide the data (as expected) but information on access token to fetch the data. I have manually added it for the client to fetch it, though I am not sure whether this is the correct way to do it.
+
+20.05.22:: I am now using the pass through that Cesium has developed so you should no longer need to fetch the token.
+
+20.05.22:: +4/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS (Note: contents have two elements with rel="original")
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: FAIL
+- 3dContainerBboxQuery: TBD
+
+20.06.03::
+bbox functionality now added, please check at your end
+
+20.06.05:: +6/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS (Note: contents have two elements with rel="original")
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS (no children)
+
+Note: Helyx API applies the bbox filter so that only if a collection is entirely within the 3D bbox, then it is included in the response. Our client's min height is fixed at 0, meaning that all collections with min height<0 will never be fully within the 3D bbox. I changed our client so that when max height = 0, then the bbox is 2D and we can pass the TIEs.
+
+anchor:Skymantics-Ecere[]
+
+.*Skymantics-Ecere*
+
+20.04.30:: I can go to Collections and list the content but the client cannot find 3dtiles data.
+
+20.05.08:: Skymantics client starts now at landing page and browses through the API to find the data. The landing page provided by Ecere in the pilot's wiki page (http://maps.ecere.com/geoapi/collections/CampPendleton?f=json) is the Collections page, not the landing page. Besides, the client still cannot find 3dtiles data.
+
+20.05.22:: +1/6
+- LandingPage: PASS
+- CollectionsInfo: FAIL (No content found)
+- 3dContainerInfo: TBD
+- 3dContentDistribution: TBD
+- CollectionsBboxQuery: TBD
+- 3dContainerBboxQuery: TBD
+
+29.05.22:: +4/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: FAIL
+- 3dContainerBboxQuery: TBD
+
+anchor:Skymantics-Cognitics[]
+
+.*Skymantics-Cognitics*
+
+20.04.30:: Got an error "Cross-Origin Request Blocked [...] CORS header 'Access-Control-Allow-Origin' missing"
+
+Hello, it's Michala.  Aaron made the requisite changes such that any client trying to do a CORS request from us should work now. (May 6)
+
+20.05.08:: Skymantics client starts now at landing page and browses through the API to find the data. It finds the Collections, follows the links and consumes the data. Everything is working fine.
+
+20.05.22:: +6/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS (no children hierarchy)
+
+anchor:Skymantics-Skymantics[]
+
+.*Skymantics-Skymantics*
+
+20.04.10:: Success with the Skymantics test client and server
+
+20.05.08:: Skymantics client starts now at landing page and browses through the API to find the data. It finds the Collections, follow the links and consume the data. Rendering issues with the Malalison collection that are being reported to Luciad's product team.
+
+20.05.22:: +6/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS
+
+anchor:Skymantics-Steinbeis[]
+
+.*Skymantics-Steinbeis*
+
+20.04.23:: Skymantics client expects the collections to follow the schema in the proposal, with metadata inside a "3dcontainers" property.
+
+20.04.30:: I can go to Collections and list the content but the client cannot find 3dtiles data. Two options to fix it at the collection resource:
+. in "content" the client would look for direct links to the content, instead of the collections. Also, it will expect "rel" values "original" or "alternate"
+. in "links" the client expects to find "rel" value of "self" for the link to the specific collection and "items" for the direct link to the content (at this moment, the "rel" value for "self" is pointing at the parent collections resource and "item" to the specific collection; there is no direct link to the content)
+
+I am accessing the following endpoint http://steinbeis-3dps.eu:8080/3DContainerTile/collections Please, let me know if I got the wrong address. Address is correct, need to be checked in detail with Preston.
+
+20.05.08:: Skymantics client starts now at landing page and browses through the API to find the data. It gets a Json parse error when accessing the landing page (http://steinbeis-3dps.eu:8080/3DContainerTile/), probably because it is not getting Json back. When accessing directly the Collections resources, it can follow the links and consume the data. The I3S data have rendering problems (going through the I3S-to-3DTiles tool) which are being reported to Luciad's product team.
+
+20.05.14:: Skymantics client starts at landing page and browses through the API to find the data. It finds the Collections, follow the links and consume the data.
+
+20.05.22:: +6/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS (Note: content has two elements with rel="original")
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS (no children hierarchy)
+
+anchor:Skymantics-Cesium[]
+
+.*Skymantics-Cesium*
+
+20.04.23:: Skymantics client expects the collections to follow the schema in the proposal, with metadata inside a "3dcontainers" property.
+
+20.04.30:: I can go to Collections, follow the links and consume 3dtiles data. I have to add Cesium proxy by hand to the link due to CORS issues in the i3s-to-3dtiles tool, but I do not consider it a TIE issue.
+I am also experimenting with the i3s-to-3dtiles transformation tool to render i3s data and it is working to some extent: the layer is generated and something is rendered. I will discuss with RIA support team to improve the rendering.
+
+20.05.08:: Skymantics client starts now at landing page and browses through the API to find the data. It finds the Collections, follows the links and consumes the data. Rendering issues with the WaratahStation collections (both are going through the I3S-to3DTiles tool) that are being reported to Luciad's product team.
+
+20.05.22:: +6/6
+- LandingPage: PASS
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS (no children hierarchy)
+
+anchor:Skymantics-Jenkins[]
+
+.*Skymantics-Jenkins*
+
+20.04.03:: TBD
+
+== Steinbeis3D*
+
+1.5.2020
+video recording of TIE 
+https://1drv.ms/v/s!AmLiprCs46qqhMF8XsO18UMuMPO7UQ?e=NeOuvA
+
+anchor:Steinbeis-SOCOM2D3D[]
+
+.*Steinbeis-SOCOM2D3D*
+
+20.04.03:: TBD
+
+anchor:Steinbeis-SOCOM2D[]
+
+.*Steinbeis-SOCOM2D*
+
+20.04.03:: TBD
+
+anchor:Steinbeis-Helyx[]
+
+.*Steinbeis-Helyx*
+20.05.29:: 5/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: Fail
+- 3dContainerBboxQuery: (No Child)
+
+20.05.21:: 5/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: Fail
+- 3dContainerBboxQuery: (No Child)
+
+20.05.14:: 4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: ToDo
+- 3dContainerBboxQuery: ToDo
+
+20.05.12::
+- Successfully access Heylx 3D Tiles/ and i3s!! Thx for Anneley's help!
+20.05.08::
+- Successfully access Helyx NewYork 3D Tiles, but i3s layers from Helyx are not accessible anymore. 🤔😭
+20.05.05::
+- Successfully access Helyx NewYork 3D Tiles and i3s
+20.05.01::
+- STT Client success access Helyx NewYork 3D Tiles, 
+- Error access to i3s layers (Helyx NewYork, Montreal) because of the CORS block.
+- Error access to Cesium Asset Montreal-lidar.
+
+Hi it's Anneley - All the CORS aspects are unblocked on our side - I believe it may be the different server you are using for the i3s requests / responses (express versus apache?), maybe this is not passing on the headers? As it works for the 3dTiles service which is in exactly the same location with the same service rules?
+
+20.04.24::
+0 - We have developed a new client that visualizes both 3D Tiles and I3S using deck.gl. The client is able to visualize an NY 3D Tiles dataset, and one NY I3S dataset directly, but currenty it fails to load items from Cesium (Hypothetical Horse)/ Helyx / STT server. So this is still work in progress.
+
+20.06.03::
+bbox functionality now added, please check at your end
+
+anchor:Steinbeis-Ecere[]
+
+.*Steinbeis-Ecere*
+20.05.29:: 4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: Fail
+- 3dContainerBboxQuery: Fail
+
+20.05.21:: 1/6
+- LandingPage: PASS 
+- CollectionsInfo: TODO
+- 3dContainerInfo: TODO
+- 3dContentDistribution: TODO
+- CollectionsBboxQuery: TODO
+- 3dContainerBboxQuery: TODO
+20.05.14:: 1/6
+- LandingPage: PASS 
+- CollectionsInfo: TODO
+- 3dContainerInfo: TODO
+- 3dContentDistribution: TODO
+- CollectionsBboxQuery: TODO
+- 3dContainerBboxQuery: TODO
+20.05.11:: +0.5 — The STT client is able to query API successfully, but it does not find any 3D containers containing 3D Tiles.
+20.04.03:: TBD
+
+anchor:Steinbeis-Cognitics[]
+
+.*Steinbeis-Cognitics*
+20.05.21:: 6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS
+
+20.05.14:: 4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: ToDo
+- 3dContainerBboxQuery: ToDo
+
+20.05.08::
++1 Working well
+
+20.05.01::
+- Error loading the tileset because of the CORS block.
+- Hello, it's Michala.  Aaron made the requisite changes such that any client trying to do a CORS request from us should work now. (May 6)
+
+20.04.03:: TBD
+
+anchor:Steinbeis-Skymantics[]
+
+.*Steinbeis-Skymantics*
+20.05.21:: 6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS
+
+20.05.14:: 4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: ToDo
+- 3dContainerBboxQuery: ToDo
+
+20.05.08::
++1 Working well
+20.05.01::
+- STT Client success access Skymantics NewYork 3D Tiles 
+- STT Client success access Skymantics Malalison 3D Tiles
+
+20.04.03:: TBD
+
+anchor:Steinbeis-Steinbeis[]
+
+.*Steinbeis-Steinbeis*
+20.05.21:: 6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS
+
+20.05.14:: 4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: ToDo
+- 3dContainerBboxQuery: ToDo
+
+20.05.08::
++1 Working well
+20.05.01::
+- Success for both NewYork 3D Tiles and i3s 
+- Working on new Deck.gl Client to support both 3D Tiles and i3s 
+
+20.04.24::
+Report
+
+anchor:Steinbeis-Cesium[]
+
+.*Steinbeis-Cesium*
+20.05.21:: 6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS
+
+20.05.14:: 4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: ToDo
+- 3dContainerBboxQuery: ToDo
+
+20.05.08::
+- Working well with all 3D Tiles layers
+- Have an issue to access i3s layer through ArcGIS for JavaScript layer
+20.05.01::
+- Success loading NewYork 3D Tiles
+- Error loading WaratahStation for both 3D Tiles and i3s because of CORS disable.
+20.04.24::
+We have developed a new client that visualizes both 3D Tiles and I3S using deck.gl. The client is able to visualize a NY 3D Tiles dataset, and one NY I3S dataset directly, but currently, it fails to load items from Cesium (Hypothetical Horse)/ Helyx / STT server. So this is still work in progress.
+
+anchor:Steinbeis-Jenkins[]
+
+.*Steinbeis-Jenkins*
+
+20.04.03:: TBD
+
+
+
+== *Cesium2D3D*
+
+
+anchor:Cesium-SOCOM2D3D[]
+
+.*Cesium-SOCOM2D3D*
+
+20.04.03:: TBD
+
+anchor:Cesium-SOCOM2D[]
+
+.*Cesium-SOCOM2D*
+
+20.04.03:: TBD
+
+anchor:Cesium-Helyx[]
+
+.*Cesium-Helyx*
+
+20.04.10:: +1 -- client able to connect to server, discover the datasets available and visualize them in 3D Tiles format. Some datasets don't work because the links appear to be broken.
+20.05.29:: +5/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS (note: individual collection pages are substantially different from collection records in /collections)
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: FAIL (bbox parameter does not do any filtering)
+- 3dContainerBboxQuery: N/A (no children)
+
+20.06.03::
+bbox now added, please check
+
+anchor:Cesium-Ecere[]
+
+.*Cesium-Ecere*
+
+20.05.08:: +0.5 -- Client is able to query API successfully, but it does not find any 3D containers containing 3D Tiles.
+20.05.29:: +5/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: FAIL (bbox parameter does not do any filtering)
+- 3dContainerBboxQuery: N/A (no children)
+
+anchor:Cesium-Cognitics[]
+
+.*Cesium-Cognitics*
+
+20.04.03:: +1 -- Integration working well.
+20.05.29:: +5/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: N/A (no children)
+
+anchor:Cesium-Skymantics[]
+
+.*Cesium-Skymantics*
+
+20.04.10:: +1 -- client able to connect to server, discover the datasets available and visualise them in 3D Tiles format. However, missing `id` property means only one dataset shows up in the current implementation of the client.
+20.04.17:: 0 -- No longer able to integrate. http://13.82.99.186:5050/3dcontainer/ has a top-level `3dcontainer` property that is unexpected by the client and is not specified by https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/3D-Container-Recommendation[the recommendation].
+20.05.01:: +1 -- Working again for dataset discovery and visualization.
+20.05.29:: +4/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: FAIL (bbox parameter http://13.82.99.186:5050/collections/?bbox=-74.021%2C40.701%2C-73.99%2C40.775 causes 500 error)
+- 3dContainerBboxQuery: FAIL (bbox parameter http://13.82.99.186:5050/collections/Westworld/?bbox=-74.021%2C40.701%2C-73.99%2C40.775 causes 500 error)
+20.06.12:: +6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: PASS
+
+* NYC collection is now a child of Westworld 3DContainer and the URLs were updated accordingly. The URL should be http://13.82.99.186:5050/collections/Westworld/NYC/3DTiles/ *Update:* I found the bug. It is now fixed
+* The Skymantics server expects a 3D bbox. It rejects queries with a 2D bbox. Should it be an acceptable query?
+
+Hi Skymantics team! Yes I think the bbox query parameter is meant to support _either_ a 2D or a 3D query. See https://app.swaggerhub.com/apis-docs/timothy-miller/OGC_3DContainer_Tile_API_Pilot/0.0.1#/OGC3DContainerAPI/describe3DContainers. It describes coordinate axis 3 as optional. -@kring
+
+Hi Cesium team! You are right. It has been fixed and it should be working now. Thanks!
+
+anchor:Cesium-Steinbeis[]
+
+.*Cesium-Steinbeis*
+
+20.04.10:: 0 -- Not able to integrate. Landing page has a top-level `consistsOf` property that is not expected by the client and is not specified by https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/3D-Container-Recommendation[the recommendation].
+20.05.08:: +0.5 -- Able interface directly with http://steinbeis-3dps.eu:8080/3DContainerTile/collections/. However, the landing page (http://steinbeis-3dps.eu:8080/3DContainerTile/) is not returning JSON even with `Accept: application/json` or `?f=json`. Also, the 3D Tiles tileset.json has absolute paths which defeats my client's ability to proxy requests to individual tiles. The proxy is required because my client is hosted at an `https` URL and the server is `http`, so browser security restrictions prevent direct access.
+20.05.29:: +6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: N/A (no children)
+
+anchor:Cesium-Cesium[]
+
+.*Cesium-Cesium*
+
+20.04.10:: +1
+20.05.29:: 6/6
+- LandingPage: PASS 
+- CollectionsInfo: PASS
+- 3dContainerInfo: PASS
+- 3dContentDistribution: PASS
+- CollectionsBboxQuery: PASS
+- 3dContainerBboxQuery: N/A (no children)
+
+anchor:Cesium-Jenkins[]
+
+.*Cesium-Jenkins*
+20.04.03:: TBD
+.
