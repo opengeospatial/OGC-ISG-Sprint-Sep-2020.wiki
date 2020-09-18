@@ -1,8 +1,8 @@
 = INITIAL DRAFT STILL UNDER CONSTRUCTION
 
-== TIE Table (may be revised)
+== TIE Table
 
-The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services. These may be revised.
+The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services. These may need to be updated.
 
 [cols="6",width="90%",options="header"]
 |===
@@ -53,7 +53,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 |===
 
-== TIE Functions (need to add new functions for the sprint)
+== TIE Functions
 
 [cols="5",width="90%",options="header"]
 |===
@@ -78,15 +78,48 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 | 3dContainerBboxQuery  | Query published 3dContainers by bbox extent | Client adds bbox parameter to 3dContainer URL, sends GET request to server. | Server receives GET request from client, returns 3dContainer document with "children" array of only highest level 3dContainer children whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered 3dContainer document
 |===
 
- 
-
-== TIE Reports (will be expanded later)
+== TIE Reports
 
 === *Cognitics*
 
 anchor:Cognitics-Cesium[]
 
 .*Cognitics-Cesium*
+20.09.21:: TBD
+
+=== *Cognitics*
+
+anchor:Cognitics-Cognitics[]
+
+.*Cognitics-Cognitics*
+20.09.21:: TBD
+
+=== *Cognitics*
+
+anchor:Cognitics-Ecere[]
+
+.*Cognitics-Ecere*
+20.09.21:: TBD
+
+=== *Cognitics*
+
+anchor:Cognitics-Helyx[]
+
+.*Cognitics-Helyx*
+20.09.21:: TBD
+
+=== *Cognitics*
+
+anchor:Cognitics-Steinbeis New[]
+
+.*Cognitics-Steinbeis New*
+20.09.21:: TBD
+
+=== *Cognitics*
+
+anchor:Cognitics-Steinbeis Existing[]
+
+.*Cognitics-Steinbeis Existing*
 20.09.21:: TBD
 
 .
