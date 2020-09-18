@@ -38,18 +38,18 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Steinbeis-Helyx[TBD]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
 
-  | link:#Cognitics-Steinbeis[TBD]
-  | link:#Ecere-Steinbeis[TBD]
-  | link:#Helyx-Steinbeis[TBD]
-  | link:#Hexagon-Steinbeis[TBD]
-  | link:#Steinbeis-Steinbeis[TBD]
+  | link:#Cognitics-Steinbeis_New[TBD]
+  | link:#Ecere-Steinbeis_New[TBD]
+  | link:#Helyx-Steinbeis_New[TBD]
+  | link:#Hexagon-Steinbeis_New[TBD]
+  | link:#Steinbeis-Steinbeis_New[TBD]
 | *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
-  | link:#Cognitics-Steinbeis[TBD]
-  | link:#Ecere-Steinbeis[TBD]
-  | link:#Helyx-Steinbeis[TBD]
-  | link:#Hexagon-Steinbeis[TBD]
-  | link:#Steinbeis-Steinbeis[TBD]
+  | link:#Cognitics-Steinbeis_Existing[TBD]
+  | link:#Ecere-Steinbeis_Existing[TBD]
+  | link:#Helyx-Steinbeis_Existing[TBD]
+  | link:#Hexagon-Steinbeis_Existing[TBD]
+  | link:#Steinbeis-Steinbeis_Existing[TBD]
 
 |===
 
