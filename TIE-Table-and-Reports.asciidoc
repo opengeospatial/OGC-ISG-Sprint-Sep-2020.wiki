@@ -1,6 +1,6 @@
-= INITIAL DRAFT STILL UNDER CONSTRUCTION
+(INITIAL DRAFT STILL UNDER CONSTRUCTION)
 
-== TIE Table
+= TIE Table
 
 The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services. These may need to be updated.
 
@@ -55,7 +55,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 |===
 
-== TIE Functions
+= TIE Functions
 
 [cols="5",width="90%",options="header"]
 |===
