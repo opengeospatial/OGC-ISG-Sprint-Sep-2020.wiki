@@ -63,12 +63,12 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 5+| *New Functions for the Sprint*
 
-| 3D models & elevation data updates | (description) | (client action) | (server response) | (success criterion)
-| Tiles API implicit tiling scheme (aka tile matrix set) | (description) | (client action) | (server response) | (success criterion)
-| Chained/versioned CDB with changes/updates | (description) | (client action) | (server response) | (success criterion)
-| Testing generated quantized terrain mesh in Cesium? | (description) | (client action) | (server response) | (success criterion)
-| Query urban structure to capture moving sensors (Steinbeis servers & CesiumJS)| | | | 
-| Uses CDB to 3D Tiles from CAE and Cesium (maybe) | (description) | (client action) | (server response) | (success criterion)
+| ?? 3D models & elevation data updates | (description) | (client action) | (server response) | (success criterion)
+| ?? Tiles API implicit tiling scheme (aka tile matrix set) | (description) | (client action) | (server response) | (success criterion)
+| ?? Chained/versioned CDB with changes/updates | (description) | (client action) | (server response) | (success criterion)
+| ?? Testing generated quantized terrain mesh in Cesium? | (description) | (client action) | (server response) | (success criterion)
+| ?? Query urban structure to capture moving sensors (Steinbeis servers & CesiumJS)| | | | 
+| ?? Uses CDB to 3D Tiles from CAE and Cesium (maybe) | (description) | (client action) | (server response) | (success criterion)
 
 5+| *Functions from the Pilot*
 
