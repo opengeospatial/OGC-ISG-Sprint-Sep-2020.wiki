@@ -10,7 +10,7 @@ Participants in the 3D Data Container and Tiles API Pilot work stood up several 
 |Cesium | https://map.hypotheticalhorse.com/ | Client
 |Cognitics |http://cdb.cognitics.net:3000/ | _n/a_
 |Ecere | http://maps.ecere.com/ogcapi |/collections/SanDiegoCDB in particular, with Tiles API and GeoVolumes/3D Tiles
-|Ecere |https://maps.ecere.com/3DAPI/ |New York City 3D Tiles dataset 
+|Ecere |https://maps.ecere.com/3DAPI/ |New York City 3D Tiles dataset (static server)
 |Helyx |http://helyxapache2.eastus.azurecontainer.io/ | _n/a_
 |Skymantics |http://13.82.99.186:5050/ | _n/a_
 |Steinbeis |https://steinbeis-3dps.eu/3DGeoVolumes | New Steinbeis 3D GeoVolumes server for OGC-ISG 
