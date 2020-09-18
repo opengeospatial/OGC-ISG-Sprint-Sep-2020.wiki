@@ -12,13 +12,13 @@ Link to   [GoToMeeting recording].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Standing-Zoom-Telecon-for-Sprint-Week[Standing Zoom telecon].
 ** ... can also use Slack for multi-attendee telecons.
 
-==== Roles
+=== Roles
 
 * The role participants should play is not that of a "developer" but rather a "bug-fixing tester".
 * ... who can also describe GeoVolumes in plain English to non-experts.
 * ... and demonstrate end-user experiences in demos and video recordings.
 
-==== (tentative) Report Inputs
+=== (tentative) Report Inputs
 
 * Executive Summary (you can include this in your own chapter for starters).
     *  Non-expert audience (plain-English narrative).
@@ -34,8 +34,9 @@ Link to   [GoToMeeting recording].
         *  See https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] for guidance.
     *  Detailed Future Recommendations (consider any stretch goals that you weren't able to reach).
 
-*  .
-    *  .
+=== Any Other Business
 
+*  .
+**  .
 
 .
