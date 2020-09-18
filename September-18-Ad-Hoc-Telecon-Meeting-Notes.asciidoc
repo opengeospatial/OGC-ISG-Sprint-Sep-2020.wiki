@@ -2,6 +2,8 @@
 
 Link to   [GoToMeeting recording].
 
+Reminder: this repo is open to the public, so anything you share here is like sharing it with everyone.
+
 === Sprint Week Schedule
 
 * Monday 09:30 EDT Sprint Week mini-kickoff.
