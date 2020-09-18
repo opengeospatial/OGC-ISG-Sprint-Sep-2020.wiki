@@ -10,7 +10,7 @@ Reminder: this repo is open to the public, so anything you share here is like sh
 * Tuesday-Thursday 09:30 "Morning" Stand Up Telecon.
 * Tuesday-Thursday time TBD "Afternoon" Stand Up Telecon.
 * Friday time TBD "Morning" Stand Up Telecon.
-* Friday 12:30-15:00 Demo with Invited Guests.
+* Friday 12:30-15:00 EDT Demo with Invited Guests.
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Standing-Zoom-Telecon-for-Sprint-Week[Standing Zoom telecon].
 ** ... can also use Slack for multi-attendee telecons.
 
