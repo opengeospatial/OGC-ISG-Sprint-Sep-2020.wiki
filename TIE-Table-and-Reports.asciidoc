@@ -59,6 +59,10 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 |===
 | Function | Description | Client Action | Server Response | Success Criterion
 
+5+| *New Functions for the Sprint*
+
+| . | . | . | . | .
+
 5+| *Functions from the Pilot*
 
 | LandingPage | Request, receive, parse landing page | Form landing page request, parse response, display and/or act on it | Receive landing page request, response with accepted / requested format (f=json, html) | Client displays API "data" link and/or navigates to it
