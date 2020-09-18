@@ -34,7 +34,7 @@ Reminder: this repo is open to the public, so anything you share here is like sh
 ** Screenshots.
 ** Detailed Findings.
 *** See https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] for guidance.
-** Detailed Future Recommendations (consider any stretch goals that you weren't able to reach).
+** Detailed Future Recommendations (including any stretch goals that you weren't able to reach).
 
 === Any Other Business
 
