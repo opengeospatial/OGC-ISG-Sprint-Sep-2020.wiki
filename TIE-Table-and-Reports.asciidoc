@@ -114,4 +114,132 @@ anchor:Cognitics-Steinbeis_Existing[]
 .*Cognitics-Steinbeis Existing*
 20.09.21:: TBD
 
+== *Ecere*
+
+anchor:Ecere-Cesium[]
+
+.*Ecere-Cesium*
+20.09.21:: TBD
+
+anchor:Ecere-Cognitics[]
+
+.*Ecere-Cognitics*
+20.09.21:: TBD
+
+anchor:Ecere-Ecere[]
+
+.*Ecere-Ecere*
+20.09.21:: TBD
+
+anchor:Ecere-Helyx[]
+
+.*Ecere-Helyx*
+20.09.21:: TBD
+
+anchor:Ecere-Steinbeis_New[]
+
+.*Ecere-Steinbeis New*
+20.09.21:: TBD
+
+anchor:Ecere-Steinbeis_Existing[]
+
+.*Ecere-Steinbeis Existing*
+20.09.21:: TBD
+
+== *Helyx*
+
+anchor:Helyx-Cesium[]
+
+.*Helyx-Cesium*
+20.09.21:: TBD
+
+anchor:Helyx-Cognitics[]
+
+.*Helyx-Cognitics*
+20.09.21:: TBD
+
+anchor:Helyx-Ecere[]
+
+.*Helyx-Ecere*
+20.09.21:: TBD
+
+anchor:Helyx-Helyx[]
+
+.*Helyx-Helyx*
+20.09.21:: TBD
+
+anchor:Helyx-Steinbeis_New[]
+
+.*Helyx-Steinbeis New*
+20.09.21:: TBD
+
+anchor:Helyx-Steinbeis_Existing[]
+
+.*Helyx-Steinbeis Existing*
+20.09.21:: TBD
+
+== *Hexagon*
+
+anchor:Hexagon-Cesium[]
+
+.*Hexagon-Cesium*
+20.09.21:: TBD
+
+anchor:Hexagon-Cognitics[]
+
+.*Hexagon-Cognitics*
+20.09.21:: TBD
+
+anchor:Hexagon-Ecere[]
+
+.*Hexagon-Ecere*
+20.09.21:: TBD
+
+anchor:Hexagon-Helyx[]
+
+.*Hexagon-Helyx*
+20.09.21:: TBD
+
+anchor:Hexagon-Steinbeis_New[]
+
+.*Hexagon-Steinbeis New*
+20.09.21:: TBD
+
+anchor:Hexagon-Steinbeis_Existing[]
+
+.*Hexagon-Steinbeis Existing*
+20.09.21:: TBD
+
+== *Steinbeis*
+
+anchor:Steinbeis-Cesium[]
+
+.*Steinbeis-Cesium*
+20.09.21:: TBD
+
+anchor:Steinbeis-Cognitics[]
+
+.*Steinbeis-Cognitics*
+20.09.21:: TBD
+
+anchor:Steinbeis-Ecere[]
+
+.*Steinbeis-Ecere*
+20.09.21:: TBD
+
+anchor:Steinbeis-Helyx[]
+
+.*Steinbeis-Helyx*
+20.09.21:: TBD
+
+anchor:Steinbeis-Steinbeis_New[]
+
+.*Steinbeis-Steinbeis New*
+20.09.21:: TBD
+
+anchor:Steinbeis-Steinbeis_Existing[]
+
+.*Steinbeis-Steinbeis Existing*
+20.09.21:: TBD
+
 .
