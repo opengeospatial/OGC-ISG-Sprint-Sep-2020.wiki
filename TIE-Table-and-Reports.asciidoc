@@ -2,7 +2,7 @@
 
 = TIE Table
 
-The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services. These may need to be updated.
+The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services, so these may need to be updated.
 
 (Here's the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/TIE-Table-and-Reports[Pilot TIE Table]).
 
