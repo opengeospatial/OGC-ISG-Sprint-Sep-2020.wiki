@@ -44,9 +44,4 @@ Link to   [GoToMeeting recording].
 *** See https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] for guidance.
 ** Detailed Future Recommendations (including any stretch goals that you weren't able to reach).
 
-=== Any Other Business
-
-*  .
-**  .
-
 .
