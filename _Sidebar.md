@@ -1,10 +1,10 @@
-[Future Recommendations](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations).
-
 [Action Items and Future Issues](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Action-Items-&-Future-Issues).
 
-[TIE Table and Reports](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports).
+[Future Recommendations](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations).
 
 [Sprint Questions](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions).
+
+[TIE Table and Reports](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports).
 
 [Video Guidelines](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines).
 
