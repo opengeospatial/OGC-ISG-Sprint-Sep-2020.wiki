@@ -3,22 +3,24 @@ OGC is requesting a 90-second video that describes your work during the Sprint p
 List of link:https://www.youtube.com/playlist?list=PLQsQNjNIDU84-8pPkJvWSxnR0pizjU4tP[Pilot videos]. 
 
 ## Required
-1. These items are required for YouTube posting and to ensure everyone gets proper credit
-1. An end-title slide that has the information below. 
-    1. It should done in the style of your video. OGC details will be provided in an update to this page
-        [Logo] Acme, Inc.
-        [contact]
-        created for
-        [OGC logo] OpenGeospatial Consortium
-        Interoperable Simulation and Gaming Sprint
-        21-25 September 2020
-    1. The slide is visible the last approximately 5 seconds of the video
-    1. The slide is not counted in the length of the video (90 seconds content + 5 seconds end-title)
-1. Video metadata to facilitate publishing to YouTube.
-    1. Title in English (Translation allowed)
-    1. Abstract of 1-2 sentences of a high-level description of content
-    1. Author, likely to be organizational name
-    1. Keywords as comma separated string including OGC, Khronos, ISG-Sprint, GeoVolumes
+. These items are required for YouTube posting and to ensure everyone gets proper credit
+. An end-title slide that has the information below. 
+.. It should done in the style of your video. OGC details will be provided in an update to this page
+[literal]
+[Logo] Acme, Inc.
+[contact]
+Created for
+[OGC logo] OpenGeospatial Consortium
+Interoperable Simulation and Gaming Sprint
+21-25 September 2020
+
+.. The slide is visible the last approximately 5 seconds of the video
+.. The slide is not counted in the length of the video (90 seconds content + 5 seconds end-title)
+. Video metadata to facilitate publishing to YouTube.
+.. Title in English (Translation allowed)
+.. Abstract of 1-2 sentences of a high-level description of content (Translation allowed)
+.. Author, likely to be organizational name
+.. Keywords as comma separated string including OGC, Khronos, ISG-Sprint, GeoVolumes
 
 ## Planning
 1. Develop a video timeline. This indicates what material needs to be collected and how long each segment is to run in the final.
