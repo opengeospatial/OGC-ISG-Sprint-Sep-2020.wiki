@@ -4,6 +4,8 @@
 
 [Sprint Questions](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions).
 
+[Video Guidelines](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines).
+
 #### Participant Scenarios
 
 * [CAE](./Scenario-:-CAE)
