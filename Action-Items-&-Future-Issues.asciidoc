@@ -6,7 +6,7 @@ Future issues: Those that may need to go into the Sprint Report as notes or requ
 == Action Items
 1. [@DrX3D] Find & publish Pilot video guidelines
 
-=== Meeting Notes from Sep. 21 Daily Stand Up Telecon
+==== Meeting Notes from Sep. 21 Daily Stand Up Telecon
 
 1. [Volker] Contact Holly on Slack.
 1. [Tom C.] Check with Frederic re. testing Pilot services.
