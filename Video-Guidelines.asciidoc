@@ -1,0 +1,29 @@
+OGC is requesting a 90-second video that describes your work during the Sprint project. Developing a high-quality video takes quite a bit of planning, preparation, and actual work. Here are some guidelines to help make the production easier and less time consuming.
+
+## Planning
+1. Develop a video timeline. This indicates what material needs to be collected and how long each segment is to run in the final.
+    1. Put your best stuff in the first 10 seconds. If someone watches that long, it is likely that they will watch the entire video
+1. Start writing the voice-over script to fit the timeline. The script will need to be revised as actual results are developed.
+1. These are not "how-to" videos, but "show-off" one.
+1. Include your contact info at the end. It may also be appropriate to put up a few frames (and/or voice-over) with your company's name. The end contact info can be static.
+1. Only use content that you create or have permission to publicly use and distribute. This is for images, other videos, screen content, copy (words), background audio (especially music).
+
+## Collecting
+1. Record all video material at 1080p (1920 x 1080 pixels, non-interleaved) and 24-30fps
+1. Do not record audio, or keep it on a separate track.
+1. Try not to have stationary scenes - something should be moving
+1. Screen capture
+    1. Use a dedicated screen (2nd display or 2nd screen)
+    1. Pre-stage all material on 1st screen
+    1. Remove all icons unless needed for demo
+    1. Use neutral color for screen background
+    1. Avoid "green" screen color (typically #00B140 or rgb(0,177,64)) unless you need it for post-production
+    1. Make sure all important text is large enough (look at it from a distance of at least 5, preferably 10 meters).
+    1. Make sure screen pointer and other cursor marks are easily visible
+1. Video camera
+    1. Use a stand/tripod
+
+## Audio
+1. Rewrite the script in spoken English
+1. The speaker needs to speak slowly - trim script to match.
+1. Record in a quiet room with a high-quality mic
