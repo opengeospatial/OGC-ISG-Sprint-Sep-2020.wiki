@@ -4,11 +4,8 @@ Action Items: Please tag the individual. If it requires an extensive description
 Future issues: Those that may need to go into the Sprint Report as notes or requests. 
 
 == Action Items
-1. [@DrX3D] Create this wiki page
-1. [@DrX3D] Create 
+1. [@DrX3D] Find & publish Pilot video guidelines
 
 
 == Future Issues
 1. CDB does not contain date fields for start & stale dates of the data. [InfoDao]
-
-[.line-through]#strike#
