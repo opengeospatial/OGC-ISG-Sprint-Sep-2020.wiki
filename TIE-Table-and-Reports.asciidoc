@@ -45,7 +45,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Helyx-Steinbeis_New[TBD]
   | link:#Hexagon-Steinbeis_New[TBD]
   | link:#Steinbeis-Steinbeis_New[TBD]
-| *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
+| _(Deprecated)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
   | link:#Cognitics-Steinbeis_Existing[TBD]
   | link:#Ecere-Steinbeis_Existing[TBD]
@@ -113,7 +113,7 @@ anchor:Cognitics-Steinbeis_New[]
 
 anchor:Cognitics-Steinbeis_Existing[]
 
-.*Cognitics-Steinbeis Existing*
+.*Cognitics-Steinbeis Existing* _(Deprecated)_
 20.09.21:: TBD
 
 == *Ecere*
@@ -145,7 +145,7 @@ anchor:Ecere-Steinbeis_New[]
 
 anchor:Ecere-Steinbeis_Existing[]
 
-.*Ecere-Steinbeis Existing*
+.*Ecere-Steinbeis Existing* _(Deprecated)_
 20.09.21:: TBD
 
 == *Helyx*
@@ -177,7 +177,7 @@ anchor:Helyx-Steinbeis_New[]
 
 anchor:Helyx-Steinbeis_Existing[]
 
-.*Helyx-Steinbeis Existing*
+.*Helyx-Steinbeis Existing* _(Deprecated)_
 20.09.21:: TBD
 
 == *Hexagon*
@@ -209,7 +209,7 @@ anchor:Hexagon-Steinbeis_New[]
 
 anchor:Hexagon-Steinbeis_Existing[]
 
-.*Hexagon-Steinbeis Existing*
+.*Hexagon-Steinbeis Existing* _(Deprecated)_
 20.09.21:: TBD
 
 == *Steinbeis*
@@ -241,7 +241,7 @@ anchor:Steinbeis-Steinbeis_New[]
 
 anchor:Steinbeis-Steinbeis_Existing[]
 
-.*Steinbeis-Steinbeis Existing*
+.*Steinbeis-Steinbeis Existing* _(Deprecated)_
 20.09.21:: TBD
 
 .
