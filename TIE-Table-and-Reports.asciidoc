@@ -34,6 +34,14 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#InfoDao-Ecere[TBD]
   | link:#SimBlocks-Ecere[TBD]
   | link:#Steinbeis-Ecere[TBD]
+|  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
+
+  | link:#Cognitics-Ecere_Pilot[TBD]
+  | link:#Ecere-Ecere_Pilot[TBD]
+  | link:#Hexagon-Ecere_Pilot[TBD]
+  | link:#InfoDao-Ecere_Pilot[TBD]
+  | link:#SimBlocks-Ecere_Pilot[TBD]
+  | link:#Steinbeis-Ecere_Pilot[TBD]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[InfoDao]*
 
   | link:#Cognitics-Helyx[TBD]
@@ -115,6 +123,11 @@ anchor:Cognitics-Ecere[]
 .*Cognitics-Ecere*
 20.09.21:: TBD
 
+anchor:Cognitics-Ecere_Pilot[]
+
+.*Cognitics-Ecere_Pilot*
+20.09.21:: TBD
+
 anchor:Cognitics-Helyx[]
 
 .*Cognitics-Helyx*
@@ -150,6 +163,11 @@ anchor:Ecere-Cognitics[]
 anchor:Ecere-Ecere[]
 
 .*Ecere-Ecere*
+20.09.21:: TBD
+
+anchor:Ecere-Ecere_Pilot[]
+
+.*Ecere-Ecere_Pilot*
 20.09.21:: TBD
 
 anchor:Ecere-Helyx[]
@@ -189,6 +207,11 @@ anchor:Hexagon-Ecere[]
 .*Hexagon-Ecere*
 20.09.21:: TBD
 
+anchor:Hexagon-Ecere_Pilot[]
+
+.*Hexagon-Ecere_Pilot*
+20.09.21:: TBD
+
 anchor:Hexagon-Helyx[]
 
 .*Hexagon-Helyx*
@@ -224,6 +247,11 @@ anchor:InfoDao-Cognitics[]
 anchor:InfoDao-Ecere[]
 
 .*InfoDao-Ecere*
+20.09.21:: TBD
+
+anchor:InfoDao-Ecere_Pilot[]
+
+.*InfoDao-Ecere_Pilot*
 20.09.21:: TBD
 
 anchor:InfoDao-Helyx[]
@@ -263,6 +291,11 @@ anchor:SimBlocks-Ecere[]
 .*SimBlocks-Ecere*
 20.09.21:: TBD
 
+anchor:SimBlocks-Ecere_Pilot[]
+
+.*SimBlocks-Ecere_Pilot*
+20.09.21:: TBD
+
 anchor:SimBlocks-Helyx[]
 
 .*SimBlocks-Helyx*
@@ -298,6 +331,11 @@ anchor:Steinbeis-Cognitics[]
 anchor:Steinbeis-Ecere[]
 
 .*Steinbeis-Ecere*
+20.09.21:: TBD
+
+anchor:Steinbeis-Ecere_Pilot[]
+
+.*Steinbeis-Ecere_Pilot*
 20.09.21:: TBD
 
 anchor:Steinbeis-Helyx[]
