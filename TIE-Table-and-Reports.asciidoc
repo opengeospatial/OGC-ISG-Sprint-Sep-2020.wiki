@@ -6,7 +6,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 (Here's the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/TIE-Table-and-Reports[Pilot TIE Table]).
 
-[cols="6",width="90%",options="header"]
+[cols="7",width="90%",options="header"]
 |===
 | Service\Client | *Cognitics* | *Ecere* | *Hexagon (stretch)* | *InfoDao* | *SimBlocks* | *Steinbeis*
 
