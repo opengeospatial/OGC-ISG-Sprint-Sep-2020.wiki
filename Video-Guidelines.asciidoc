@@ -1,5 +1,7 @@
 OGC is requesting a 90-second video that describes your work during the Sprint project. Developing a high-quality video takes quite a bit of planning, preparation, and actual work. Here are some guidelines to help make the production easier and less time consuming.
 
+List of link:https://www.youtube.com/playlist?list=PLQsQNjNIDU84-8pPkJvWSxnR0pizjU4tP[Pilot videos]. 
+
 ## Planning
 1. Develop a video timeline. This indicates what material needs to be collected and how long each segment is to run in the final.
     1. Put your best stuff in the first 10 seconds. If someone watches that long, it is likely that they will watch the entire video
