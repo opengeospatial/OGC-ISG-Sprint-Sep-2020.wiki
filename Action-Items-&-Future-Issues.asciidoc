@@ -1,6 +1,7 @@
-This page is to enter any cross-team action items or items that may need to addressed in the future. If this is an action item, please tag the individual. If action item requires an extensive description, it might be best to create an issue.
+This page is to enter any cross-team action items or items that may need to addressed in the future. If this page gets too big, it will be split.
 
-Future issues are those that may need to go into the Sprint Report as notes or requests. 
+Action Items: Please tag the individual. If it requires an extensive description, it might be best to create an issue.
+Future issues: Those that may need to go into the Sprint Report as notes or requests. 
 
 == Action Items
 1. [@DrX3D] Create this wiki page
@@ -9,3 +10,5 @@ Future issues are those that may need to go into the Sprint Report as notes or r
 
 == Future Issues
 1. CDB does not contain date fields for start & stale dates of the data. [InfoDao]
+
+[.line-through]#strike#
