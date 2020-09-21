@@ -44,12 +44,12 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Steinbeis-Ecere_Pilot[TBD]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[InfoDao]*
 
-  | link:#Cognitics-Helyx[TBD]
-  | link:#Ecere-Helyx[TBD]
-  | link:#Hexagon-Helyx[TBD]
-  | link:#InfoDao-Helyx[TBD]
-  | link:#SimBlocks-Helyx[TBD]
-  | link:#Steinbeis-Helyx[TBD]
+  | link:#Cognitics-InfoDao[TBD]
+  | link:#Ecere-InfoDao[TBD]
+  | link:#Hexagon-InfoDao[TBD]
+  | link:#InfoDao-InfoDao[TBD]
+  | link:#SimBlocks-InfoDao[TBD]
+  | link:#Steinbeis-InfoDao[TBD]
 | *http://helyxapache2.eastus.azurecontainer.io/[Helyx]*
 
   | link:#Cognitics-Helyx[TBD]
