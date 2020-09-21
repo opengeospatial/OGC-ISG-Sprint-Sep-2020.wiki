@@ -15,4 +15,4 @@ Future issues: Those that may need to go into the Sprint Report as notes or requ
 1. [Aaron] Coordinate with Leonard to add "temporal aspects" to new "Future Recommendations" wiki page
 
 == Future Issues
-1. CDB does not contain date fields for start & stale dates of the data. [InfoDao]
+1. CDB does not contain date fields for start & stale dates of the data. [Cognitics]
