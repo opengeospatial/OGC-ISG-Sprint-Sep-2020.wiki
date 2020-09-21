@@ -1,7 +1,7 @@
 
-## Cognitics Suggestions
+== Cognitics Suggestions
 
-### Temporal Attribution
+=== Temporal Attribution
 
 Temporal attribution would allow queries by time of interest in addition to bounding box.
 
