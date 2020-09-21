@@ -34,7 +34,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#InfoDao-Ecere[TBD]
   | link:#SimBlocks-Ecere[TBD]
   | link:#Steinbeis-Ecere[TBD]
-| *http://helyxapache2.eastus.azurecontainer.io/[InfoDao]*
+| *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[InfoDao]*
 
   | link:#Cognitics-Helyx[TBD]
   | link:#Ecere-Helyx[TBD]
