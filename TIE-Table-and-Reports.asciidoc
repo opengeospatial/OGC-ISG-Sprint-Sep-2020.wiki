@@ -34,6 +34,14 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#InfoDao-Ecere[TBD]
   | link:#SimBlocks-Ecere[TBD]
   | link:#Steinbeis-Ecere[TBD]
+| *http://helyxapache2.eastus.azurecontainer.io/[InfoDao]*
+
+  | link:#Cognitics-Helyx[TBD]
+  | link:#Ecere-Helyx[TBD]
+  | link:#Hexagon-Helyx[TBD]
+  | link:#InfoDao-Helyx[TBD]
+  | link:#SimBlocks-Helyx[TBD]
+  | link:#Steinbeis-Helyx[TBD]
 | *http://helyxapache2.eastus.azurecontainer.io/[Helyx]*
 
   | link:#Cognitics-Helyx[TBD]
@@ -112,6 +120,11 @@ anchor:Cognitics-Helyx[]
 .*Cognitics-Helyx*
 20.09.21:: TBD
 
+anchor:Cognitics-InfoDao[]
+
+.*Cognitics-InfoDao*
+20.09.21:: TBD
+
 anchor:Cognitics-Steinbeis_New[]
 
 .*Cognitics-Steinbeis New*
@@ -142,6 +155,11 @@ anchor:Ecere-Ecere[]
 anchor:Ecere-Helyx[]
 
 .*Ecere-Helyx*
+20.09.21:: TBD
+
+anchor:Ecere-InfoDao[]
+
+.*Ecere-InfoDao*
 20.09.21:: TBD
 
 anchor:Ecere-Steinbeis_New[]
@@ -176,6 +194,11 @@ anchor:Hexagon-Helyx[]
 .*Hexagon-Helyx*
 20.09.21:: TBD
 
+anchor:Hexagon-InfoDao[]
+
+.*Hexagon-InfoDao*
+20.09.21:: TBD
+
 anchor:Hexagon-Steinbeis_New[]
 
 .*Hexagon-Steinbeis New*
@@ -206,6 +229,11 @@ anchor:InfoDao-Ecere[]
 anchor:InfoDao-Helyx[]
 
 .*InfoDao-Helyx*
+20.09.21:: TBD
+
+anchor:InfoDao-InfoDao[]
+
+.*InfoDao-InfoDao*
 20.09.21:: TBD
 
 anchor:InfoDao-Steinbeis_New[]
@@ -240,6 +268,11 @@ anchor:SimBlocks-Helyx[]
 .*SimBlocks-Helyx*
 20.09.21:: TBD
 
+anchor:Simblocks-InfoDao[]
+
+.*SimBlocks-InfoDao*
+20.09.21:: TBD
+
 anchor:SimBlocks-Steinbeis_New[]
 
 .*SimBlocks-Steinbeis New*
@@ -270,6 +303,11 @@ anchor:Steinbeis-Ecere[]
 anchor:Steinbeis-Helyx[]
 
 .*Steinbeis-Helyx*
+20.09.21:: TBD
+
+anchor:Steinbeis-InfoDao[]
+
+.*Steinbeis-InfoDao*
 20.09.21:: TBD
 
 anchor:Steinbeis-Steinbeis_New[]
