@@ -1,4 +1,4 @@
-==== Links
+==== Handy Links
 
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Action-Items-&-Future-Issues[Action Items and Future Issues].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[Future Recommendations].
