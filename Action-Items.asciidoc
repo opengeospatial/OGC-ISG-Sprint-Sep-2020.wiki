@@ -9,4 +9,4 @@ Please tag the individual assigned to each action.
 1. [Tom C.] Check with Frederic re. testing Pilot services.
 1. [Probably CAE, but perhaps others] Jerome / Ecere is looking for CDB before-and-after data (stretch scope).
 1. [Jerome] Contact Josh / InfoDao via Slack regarding API - Tiles stretch goal (aka tile matrix set). Alternative approach to transferring 3D data... implicit tiling scheme.
-1. [Aaron] Coordinate with Leonard to add "temporal aspects" to new "Future Recommendations" wiki page
+1. [Aaron] Coordinate with Leonard to add "temporal aspects" to new "Future Recommendations" wiki page.
