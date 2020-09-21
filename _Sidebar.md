@@ -1,6 +1,6 @@
-[Sprint Questions](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions).
-
 [TIE Table and Reports](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports).
+
+[Sprint Questions](https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions).
 
 #### Participant Scenarios
 
