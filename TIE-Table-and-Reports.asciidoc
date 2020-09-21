@@ -8,49 +8,55 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 [cols="6",width="90%",options="header"]
 |===
-| Service\Client | *Cognitics* | *Ecere* | *Helyx* | *Hexagon* | *Steinbeis*
+| Service\Client | *Cognitics* | *Ecere* | *Hexagon (stretch)* | *InfoDao* | *SimBlocks* | *Steinbeis*
 
 | *https://3d.hypotheticalhorse.com/[Cesium]*
 
   | link:#Cognitics-Cesium[TBD]
   | link:#Ecere-Cesium[TBD]
-  | link:#Helyx-Cesium[TBD]
   | link:#Hexagon-Cesium[TBD]
+  | link:#InfoDao-Cesium[TBD]
+  | link:#SimBlocks-Cesium[TBD]
   | link:#Steinbeis-Cesium[TBD]
 | *http://cdb.cognitics.net:3000/[Cognitics]*
 
   | link:#Cognitics-Cognitics[TBD]
   | link:#Ecere-Cognitics[TBD]
-  | link:#Helyx-Cognitics[TBD]
   | link:#Hexagon-Cognitics[TBD]
+  | link:#InfoDao-Cognitics[TBD]
+  | link:#SimBlocks-Cognitics[TBD]
   | link:#Steinbeis-Cognitics[TBD]
 | *http://maps.ecere.com/ogcapi[Ecere]*
 
   | link:#Cognitics-Ecere[TBD]
   | link:#Ecere-Ecere[TBD]
-  | link:#Helyx-Ecere[TBD]
   | link:#Hexagon-Ecere[TBD]
+  | link:#InfoDao-Ecere[TBD]
+  | link:#SimBlocks-Ecere[TBD]
   | link:#Steinbeis-Ecere[TBD]
 | *http://helyxapache2.eastus.azurecontainer.io/[Helyx]*
 
   | link:#Cognitics-Helyx[TBD]
   | link:#Ecere-Helyx[TBD]
-  | link:#Helyx-Helyx[TBD]
   | link:#Hexagon-Helyx[TBD]
+  | link:#InfoDao-Helyx[TBD]
+  | link:#SimBlocks-Helyx[TBD]
   | link:#Steinbeis-Helyx[TBD]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
 
   | link:#Cognitics-Steinbeis_New[TBD]
   | link:#Ecere-Steinbeis_New[TBD]
-  | link:#Helyx-Steinbeis_New[TBD]
   | link:#Hexagon-Steinbeis_New[TBD]
+  | link:#InfoDao-Steinbeis_New[TBD]
+  | link:#SimBlocks-Steinbeis_New[TBD]
   | link:#Steinbeis-Steinbeis_New[TBD]
-| _(Deprecated)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
+| _(Pilot functions)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
   | link:#Cognitics-Steinbeis_Existing[TBD]
   | link:#Ecere-Steinbeis_Existing[TBD]
-  | link:#Helyx-Steinbeis_Existing[TBD]
   | link:#Hexagon-Steinbeis_Existing[TBD]
+  | link:#InfoDao-Steinbeis_Existing[TBD]
+  | link:#SimBlocks-Steinbeis_Existing[TBD]
   | link:#Steinbeis-Steinbeis_Existing[TBD]
 
 |===
@@ -67,7 +73,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 | ?? Tiles API implicit tiling scheme (aka tile matrix set) | (description) | (client action) | (server response) | (success criterion)
 | ?? Chained/versioned CDB with changes/updates | (description) | (client action) | (server response) | (success criterion)
 | ?? Testing generated quantized terrain mesh in Cesium? | (description) | (client action) | (server response) | (success criterion)
-| ?? Query urban structure to capture moving sensors (Steinbeis servers & CesiumJS)| | | | 
+| ?? Query urban structure to capture moving sensors (Steinbeis servers & CesiumJS) | (description) | (client action) | (server response) | (success criterion)
 | ?? Uses CDB to 3D Tiles from CAE and Cesium (maybe) | (description) | (client action) | (server response) | (success criterion)
 
 | . | . | . | . | .
@@ -113,7 +119,7 @@ anchor:Cognitics-Steinbeis_New[]
 
 anchor:Cognitics-Steinbeis_Existing[]
 
-.*Cognitics-Steinbeis Existing* _(Deprecated)_
+.*Cognitics-Steinbeis Existing*
 20.09.21:: TBD
 
 == *Ecere*
@@ -145,39 +151,7 @@ anchor:Ecere-Steinbeis_New[]
 
 anchor:Ecere-Steinbeis_Existing[]
 
-.*Ecere-Steinbeis Existing* _(Deprecated)_
-20.09.21:: TBD
-
-== *Helyx*
-
-anchor:Helyx-Cesium[]
-
-.*Helyx-Cesium*
-20.09.21:: TBD
-
-anchor:Helyx-Cognitics[]
-
-.*Helyx-Cognitics*
-20.09.21:: TBD
-
-anchor:Helyx-Ecere[]
-
-.*Helyx-Ecere*
-20.09.21:: TBD
-
-anchor:Helyx-Helyx[]
-
-.*Helyx-Helyx*
-20.09.21:: TBD
-
-anchor:Helyx-Steinbeis_New[]
-
-.*Helyx-Steinbeis New*
-20.09.21:: TBD
-
-anchor:Helyx-Steinbeis_Existing[]
-
-.*Helyx-Steinbeis Existing* _(Deprecated)_
+.*Ecere-Steinbeis Existing*
 20.09.21:: TBD
 
 == *Hexagon*
@@ -209,7 +183,71 @@ anchor:Hexagon-Steinbeis_New[]
 
 anchor:Hexagon-Steinbeis_Existing[]
 
-.*Hexagon-Steinbeis Existing* _(Deprecated)_
+.*Hexagon-Steinbeis Existing*
+20.09.21:: TBD
+
+== *InfoDao*
+
+anchor:InfoDao-Cesium[]
+
+.*InfoDao-Cesium*
+20.09.21:: TBD
+
+anchor:InfoDao-Cognitics[]
+
+.*InfoDao-Cognitics*
+20.09.21:: TBD
+
+anchor:InfoDao-Ecere[]
+
+.*InfoDao-Ecere*
+20.09.21:: TBD
+
+anchor:InfoDao-Helyx[]
+
+.*InfoDao-Helyx*
+20.09.21:: TBD
+
+anchor:InfoDao-Steinbeis_New[]
+
+.*InfoDao-Steinbeis New*
+20.09.21:: TBD
+
+anchor:InfoDao-Steinbeis_Existing[]
+
+.*InfoDao-Steinbeis Existing*
+20.09.21:: TBD
+
+== *SimBlocks*
+
+anchor:SimBlocks-Cesium[]
+
+.*SimBlocks-Cesium*
+20.09.21:: TBD
+
+anchor:SimBlocks-Cognitics[]
+
+.*SimBlocks-Cognitics*
+20.09.21:: TBD
+
+anchor:SimBlocks-Ecere[]
+
+.*SimBlocks-Ecere*
+20.09.21:: TBD
+
+anchor:SimBlocks-Helyx[]
+
+.*SimBlocks-Helyx*
+20.09.21:: TBD
+
+anchor:SimBlocks-Steinbeis_New[]
+
+.*SimBlocks-Steinbeis New*
+20.09.21:: TBD
+
+anchor:SimBlocks-Steinbeis_Existing[]
+
+.*SimBlocks-Steinbeis Existing*
 20.09.21:: TBD
 
 == *Steinbeis*
@@ -241,7 +279,7 @@ anchor:Steinbeis-Steinbeis_New[]
 
 anchor:Steinbeis-Steinbeis_Existing[]
 
-.*Steinbeis-Steinbeis Existing* _(Deprecated)_
+.*Steinbeis-Steinbeis Existing*
 20.09.21:: TBD
 
 .
