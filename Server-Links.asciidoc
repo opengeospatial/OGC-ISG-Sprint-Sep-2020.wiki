@@ -12,6 +12,7 @@ Participants in the 3D Data Container and Tiles API Pilot work stood up several 
 |Ecere | http://maps.ecere.com/ogcapi |/collections/SanDiegoCDB in particular, with Tiles API and GeoVolumes/3D Tiles
 |Ecere |https://maps.ecere.com/3DAPI/ |New York City 3D Tiles dataset (static server)
 |Helyx |http://helyxapache2.eastus.azurecontainer.io/ | _n/a_
+|InfoDao |http://pygeoapi.isg-sprint-hub.infodaollc.com/stac | PyGeoAPI serving San Diego and Copenhagen CDB (base url has rest of API)
 |Skymantics |http://13.82.99.186:5050/ | _n/a_
 |Steinbeis |https://steinbeis-3dps.eu/3DGeoVolumes | New Steinbeis 3D GeoVolumes server for OGC-ISG 
 |Steinbeis |http://steinbeis-3dps.eu:8080/3DContainerTile/ | Existing Steinbeis 3D GeoVolumes server from the 3D Container and Tiles pilot, containing New York City 3D Tiles dataset, New York City I3S dataset 
