@@ -4,9 +4,8 @@ Please tag the individual assigned to each action.
 
 === Action Items coming out of the Sep. 22 Daily Stand Up Telecon
 
-1. Recommendations: document discussions fully for discussion by WG;  .
-
-1.1.
+. Recommendations: document discussions fully for discussion by WG;  .
+.. asdlkf
 
 1. Steinbeis: nothing blocking progress; Volker contact Jerome re. trees.
 1. SimBlocks: NBP.
