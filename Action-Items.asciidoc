@@ -4,20 +4,18 @@ Please tag the individual assigned to each action.
 
 === Action Items coming out of the Sep. 22 Daily Stand Up Telecon
 
-. Recommendations: document discussions fully for discussion by WG;  .
-.. asdlkf
-
-1. Steinbeis: nothing blocking progress; Volker contact Jerome re. trees.
-1. SimBlocks: NBP.
-1. InfoDao: NBP; experimenting with Ecere service.
-1. Hexagon: NBP.
-1. Helyx: NBP; see Alternate Distributions survey.
-1. Ecere: NBP; examining performance bottlenecks.
-1. Cognitics: NBP; working on demo.
-1. Cesium: NBP.
-1. CAE: NBP.
-
-
+. General recommendations
+.. Document discussions fully for discussion by WG;  .
+.Round Robin
+.. Steinbeis: nothing blocking progress; Volker contact Jerome re. trees.
+.. SimBlocks: NBP.
+.. InfoDao: NBP; experimenting with Ecere service.
+.. Hexagon: NBP.
+.. Helyx: NBP; see Alternate Distributions survey.
+.. Ecere: NBP; examining performance bottlenecks.
+.. Cognitics: NBP; working on demo.
+.. Cesium: NBP.
+.. CAE: NBP.
 
 === Action Items coming out of the Sep. 21 Daily Stand Up Telecon
 
