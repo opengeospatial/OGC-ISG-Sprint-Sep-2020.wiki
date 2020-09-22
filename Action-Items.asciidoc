@@ -6,7 +6,7 @@ Please tag the individual assigned to each action.
 
 . General recommendations
 .. Document discussions fully for discussion by WG;  .
-.Round Robin
+. Round Robin
 .. Steinbeis: nothing blocking progress; Volker contact Jerome re. trees.
 .. SimBlocks: NBP.
 .. InfoDao: NBP; experimenting with Ecere service.
