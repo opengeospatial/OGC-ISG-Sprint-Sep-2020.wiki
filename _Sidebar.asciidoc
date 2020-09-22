@@ -5,4 +5,4 @@
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports[TIE Table and Reports].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines[Video Guidelines].
-* https://forms.office.com/Pages/ResponsePage.aspx?id=v9Zth1YjCUm7eJkRV-hFE8uQlJ3lCFtPs5xm-ZW5osdUME5NMTBWNFdJM0NUVDBCSU5LWUxJNExSRi4u[Alternate Distributions] questionnaire.
+* https://forms.office.com/Pages/ResponsePage.aspx?id=v9Zth1YjCUm7eJkRV-hFE8uQlJ3lCFtPs5xm-ZW5osdUME5NMTBWNFdJM0NUVDBCSU5LWUxJNExSRi4u[Alternate Distributions questionnaire].
