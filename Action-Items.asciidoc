@@ -6,6 +6,7 @@ Please tag the individual assigned to each action.
 
 * General Discussion
 ** Invites sent out for the Demo Event Friday and a "rehearsal" dry run (working meeting) the day before (also starting 12:30 EDT).
+*** Be sure to adhere to the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines#required[Required section] on the new Video Guidelines wiki page.  
 ** We can't make decisions on behalf of the WG, but we can and should document all our discussions, including pros and cons, for the WG to consume as it runs the API - GeoVolumes Spec through the consensus process.
 ** Continue using the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] to help identify content that would be suitable for the Sprint Report.
 ** Consider opening https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[Issues] to carry on any extended conversations, particularly to figure out what might be best to include in the Sprint Report.
