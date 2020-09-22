@@ -92,9 +92,10 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 | ?? Query urban structure to capture moving sensors (Steinbeis servers & CesiumJS) | (description) | (client action) | (server response) | (success criterion)
 | ?? Uses CDB to 3D Tiles from CAE and Cesium (maybe) | (description) | (client action) | (server response) | (success criterion)
 
-| . | . | . | . | .
+5+| {nbsp}
 
 5+| *Functions from the Pilot*
+| *Function* | *Description* | *Client Action* | *Server Response* | *Success Criterion*
 
 | LandingPage | Request, receive, parse landing page | Form landing page request, parse response, display and/or act on it | Receive landing page request, response with accepted / requested format (f=json, html) | Client displays API "data" link and/or navigates to it
 | CollectionsInfo | Request, receive, parse array of 3dContainer json objects in Collections document | Follow "data" link in landing page and receive / parse / display Collections document | Receive URL dereference from client, return Collections document | Client displays in menu and/or map form the Collections document and constituent 3dContainers
@@ -102,6 +103,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 | 3dContentDistribution | Parse and resolve links in 3dContainer "content" array| Parse 3dContainer "content" array for user selection, then dereference selection and parse media returned by dereference | Return media referenced by the client with the media type specified in the link item. | Client displays content described and/or contained by the returned 2d / 3d media 
 | CollectionsBboxQuery  | Query published Collections by bbox extent | Client adds bbox parameter to Collections URL, sends GET request to server. | Server receives GET request from client, returns Collections document with collections array of only the highest level 3dContainers whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered Collections document.
 | 3dContainerBboxQuery  | Query published 3dContainers by bbox extent | Client adds bbox parameter to 3dContainer URL, sends GET request to server. | Server receives GET request from client, returns 3dContainer document with "children" array of only highest level 3dContainer children whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered 3dContainer document
+| *Function* | *Description* | *Client Action* | *Server Response* | *Success Criterion*
 |===
 
 = TIE Reports
