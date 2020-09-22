@@ -2,26 +2,31 @@ This page is to enter any cross-team action items. To help keep things from gett
 
 Please tag the individual assigned to each action.
 
-=== Action Items coming out of the Sep. 22 Daily Stand Up Telecon
+=== Sep. 22 Daily Stand Up Telecon
 
-. General recommendations
-.. Document discussions fully for discussion by WG;  .
-. Round Robin
-.. Steinbeis: nothing blocking progress; Volker contact Jerome re. trees.
-.. SimBlocks: NBP.
-.. InfoDao: NBP; experimenting with Ecere service.
-.. Hexagon: NBP.
-.. Helyx: NBP; see Alternate Distributions survey.
-.. Ecere: NBP; examining performance bottlenecks.
-.. Cognitics: NBP; working on demo.
-.. Cesium: NBP.
-.. CAE: NBP.
+* General Discussion
+** Invites sent out for the Demo Event Friday and a "rehearsal" dry run (working meeting) the day before (also starting 12:30 EDT).
+** We can't make decisions on behalf of the WG, but we can and should document all our discussions, including pros and cons, for the WG to consume as it runs the API - GeoVolumes Spec through the consensus process.
+** Continue using the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] to help identify content that would be suitable for the Sprint Report.
+** Consider opening https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[Issues] to carry on any extended conversations, particularly to figure out what might be best to include in the Sprint Report.
+* Round Robin
+** Steinbeis: nothing blocking progress; Volker will contact Jerome re. trees.
+** SimBlocks: NBP.
+** InfoDao: NBP; experimenting with Ecere service.
+** Hexagon: NBP.
+** Helyx: NBP; see https://forms.office.com/Pages/ResponsePage.aspx?id=v9Zth1YjCUm7eJkRV-hFE8uQlJ3lCFtPs5xm-ZW5osdUME5NMTBWNFdJM0NUVDBCSU5LWUxJNExSRi4u[Alternate Distributions survey].
+** Ecere: NBP; examining performance bottlenecks.
+** Cognitics: NBP; working on demo.
+** Cesium: NBP.
+** CAE: NBP.
 
-=== Action Items coming out of the Sep. 21 Daily Stand Up Telecon
+=== Sep. 21 Daily Stand Up Telecon
 
-1. (done) [@DrX3D] Find & publish Pilot video guidelines
-1. (done) [Volker] Contact Holly on Slack.
-1. [Tom C.] Check with Frederic re. testing Pilot services.
-1. [Probably CAE, but perhaps others] Jerome / Ecere is looking for CDB before-and-after data (stretch scope).
-1. [Jerome] Contact Josh / InfoDao via Slack regarding API - Tiles stretch goal (aka tile matrix set). Alternative approach to transferring 3D data... implicit tiling scheme.
-1. (done) [Aaron] Coordinate with Leonard to add "temporal aspects" to new "Future Recommendations" wiki page.
+* (done) [@DrX3D] Find & publish Pilot video guidelines: see https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines[new wiki page].
+* (done) [Volker] Contact Holly on Slack: problem solved.
+* (done) [Aaron] Coordinate with Leonard to add "temporal aspects" to new "Future Recommendations" wiki page: see https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[new wiki page].
+* (stretch) [Tom C.] Check with Frederic re. testing Pilot services.
+* (stretch) [Probably CAE, but perhaps others] Jerome / Ecere is looking for CDB before-and-after data (stretch scope).
+* (table) [Jerome] Contact Josh / InfoDao via Slack regarding API - Tiles stretch goal (aka tile matrix set). Alternative approach to transferring 3D data... implicit tiling scheme.
+
+.
