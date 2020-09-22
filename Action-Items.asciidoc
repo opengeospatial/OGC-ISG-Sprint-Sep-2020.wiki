@@ -2,13 +2,13 @@ This page is to enter any cross-team action items. To help keep things from gett
 
 === Sep. 22 Daily Stand Up Telecon
 
-* General Discussion
+* General Actions
 ** Invites sent out for the Demo Event Friday and a "rehearsal" dry run (working meeting) the day before (also starting 12:30 EDT).
-*** Be sure to adhere to the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines#required[Required section] on the new Video Guidelines wiki page.  
-** All participants should take a look at the new https://forms.office.com/Pages/ResponsePage.aspx?id=v9Zth1YjCUm7eJkRV-hFE8uQlJ3lCFtPs5xm-ZW5osdUME5NMTBWNFdJM0NUVDBCSU5LWUxJNExSRi4u[Alternate Distributions survey] and provide feedback as appropriate.
-** Continue using the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] to help identify content that would be suitable for the Sprint Report.
-** The Sprint can't make any authoritative decisions regarding the https://portal.ogc.org/files/?artifact_id=94029[API - GeoVolumes Spec]. But we can (and should) document all our findings and future recommendations (including pros and cons) in the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[Future Recommendations] wiki page (and eventually in the Sprint Report).
-** Consider opening https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[Issues] to carry on any extended conversations, particularly to figure out what might be best to include in the Sprint Report.
+*** [All participants] Be sure to adhere to the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines#required[Required section] on the new Video Guidelines wiki page.  
+** [All participants] Please take a look at the new https://forms.office.com/Pages/ResponsePage.aspx?id=v9Zth1YjCUm7eJkRV-hFE8uQlJ3lCFtPs5xm-ZW5osdUME5NMTBWNFdJM0NUVDBCSU5LWUxJNExSRi4u[Alternate Distributions survey] and provide feedback as appropriate.
+** [All participants] Continue using the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] to help identify content that would be suitable for the Sprint Report.
+** [All participants] The Sprint can't make any authoritative decisions regarding the https://portal.ogc.org/files/?artifact_id=94029[API - GeoVolumes Spec]. But we can (and should) document all our findings and future recommendations (including pros and cons) in the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[Future Recommendations] wiki page (and eventually in the Sprint Report).
+** [All participants] Consider opening https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues[Issues] to carry on any extended conversations, particularly to figure out what might be best to include in the Sprint Report.
 * Round Robin
 ** Steinbeis: nothing blocking progress; Volker will contact Jerome re. trees.
 ** SimBlocks: NBP.
