@@ -17,7 +17,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Cesium[TBD]
   | link:#InfoDao-Cesium[TBD]
   | link:#SimBlocks-Cesium[TBD]
-  | link:#Steinbeis-Cesium[TBD]
+  | link:#Steinbeis-Cesium[pass]
 | *http://cdb.cognitics.net:3000/[Cognitics]*
 
   | link:#Cognitics-Cognitics[TBD]
@@ -25,7 +25,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Cognitics[TBD]
   | link:#InfoDao-Cognitics[TBD]
   | link:#SimBlocks-Cognitics[TBD]
-  | link:#Steinbeis-Cognitics[TBD]
+  | link:#Steinbeis-Cognitics[pass]
 | *http://maps.ecere.com/ogcapi[Ecere]*
 
   | link:#Cognitics-Ecere[TBD]
@@ -33,7 +33,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Ecere[TBD]
   | link:#InfoDao-Ecere[TBD]
   | link:#SimBlocks-Ecere[TBD]
-  | link:#Steinbeis-Ecere[TBD]
+  | link:#Steinbeis-Ecere[pass]
 |  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
 
   | link:#Cognitics-Ecere_Pilot[TBD]
@@ -41,7 +41,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Ecere_Pilot[TBD]
   | link:#InfoDao-Ecere_Pilot[TBD]
   | link:#SimBlocks-Ecere_Pilot[TBD]
-  | link:#Steinbeis-Ecere_Pilot[TBD]
+  | link:#Steinbeis-Ecere_Pilot[pass]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[InfoDao]*
 
   | link:#Cognitics-InfoDao[TBD]
@@ -49,7 +49,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-InfoDao[TBD]
   | link:#InfoDao-InfoDao[TBD]
   | link:#SimBlocks-InfoDao[TBD]
-  | link:#Steinbeis-InfoDao[TBD]
+  | link:#Steinbeis-InfoDao[pass]
 | *http://helyxapache2.eastus.azurecontainer.io/[Helyx]*
 
   | link:#Cognitics-Helyx[TBD]
@@ -57,7 +57,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Helyx[TBD]
   | link:#InfoDao-Helyx[TBD]
   | link:#SimBlocks-Helyx[TBD]
-  | link:#Steinbeis-Helyx[TBD]
+  | link:#Steinbeis-Helyx[pass]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
 
   | link:#Cognitics-Steinbeis_New[TBD]
@@ -65,7 +65,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Steinbeis_New[TBD]
   | link:#InfoDao-Steinbeis_New[TBD]
   | link:#SimBlocks-Steinbeis_New[TBD]
-  | link:#Steinbeis-Steinbeis_New[TBD]
+  | link:#Steinbeis-Steinbeis_New[pass]
 | _(Pilot functions)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
   | link:#Cognitics-Steinbeis_Existing[TBD]
@@ -73,7 +73,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Hexagon-Steinbeis_Existing[TBD]
   | link:#InfoDao-Steinbeis_Existing[TBD]
   | link:#SimBlocks-Steinbeis_Existing[TBD]
-  | link:#Steinbeis-Steinbeis_Existing[TBD]
+  | link:#Steinbeis-Steinbeis_Existing[pass]
 
 |===
 
@@ -323,41 +323,68 @@ anchor:SimBlocks-Steinbeis_Existing[]
 anchor:Steinbeis-Cesium[]
 
 .*Steinbeis-Cesium*
-20.09.21:: TBD
+23.09.21:: 
+* Able to load NYC content. (Just like in the pilot)
+* Able to load 3D Tiles L0D1 OSM globally from https://3d.hypotheticalhorse.com/collections/Buildings/CesiumOSMBuildings/
+** Example in San Diego area/ Screenshot: https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-Cesium-server-OSM-LOD1-SanDiego.png
+* No new content from San Diego CDB yet.
 
 anchor:Steinbeis-Cognitics[]
 
 .*Steinbeis-Cognitics*
-20.09.21:: TBD
+23.09.21:: 
+* Able to load NYC content. (Just like in the pilot)
+* No new content from San Diego CDB yet.
 
 anchor:Steinbeis-Ecere[]
 
 .*Steinbeis-Ecere*
-20.09.21:: TBD
+23.09.21:: 
+* Tested the 3D Tiles content San Diego 3D Tiles models with textures (Converted from CDB) 
+** tileset url: http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/3DTiles/tileset.json 
+** Screenshot:  (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-Ecere-Server-LoD2Texture.png)
 
 anchor:Steinbeis-Ecere_Pilot[]
 
 .*Steinbeis-Ecere_Pilot*
-20.09.21:: TBD
+23.09.21:: 
+* Tested the 3D Tiles content NYC Model
+** tileset url:  https://maps.ecere.com/3DAPI/collections/NewYork/3DTiles/
+** Screenshot:  (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-EcerePilot-Server-NYC.png)
 
 anchor:Steinbeis-Helyx[]
 
 .*Steinbeis-Helyx*
-20.09.21:: TBD
+23.09.21::
+* Tested the 3D Tiles content San Diego 3D Tiles models with textures (Converted from CDB) 
+** tileset url: http://helyxisg.eastus.azurecontainer.io/collections/SanDiego/SanDiego-data/3dTiles/ 
+** Screenshot:  (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-Helyx-Server-LoD2Texture.png)
 
 anchor:Steinbeis-InfoDao[]
 
 .*Steinbeis-InfoDao*
-20.09.21:: TBD
+23.09.21:: 
+* Not possible to render the original CDB dataset.
 
 anchor:Steinbeis-Steinbeis_New[]
 
 .*Steinbeis-Steinbeis New*
-20.09.21:: TBD
+23.09.21:: 
+* Tested the 3D Tiles content San Diego 3D Tiles models with textures (Converted from CDB) 
+** tileset url: https://steinbeis-3dps.eu/3DGeoVolumes/collections/California/SanDiego3DModelsWithTextures/3dtiles/ 
+** Screenshot:  (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-Steinbeis-Server-LoD2Texture.png)
+
+* Test the San Diego 3D Building Models - 3D Tiles - LoD1 (from OSM) 
+** tileset url: https://steinbeis-3dps.eu/3DGeoVolumes/collections/California/SanDiego3DBuildings_LoD1/3dtiles/ 
+** Screenshot:  (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-Steinbeis-Server-LoD1.PNG)
 
 anchor:Steinbeis-Steinbeis_Existing[]
 
 .*Steinbeis-Steinbeis Existing*
-20.09.21:: TBD
+23.09.21:: TBD
+
+* Test the NYC 3D Tile models 
+**  tileset url: http://steinbeis-3dps.eu:8080/3DContainerTile/collections/NewYork/3DTiles/
+** Screenshot:  (https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/Steinbeis-Client-to-Steinbeis-server-existing-NYC.png)
 
 .
