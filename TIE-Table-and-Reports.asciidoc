@@ -27,7 +27,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Ecere[NA]
   | link:#Ecere-Ecere[NA]
   | link:#Hexagon-Ecere[NA]
-  | link:#InfoDao-Ecere[NA]
+  | link:#InfoDao-Ecere[passing]
   | link:#SimBlocks-Ecere[NA]
   | link:#Steinbeis-Ecere[pass with San Diego contents]
 |  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
@@ -38,7 +38,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#InfoDao-Ecere_Pilot[NA]
   | link:#SimBlocks-Ecere_Pilot[NA]
   | link:#Steinbeis-Ecere_Pilot[pass with pilot contents]
-| *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[InfoDao]*
+| *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[PyGeoAPI-InfoDao]*
 
   | link:#Cognitics-InfoDao[NA]
   | link:#Ecere-InfoDao[NA]
@@ -216,7 +216,7 @@ anchor:InfoDao-Cognitics[]
 anchor:InfoDao-Ecere[]
 
 .*InfoDao-Ecere*
-20.09.21:: TBD
+20.09.21:: Passing, able to display and localize the 3D Tiles Properly
 
 anchor:InfoDao-Ecere_Pilot[]
 
