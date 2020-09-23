@@ -1,5 +1,20 @@
 This page is to enter any cross-team action items. To help keep things from getting confused, we decided to move the Future Recommendations to a https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[separate page]. Please tag the individual assigned to each action.
 
+=== Sep. 23 Daily Stand Up Telecon
+
+* Round Robin
+** Steinbeis: tested against Ecere and Helyx services; will update TIE Table.
+*** New https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/issues/9[Issue].
+** SimBlocks: ask Scott if you need any help updating TIE Table.
+** InfoDao: NBP; ask Scott if you need any help updating TIE Table.
+** Hexagon: NBP; let Scott know next week re. Pilot function tests.
+** Helyx: NBP.
+** Ecere: exploring performance bottlenecks, caching; textures working (Steinbeis client); opportunity to work on updates (Harpreet)?
+** Cognitics: NBP.
+** Cesium: NBP.
+** CAE: NBP.
+ 
+
 === Sep. 22 Daily Stand Up Telecon
 
 * General Actions
