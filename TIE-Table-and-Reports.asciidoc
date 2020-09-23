@@ -1,10 +1,6 @@
-(*_INITIAL DRAFT STILL UNDER CONSTRUCTION_*)
-
 = TIE Table
 
-The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services, so these may need to be updated.
-
-(Here's the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/TIE-Table-and-Reports[Pilot TIE Table]).
+The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services, so these may need to be updated. Also here's the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/TIE-Table-and-Reports[Pilot TIE Table].
 
 [cols="7",width="90%",options="header"]
 |===
@@ -12,98 +8,69 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 | *https://3d.hypotheticalhorse.com/[Cesium]*
 
-  | link:#Cognitics-Cesium[TBD]
-  | link:#Ecere-Cesium[TBD]
-  | link:#Hexagon-Cesium[TBD]
-  | link:#InfoDao-Cesium[TBD]
-  | link:#SimBlocks-Cesium[TBD]
+  | link:#Cognitics-Cesium[NA]
+  | link:#Ecere-Cesium[NA]
+  | link:#Hexagon-Cesium[NA]
+  | link:#InfoDao-Cesium[NA]
+  | link:#SimBlocks-Cesium[NA]
   | link:#Steinbeis-Cesium[pass with pilot contents]
 | *http://cdb.cognitics.net:3000/[Cognitics]*
 
-  | link:#Cognitics-Cognitics[TBD]
-  | link:#Ecere-Cognitics[TBD]
-  | link:#Hexagon-Cognitics[TBD]
-  | link:#InfoDao-Cognitics[TBD]
-  | link:#SimBlocks-Cognitics[TBD]
+  | link:#Cognitics-Cognitics[NA]
+  | link:#Ecere-Cognitics[NA]
+  | link:#Hexagon-Cognitics[NA]
+  | link:#InfoDao-Cognitics[NA]
+  | link:#SimBlocks-Cognitics[NA]
   | link:#Steinbeis-Cognitics[pass with pilot contents]
 | *http://maps.ecere.com/ogcapi[Ecere]*
 
-  | link:#Cognitics-Ecere[TBD]
-  | link:#Ecere-Ecere[TBD]
-  | link:#Hexagon-Ecere[TBD]
-  | link:#InfoDao-Ecere[TBD]
-  | link:#SimBlocks-Ecere[TBD]
+  | link:#Cognitics-Ecere[NA]
+  | link:#Ecere-Ecere[NA]
+  | link:#Hexagon-Ecere[NA]
+  | link:#InfoDao-Ecere[NA]
+  | link:#SimBlocks-Ecere[NA]
   | link:#Steinbeis-Ecere[pass with San Diego contents]
 |  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
 
-  | link:#Cognitics-Ecere_Pilot[TBD]
-  | link:#Ecere-Ecere_Pilot[TBD]
-  | link:#Hexagon-Ecere_Pilot[TBD]
-  | link:#InfoDao-Ecere_Pilot[TBD]
-  | link:#SimBlocks-Ecere_Pilot[TBD]
+  | link:#Cognitics-Ecere_Pilot[NA]
+  | link:#Ecere-Ecere_Pilot[NA]
+  | link:#Hexagon-Ecere_Pilot[NA]
+  | link:#InfoDao-Ecere_Pilot[NA]
+  | link:#SimBlocks-Ecere_Pilot[NA]
   | link:#Steinbeis-Ecere_Pilot[pass with pilot contents]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[InfoDao]*
 
-  | link:#Cognitics-InfoDao[TBD]
-  | link:#Ecere-InfoDao[TBD]
-  | link:#Hexagon-InfoDao[TBD]
-  | link:#InfoDao-InfoDao[TBD]
-  | link:#SimBlocks-InfoDao[TBD]
+  | link:#Cognitics-InfoDao[NA]
+  | link:#Ecere-InfoDao[NA]
+  | link:#Hexagon-InfoDao[NA]
+  | link:#InfoDao-InfoDao[NA]
+  | link:#SimBlocks-InfoDao[NA]
   | link:#Steinbeis-InfoDao[not pass]
 | *http://helyxapache2.eastus.azurecontainer.io/[Helyx]*
 
-  | link:#Cognitics-Helyx[TBD]
-  | link:#Ecere-Helyx[TBD]
-  | link:#Hexagon-Helyx[TBD]
-  | link:#InfoDao-Helyx[TBD]
-  | link:#SimBlocks-Helyx[TBD]
+  | link:#Cognitics-Helyx[NA]
+  | link:#Ecere-Helyx[NA]
+  | link:#Hexagon-Helyx[NA]
+  | link:#InfoDao-Helyx[NA]
+  | link:#SimBlocks-Helyx[NA]
   | link:#Steinbeis-Helyx[pass with pilot and San Diego contents]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
 
-  | link:#Cognitics-Steinbeis_New[TBD]
-  | link:#Ecere-Steinbeis_New[TBD]
-  | link:#Hexagon-Steinbeis_New[TBD]
-  | link:#InfoDao-Steinbeis_New[TBD]
-  | link:#SimBlocks-Steinbeis_New[TBD]
+  | link:#Cognitics-Steinbeis_New[NA]
+  | link:#Ecere-Steinbeis_New[NA]
+  | link:#Hexagon-Steinbeis_New[NA]
+  | link:#InfoDao-Steinbeis_New[NA]
+  | link:#SimBlocks-Steinbeis_New[NA]
   | link:#Steinbeis-Steinbeis_New[pass with San Diego contents]
 | _(Pilot functions)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
-  | link:#Cognitics-Steinbeis_Existing[TBD]
-  | link:#Ecere-Steinbeis_Existing[TBD]
-  | link:#Hexagon-Steinbeis_Existing[TBD]
-  | link:#InfoDao-Steinbeis_Existing[TBD]
-  | link:#SimBlocks-Steinbeis_Existing[TBD]
+  | link:#Cognitics-Steinbeis_Existing[NA]
+  | link:#Ecere-Steinbeis_Existing[NA]
+  | link:#Hexagon-Steinbeis_Existing[NA]
+  | link:#InfoDao-Steinbeis_Existing[NA]
+  | link:#SimBlocks-Steinbeis_Existing[NA]
   | link:#Steinbeis-Steinbeis_Existing[pass with pilot contents]
 
-|===
-
-= TIE Functions
-
-[cols="5",width="90%",options="header"]
-|===
-| Function | Description | Client Action | Server Response | Success Criterion
-
-5+| *New Functions for the Sprint*
-
-| ?? 3D models & elevation data updates | (description) | (client action) | (server response) | (success criterion)
-| ?? Tiles API implicit tiling scheme (aka tile matrix set) | (description) | (client action) | (server response) | (success criterion)
-| ?? Chained/versioned CDB with changes/updates | (description) | (client action) | (server response) | (success criterion)
-| ?? Testing generated quantized terrain mesh in Cesium? | (description) | (client action) | (server response) | (success criterion)
-| ?? Query urban structure to capture moving sensors (Steinbeis servers & CesiumJS) | (description) | (client action) | (server response) | (success criterion)
-| ?? Uses CDB to 3D Tiles from CAE and Cesium (maybe) | (description) | (client action) | (server response) | (success criterion)
-
-5+| {nbsp}
-
-5+| *Functions from the Pilot*
-| *Function* | *Description* | *Client Action* | *Server Response* | *Success Criterion*
-
-| LandingPage | Request, receive, parse landing page | Form landing page request, parse response, display and/or act on it | Receive landing page request, response with accepted / requested format (f=json, html) | Client displays API "data" link and/or navigates to it
-| CollectionsInfo | Request, receive, parse array of 3dContainer json objects in Collections document | Follow "data" link in landing page and receive / parse / display Collections document | Receive URL dereference from client, return Collections document | Client displays in menu and/or map form the Collections document and constituent 3dContainers
-| 3dContainerInfo | Request, receive, parse a 3dContainer json document | Form 3dContainer request, parse response, display in client for user selection as menu and/or map | Receive request, form and return requested / acceptable format | Client displays and/or navigates to 3dContainer spatial extent, displays links to "contents" and "children"
-| 3dContentDistribution | Parse and resolve links in 3dContainer "content" array| Parse 3dContainer "content" array for user selection, then dereference selection and parse media returned by dereference | Return media referenced by the client with the media type specified in the link item. | Client displays content described and/or contained by the returned 2d / 3d media 
-| CollectionsBboxQuery  | Query published Collections by bbox extent | Client adds bbox parameter to Collections URL, sends GET request to server. | Server receives GET request from client, returns Collections document with collections array of only the highest level 3dContainers whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered Collections document.
-| 3dContainerBboxQuery  | Query published 3dContainers by bbox extent | Client adds bbox parameter to 3dContainer URL, sends GET request to server. | Server receives GET request from client, returns 3dContainer document with "children" array of only highest level 3dContainer children whose extent(s) are wholly within the requested bbox | Client forms and issues bbox query, receives and displays filtered 3dContainer document
-| *Function* | *Description* | *Client Action* | *Server Response* | *Success Criterion*
 |===
 
 = TIE Reports
