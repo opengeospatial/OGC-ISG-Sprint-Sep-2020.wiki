@@ -4,30 +4,9 @@ Meeting recordings have been uploaded to https://portal.ogc.org/index.php?m=proj
 
 === Sep. 24 Rehearsal Telecon
 
-* Please send a title + 1-sentence description of each presentation.
-* The telecon will be recorded.
-** If anybody wishes to avoid being included, please use the private chat feature to send any questions to Scott and Leonard.
+Link to https://transcripts.gotomeeting.com/#/s/aa26dffcc3b3274f7f93c33e77e6451258dc2d57273181eda8e2c921335cc8b4[GoToMeeting Recording].
 
-[cols="2",width="90%"]
-|===
-
-2+| Friday Demo Event Agenda
-| 12:30 | Introduction (Scott)
-| 12:45 | CAE
-| 12:55 | Cesium
-| 13:05 | Cognitics
-| 13:10 | Pause for Q&A
-| 13:20 | Helyx
-| 13:30 | Ecere
-| 13:40 | InfoDao
-| 13:50 | Pause for Q&A
-| 14:00 | Hexagon
-| 14:10 | Steinbeis
-| 14:20 | SimBlocks
-| 14:30 | Q&A and Wrap-Up
-| 15:00 | Adjourn
-
-|===
+Link to https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/ISG-Sprint-Demo-Event-Agenda[Demo Event Agenda].
 
 === Sep. 24 Daily Stand Up Telecon
 
