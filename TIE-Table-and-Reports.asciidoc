@@ -12,7 +12,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Cesium[NA]
   | link:#Hexagon-Cesium[NA]
   | link:#InfoDao-Cesium[NA]
-  | link:#SimBlocks-Cesium[NA]
+  | link:#SimBlocks-Cesium[pass with pilot contents]
   | link:#Steinbeis-Cesium[pass with pilot contents]
 | *http://cdb.cognitics.net:3000/[Cognitics]*
 
@@ -20,7 +20,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Cognitics[NA]
   | link:#Hexagon-Cognitics[NA]
   | link:#InfoDao-Cognitics[NA]
-  | link:#SimBlocks-Cognitics[NA]
+  | link:#SimBlocks-Cognitics[pass with pilot contents]
   | link:#Steinbeis-Cognitics[pass with pilot contents]
 | *http://maps.ecere.com/ogcapi[Ecere]*
 
@@ -28,7 +28,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Ecere[NA]
   | link:#Hexagon-Ecere[NA]
   | link:#InfoDao-Ecere[passing]
-  | link:#SimBlocks-Ecere[NA]
+  | link:#SimBlocks-Ecere[pass with San Diego contents]
   | link:#Steinbeis-Ecere[pass with San Diego contents]
 |  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
 
@@ -36,7 +36,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Ecere_Pilot[NA]
   | link:#Hexagon-Ecere_Pilot[NA]
   | link:#InfoDao-Ecere_Pilot[NA]
-  | link:#SimBlocks-Ecere_Pilot[NA]
+  | link:#SimBlocks-Ecere_Pilot[pass with pilot contents]
   | link:#Steinbeis-Ecere_Pilot[pass with pilot contents]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[PyGeoAPI-InfoDao]*
 
@@ -52,7 +52,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Helyx[NA]
   | link:#Hexagon-Helyx[NA]
   | link:#InfoDao-Helyx[NA]
-  | link:#SimBlocks-Helyx[NA]
+  | link:#SimBlocks-Helyx[pass with pilot and San Diego contents]
   | link:#Steinbeis-Helyx[pass with pilot and San Diego contents]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
 
@@ -68,7 +68,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Steinbeis_Existing[NA]
   | link:#Hexagon-Steinbeis_Existing[NA]
   | link:#InfoDao-Steinbeis_Existing[NA]
-  | link:#SimBlocks-Steinbeis_Existing[pass with pilot New York contents]
+  | link:#SimBlocks-Steinbeis_Existing[pass with pilot contents]
   | link:#Steinbeis-Steinbeis_Existing[pass with pilot contents]
 
 |===
