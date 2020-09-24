@@ -21,7 +21,7 @@ Interoperable Simulation and Gaming Sprint
 .. Abstract of 1-2 sentences of a high-level description of content (Translation allowed)
 .. Author, likely to be organizational name
 .. Keywords as comma separated string including OGC, Khronos, ISG-Sprint, GeoVolumes
-. Example (thanks Helyx):
+.. Example (thanks Helyx):
 [literal]
 OGC Interoperable Simulation and Gaming Sprint - Helyx  (Translation allowed)
 Abstract: This video describes the work undertaken in the OGC Interoperable Simulation and Gaming Sprint 21st-25th September by Helyx (Translation allowed)
