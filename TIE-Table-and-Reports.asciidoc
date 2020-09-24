@@ -60,7 +60,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Steinbeis_New[NA]
   | link:#Hexagon-Steinbeis_New[NA]
   | link:#InfoDao-Steinbeis_New[NA]
-  | link:#SimBlocks-Steinbeis_New[NA]
+  | link:#SimBlocks-Steinbeis_New[pass with San Diego contents]
   | link:#Steinbeis-Steinbeis_New[pass with San Diego contents]
 | _(Pilot functions)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
@@ -68,7 +68,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Ecere-Steinbeis_Existing[NA]
   | link:#Hexagon-Steinbeis_Existing[NA]
   | link:#InfoDao-Steinbeis_Existing[NA]
-  | link:#SimBlocks-Steinbeis_Existing[NA]
+  | link:#SimBlocks-Steinbeis_Existing[pass with pilot New York contents]
   | link:#Steinbeis-Steinbeis_Existing[pass with pilot contents]
 
 |===
