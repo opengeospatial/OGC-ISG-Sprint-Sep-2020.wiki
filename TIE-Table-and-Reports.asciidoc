@@ -46,7 +46,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#InfoDao-InfoDao[NA]
   | link:#SimBlocks-InfoDao[NA]
   | link:#Steinbeis-InfoDao[not pass]
-| *http://helyxapache2.eastus.azurecontainer.io/[Helyx]*
+| *http://helyxisg.eastus.azurecontainer.io[Helyx]*
 
   | link:#Cognitics-Helyx[NA]
   | link:#Ecere-Helyx[NA]
