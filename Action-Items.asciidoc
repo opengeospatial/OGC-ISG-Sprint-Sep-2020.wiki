@@ -1,5 +1,38 @@
 This page is to enter any cross-team action items. To help keep things from getting confused, we decided to move the Future Recommendations to a https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[separate page]. Please tag the individual assigned to each action.
 
+=== Sep. 24 Daily Stand Up Telecon
+
+* General Actions.
+** [Scott] Schedule for the remainder of the week:
+*** Thursday 09:30 EDT regular daily stand up telecon (https://www.google.com/url?q=https://defensewerx.zoom.us/j/94824671708?pwd%3DZVZPOWNrTVJ4UzBHVkg3ZVVtclg5QT09%26from%3Dmsft&sa=D&source=calendar&ust=1601286510150000&usg=AOvVaw2zqBoZGqaAlVgaXaOuZoXg[Zoom meeting]).
+*** Thursday 12:30 EDT Rehearsal telecon (https://www4.gotomeeting.com/join/422555453[Rehearsal G2M]).
+*** Friday 12:30 EDT Demo Event telecon (https://www4.gotomeeting.com/join/861562509[Demo Event G2M]).
+** [All] You won't need to follow the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Video-Guidelines#required[Video - Required section] for the Friday event (though we would like you to follow them for the required 90-second video to be delivered after this week).
+*** For Friday you can assume that you're wearing a technical hat. It's not intended to be anything near a polished, professional video production. Brief clips with rough edges would be fine.
+*** ... you may also use PowerPoint slides, plus any video clips from the Pilot (if you have any).
+** [All] Continue using the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions] to help identify content that would be suitable for the Sprint Report.
+** [All] Ask Scott if any help is needed filling out the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports[TIE Table].
+* Round Robin.
+** Steinbeis:
+*** .
+** SimBlocks:
+*** .
+** InfoDao:
+*** .
+** Hexagon:
+*** .
+** Helyx:
+*** .
+** Ecere:
+*** .
+** Cognitics:
+*** .
+** Cesium:
+*** .
+** CAE:
+*** .
+
+
 === Sep. 23 Daily Stand Up Telecon
 
 * General Actions.
