@@ -13,7 +13,7 @@ Here are the https://www4.gotomeeting.com/join/861562509[GoToMeeting link] and t
 |13:15 2+|Pause for Q&A
 |13:30 |Helyx |
 |13:40 |Ecere |
-|13:50 |InfoDao | Aggregated and Consumed CDB and 3D Tiles to create a common operating picture. Generated point cloud data to show more data fusion capabilities in new CDB
+|13:50 |InfoDao | Analyzing data in 3D Tiles + CDB datasets: Aggregated and Consumed CDB and 3D Tiles to create a common operating picture. Generated point cloud data to show more data fusion capabilities in new CDB
 |14:00 2+|Pause for Q&A
 |13:15 |Hexagon |
 |13:25 |Steinbeis |
