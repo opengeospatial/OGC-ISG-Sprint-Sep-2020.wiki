@@ -1,4 +1,6 @@
-This page is to enter any cross-team action items. To help keep things from getting confused, we decided to move the Future Recommendations to a https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[separate page]. Please tag the individual assigned to each action.
+This page is to enter any cross-team action items. To help keep things from getting confused, we decided to move the Future Recommendations to a https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[separate page].
+
+Meeting recordings have been uploaded to https://portal.ogc.org/index.php?m=projects&a=view&project_id=623&tab=2&artifact_id=95057[this Portal directory].
 
 === Sep. 24 Rehearsal Telecon
 
@@ -6,30 +8,26 @@ This page is to enter any cross-team action items. To help keep things from gett
 * The telecon will be recorded.
 ** If anybody wishes to avoid being included, please use the private chat feature to send any questions to Scott and Leonard.
 
-[cols="2",width="90%"]
+[cols="3",width="90%"]
 |===
 
-2+| Agenda
+2+| Friday Demo Event Agenda
 | 12:30 | Introduction (Scott)
 | 12:45 | CAE
 | 12:55 | Cesium
 | 13:05 | Cognitics
+| 13:10 | Pause for Q&A
+| 13:20 | Helyx
+| 13:30 | Ecere
+| 13:40 | InfoDao
+| 13:50 | Pause for Q&A
+| 14:00 | Hexagon
+| 14:10 | Steinbeis
+| 14:20 | SimBlocks
+| 14:30 | Q&A and Wrap-Up
+| 15:00 | Adjourn
 
 |===
-
-* Agenda.
-** Scott  (including Pilot).
-** CAE-Cesium-Cognitics.
-*** Followed by Q&A.
-** Helyx.
-*** Followed by Q&A.
-** Ecere-InfoDao.
-*** Followed by Q&A.
-** Hexagon.
-*** Followed by Q&A.
-** Steinbeis-SimBlocks.
-
-
 
 === Sep. 24 Daily Stand Up Telecon
 
