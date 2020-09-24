@@ -6,15 +6,18 @@
 |12:55 |Cesium |
 |13:05 |Cognitics |
 |13:15 2+|Pause for Q&A
-|13:25 |Helyx |
-|13:35 |Ecere |
-|13:45 |InfoDao |
-|13:55 2+|Pause for Q&A
-|13:05 |Hexagon |
-|13:15 |Steinbeis |
-|13:25 |SimBlocks |
-|13:35 2+|Additional Q&A
-|14:00 |Scott and Leonard |Wrap Up and Next Steps
+|13:30 |Helyx |
+|13:40 |Ecere |
+|13:50 |InfoDao |
+|14:00 2+|Pause for Q&A
+|13:15 |Hexagon |
+|13:25 |Steinbeis |
+|13:35 |SimBlocks |
+|13:45 2+|Additional Q&A
+|14:15 |Scott and Leonard |Wrap Up and Next Steps
 |14:30 2+|Adjourn
 |===
+
+Link to https://portal.ogc.org/files/?artifact_id=94059[Call for Participation].
+
 .
