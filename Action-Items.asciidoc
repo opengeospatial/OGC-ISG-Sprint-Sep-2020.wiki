@@ -8,7 +8,7 @@ Meeting recordings have been uploaded to https://portal.ogc.org/index.php?m=proj
 * The telecon will be recorded.
 ** If anybody wishes to avoid being included, please use the private chat feature to send any questions to Scott and Leonard.
 
-[cols="3",width="90%"]
+[cols="2",width="90%"]
 |===
 
 2+| Friday Demo Event Agenda
