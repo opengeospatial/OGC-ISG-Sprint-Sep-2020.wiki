@@ -16,23 +16,27 @@ This page is to enter any cross-team action items. To help keep things from gett
 ** [All] Ask Scott if any help is needed filling out the https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports[TIE Table].
 * Round Robin.
 ** Steinbeis:
-*** .
+*** Air Taxi model for video.
+*** CityGML updates propagate to 3D Tiles.
+*** Working on something similar for CDB (Issue #9).
 ** SimBlocks:
 *** .
 ** InfoDao:
-*** .
+*** Video is finished, will update intro info, Copenhagen data being consumed as 3D Tiles, need to make video file available.
 ** Hexagon:
 *** .
 ** Helyx:
 *** .
 ** Ecere:
-*** .
+*** Client improvements to show large San Diego dataset.
+*** Server side improvements.
+*** Working on updates with Steinbeis... maybe reuse API - Features - Transactions (carry over to next week's sprint if appropriate).
 ** Cognitics:
-*** .
+*** Good to go.
 ** Cesium:
-*** .
+*** Working on video.
 ** CAE:
-*** .
+*** Good to go.
 
 
 === Sep. 23 Daily Stand Up Telecon
