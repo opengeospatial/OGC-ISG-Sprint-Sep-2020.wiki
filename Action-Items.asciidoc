@@ -9,16 +9,16 @@ This page is to enter any cross-team action items. To help keep things from gett
 [cols="2",width="90%"]
 |===
 
-+2| Agenda
-| 1 | A
-| 2 | B
-| 3 | C
-| 4 | D
+2+| Agenda
+| 12:30 | Introduction (Scott)
+| 12:45 | CAE
+| 12:55 | Cesium
+| 13:05 | Cognitics
 
 |===
 
 * Agenda.
-** Scott Intro (including Pilot).
+** Scott  (including Pilot).
 ** CAE-Cesium-Cognitics.
 *** Followed by Q&A.
 ** Helyx.
