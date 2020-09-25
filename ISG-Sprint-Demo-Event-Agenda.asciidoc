@@ -10,15 +10,15 @@ Here are the https://www4.gotomeeting.com/join/861562509[GoToMeeting link] and t
 |12:45 |CAE |CDB Translated to 3D Tiles and glTF: CAE converted CDB to 3D Tiles and glTF data to determine potential data loss and rendering implementation artifacts.
 |12:55 |Cesium |CDB to 3D Tiles Converter.
 |13:05 |Cognitics |GeoVolumes for data management in Dragonfly Global Situational Awareness
-|13:15 2+|Pause for Q&A
+|13:15 2+|Pause for Q&A ======================
 |13:25 |Helyx |CDB-to-3D-Tiles and Alternate Distributions.
 |13:35 |Ecere |3D models and elevation data updates.
 |13:45 |InfoDao | Analyzing data in 3D Tiles + CDB datasets: Aggregated and Consumed CDB and 3D Tiles to create a common operating picture. Generated point cloud data to show more data fusion capabilities in new CDB.
-|13:55 2+|Pause for Q&A.
+|13:55 2+|Pause for Q&A ======================
 |14:05 |Hexagon |
 |14:15 |Steinbeis |GeoVolumes API Server extending Pilot results and preliminary examination of model update capabilities.
 |14:25 |SimBlocks |One World SDK for Unity.
-|14:35 2+|Additional Q&A.
+|14:35 2+|Final Q&A ======================
 |14:50 |Scott and Leonard |Wrap Up and Next Steps
 |15:00 2+|Adjourn
 |===
