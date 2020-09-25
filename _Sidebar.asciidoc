@@ -1,6 +1,7 @@
 ==== Handy Links
 
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/ISG-Sprint-Demo-Event-Agenda[Demo Event Agenda].
+* https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Presentation-Links[Presentation Links].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Sprint-Questions[Sprint Questions].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Future-Recommendations[Future Recommendations].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/TIE-Table-and-Reports[TIE Table and Reports].
