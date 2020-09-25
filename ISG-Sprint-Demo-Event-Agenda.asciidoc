@@ -9,7 +9,7 @@ Here are the https://www4.gotomeeting.com/join/861562509[GoToMeeting link] and t
 |12:30 |Scott Serich & Leonard Daly |Introduction
 |12:45 |CAE |CDB Translated to 3D Tiles and glTF: CAE converted CDB to 3D Tiles and glTF data to determine potential data loss and rendering implementation artifacts.
 |12:55 |Cesium |
-|13:05 |Cognitics |
+|13:05 |Cognitics |Dragonfly Global Situational Awareness App
 |13:15 2+|Pause for Q&A
 |13:30 |Helyx |
 |13:40 |Ecere |
