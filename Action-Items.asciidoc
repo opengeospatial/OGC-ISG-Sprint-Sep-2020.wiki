@@ -2,6 +2,12 @@ This page is to enter any cross-team action items. To help keep things from gett
 
 Meeting recordings have been uploaded to https://portal.ogc.org/index.php?m=projects&a=view&project_id=623&tab=2&artifact_id=95057[this Portal directory].
 
+=== Sep. 25 Daily Stand Up Telecon
+
+* Anybody wishing to do another rehearsal of their demo presentation, let Scott know.
+* Scott will drive the presentations for Cognitics, Helyx, and InfoDao.
+** Joshua - please provide your updated video in Slack.
+
 === Sep. 24 Rehearsal Telecon
 
 Link to https://transcripts.gotomeeting.com/#/s/aa26dffcc3b3274f7f93c33e77e6451258dc2d57273181eda8e2c921335cc8b4[GoToMeeting Recording].
