@@ -6,10 +6,10 @@
 ** https://portal.ogc.org/files/?artifact_id=94029[API – GeoVolumes Spec].
 ** https://portal.ogc.org/files/?artifact_id=94030[Pilot Executive Summary].
 ** https://portal.ogc.org/files/?artifact_id=94028[Pilot Experiences].
-* https://www.youtube.com/user/ogcvideo/playlists[OGC YouTube Channel].
 * https://www.ogc.org/projects/initiatives/3dt[Pilot page].
 * https://www.youtube.com/playlist?list=PLQsQNjNIDU84-8pPkJvWSxnR0pizjU4tP[Pilot videos].
 * https://portal.ogc.org/files/?artifact_id=94059#PreviousWork[Previous Work].
+* https://www.youtube.com/user/ogcvideo/playlists[OGC YouTube Channel].
 
 .
 
