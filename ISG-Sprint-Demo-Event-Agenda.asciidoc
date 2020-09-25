@@ -6,7 +6,7 @@ Here are the https://www4.gotomeeting.com/join/861562509[GoToMeeting link] and t
 [cols="1,3,8a",options="header",]
 |===
 |*Time* |*Lead* |*Topic and Notes*
-|12:30 |Scott Serich & Leonard Daly |Introduction
+|12:30 |Scott Serich & Leonard Daly |Welcome and Introduction of Invited Guests
 |12:45 |CAE |CDB Translated to 3D Tiles and glTF: CAE converted CDB to 3D Tiles and glTF data to determine potential data loss and rendering implementation artifacts.
 |12:55 |Cesium |
 |13:05 |Cognitics |Dragonfly Global Situational Awareness App
