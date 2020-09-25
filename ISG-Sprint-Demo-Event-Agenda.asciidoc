@@ -1,6 +1,7 @@
 Here are the https://www4.gotomeeting.com/join/861562509[GoToMeeting link] and the https://portal.ogc.org/index.php?m=calendar&a=view&&event_id=68602[Portal event] (for dial-in phone numbers).
 
 If you want to call in using your telephone:
+
 * US: +1 (646) 749-3129.
 * Access Code: 861-562-509  Audio PIN will be displayed upon joining the web session.
 
