@@ -16,7 +16,7 @@ Here are the https://www4.gotomeeting.com/join/861562509[GoToMeeting link] and t
 |13:50 |InfoDao | Analyzing data in 3D Tiles + CDB datasets: Aggregated and Consumed CDB and 3D Tiles to create a common operating picture. Generated point cloud data to show more data fusion capabilities in new CDB.
 |14:00 2+|Pause for Q&A.
 |13:15 |Hexagon |
-|13:25 |Steinbeis |
+|13:25 |Steinbeis |GeoVolumes API Server extending Pilot results and preliminary examination of model update capabilities.
 |13:35 |SimBlocks |One World SDK for Unity.
 |13:45 2+|Additional Q&A.
 |14:15 |Scott and Leonard |Wrap Up and Next Steps
