@@ -1,5 +1,6 @@
 == Links from the presentation
 
+* https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/tree/master/Demo%20Rehearsal%20and%20Event[Participant presentation decks].
 * https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/ISG-Sprint-Demo-Event-Agenda[Demo Event Agenda].
 * https://portal.ogc.org/files/?artifact_id=94059[Sprint Call for Participation].
 * Pilot work products.
