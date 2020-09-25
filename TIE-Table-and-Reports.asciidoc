@@ -248,42 +248,73 @@ anchor:InfoDao-Steinbeis_Existing[]
 anchor:SimBlocks-Cesium[]
 
 .*SimBlocks-Cesium*
-20.09.21:: TBD
+20.09.24::  
+* Able to communicate with the server to extract the b3dm files
+* Working:
+** https://3d.hypotheticalhorse.com/collections/NewYorkBuildings/3dtiles/
+
 
 anchor:SimBlocks-Cognitics[]
 
 .*SimBlocks-Cognitics*
-20.09.21:: TBD
+20.09.24::  
+* Able to communicate with the server to extract the b3dm files
+* Working:
+** http://cdb.cognitics.net:3000/collections/NewYorkBuildings/3DTiles/
 
 anchor:SimBlocks-Ecere[]
 
 .*SimBlocks-Ecere*
-20.09.21:: TBD
+20.09.24::  
+* Working:
+** http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Buildings/3DTiles/tileset.json
+** http://maps.ecere.com/ogcapi/collections/SanDiegoCDB:Trees/3DTiles/tileset.json
+* Issues:
+** Conformance and Api are Unsupported
+** Uri json values contain strings referencing b3dm files. In this case, the Uri values are relative to the domain. For all other servers, the Uri value is relative to the current page Url.
 
 anchor:SimBlocks-Ecere_Pilot[]
 
 .*SimBlocks-Ecere_Pilot*
-20.09.21:: TBD
+20.09.24::  
+* Able to communicate with the server to extract the b3dm files
+* Working:
+** https://maps.ecere.com/3DAPI/collections/NewYork/3DTiles/
+
 
 anchor:SimBlocks-Helyx[]
 
 .*SimBlocks-Helyx*
-20.09.21:: TBD
+20.09.24::  
+* Able to communicate with the server to extract the b3dm files
+* Working:
+** http://helyxapache2.eastus.azurecontainer.io/collections/NewYork/NewYork-buildings/3dTiles/
+* Issues
+** Api is Unsupported
 
 anchor:Simblocks-InfoDao[]
 
 .*SimBlocks-InfoDao*
-20.09.21:: TBD
+20.09.24::
 
 anchor:SimBlocks-Steinbeis_New[]
 
 .*SimBlocks-Steinbeis New*
-20.09.21:: TBD
+20.09.24::
+* Able to communicate with the server to extract the b3dm files
+* Working:
+** https://steinbeis-3dps.eu/3DGeoVolumes/collections/California/SanDiego3DModelsWithTextures/3dtiles/
 
 anchor:SimBlocks-Steinbeis_Existing[]
 
 .*SimBlocks-Steinbeis Existing*
-20.09.21:: TBD
+20.09.24::
+* Able to communicate with the server to extract the b3dm files
+* Working:
+** http://steinbeis-3dps.eu:8080/3DContainerTile/collections/NewYork/3DTiles/
+
+
+
 
 == *Steinbeis*
 
