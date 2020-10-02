@@ -4,7 +4,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
 [cols="7",width="90%",options="header"]
 |===
-| Service\Client | *Cognitics* | *Ecere* | *Hexagon (stretch)* | *InfoDao* | *SimBlocks* | *Steinbeis*
+| Service\Client | *Cognitics* | *Ecere* | *Hexagon* | *InfoDao* | *SimBlocks* | *Steinbeis*
 
 | *https://3d.hypotheticalhorse.com/[Cesium]*
 
@@ -26,7 +26,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
   | link:#Cognitics-Ecere[NA]
   | link:#Ecere-Ecere[NA]
-  | link:#Hexagon-Ecere[NA]
+  | link:#Hexagon-Ecere[pass with San Diego contents]
   | link:#InfoDao-Ecere[passing]
   | link:#SimBlocks-Ecere[pass with San Diego contents]
   | link:#Steinbeis-Ecere[pass with San Diego contents]
@@ -50,7 +50,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
   | link:#Cognitics-Helyx[NA]
   | link:#Ecere-Helyx[NA]
-  | link:#Hexagon-Helyx[NA]
+  | link:#Hexagon-Helyx[pass with pilot and San Diego contents]
   | link:#InfoDao-Helyx[NA]
   | link:#SimBlocks-Helyx[pass with pilot and San Diego contents]
   | link:#Steinbeis-Helyx[pass with pilot and San Diego contents]
