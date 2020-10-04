@@ -206,42 +206,57 @@ anchor:Hexagon-Steinbeis_Existing[]
 anchor:InfoDao-Cesium[]
 
 .*InfoDao-Cesium*
-20.09.21:: TBD
+20.09.21:: 
+* Passing New York 
+** https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/cesiumNewYorkPassing.png
 
 anchor:InfoDao-Cognitics[]
 
 .*InfoDao-Cognitics*
-20.09.21:: TBD
+20.09.21:: N/A
 
 anchor:InfoDao-Ecere[]
 
 .*InfoDao-Ecere*
-20.09.21:: Passing, able to display and localize the 3D Tiles Properly
+20.09.21:: 
+* Passing, able to display and localize the 3D Tiles Properly
+** https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/ecereSanDiegoPassing.png
 
 anchor:InfoDao-Ecere_Pilot[]
 
 .*InfoDao-Ecere_Pilot*
-20.09.21:: TBD
+20.09.21:: 
+* Passing, able to display and localize the 3D Tiles Properly
+** https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/ecereNewYorkPassing.png
 
 anchor:InfoDao-Helyx[]
 
 .*InfoDao-Helyx*
-20.09.21:: TBD
+20.09.21:: 
+* Passing, able to display and localize the 3D Tiles Properly
+** New York: https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/helyxNewYorkPassing.png
+** San Diego: https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/helyxSanDiegoPassing.png
+
 
 anchor:InfoDao-InfoDao[]
 
 .*InfoDao-InfoDao*
-20.09.21:: TBD
+20.09.21:: 
+* Serving CDB using STAC, no GeoVolumes implementation in PyGeoAPI yet
 
 anchor:InfoDao-Steinbeis_New[]
 
 .*InfoDao-Steinbeis New*
-20.09.21:: TBD
+20.09.21:: 
+* Passing, able to display and localize the 3D Tiles Properly
+** https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/steinbeisSanDiegoPassing.png
 
 anchor:InfoDao-Steinbeis_Existing[]
 
 .*InfoDao-Steinbeis Existing*
-20.09.21:: TBD
+20.09.21:: 
+* Passing, able to display and localize the 3D Tiles Properly
+** New York: https://raw.githubusercontent.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/master/Sprint%20Report/images/InfoDao/steinbeisNewYorkPassing.png
 
 == *SimBlocks*
 
