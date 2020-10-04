@@ -11,7 +11,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Cesium[NA]
   | link:#Ecere-Cesium[NA]
   | link:#Hexagon-Cesium[NA]
-  | link:#InfoDao-Cesium[NA]
+  | link:#InfoDao-Cesium[pass with pilot contents]
   | link:#SimBlocks-Cesium[pass with pilot contents]
   | link:#Steinbeis-Cesium[pass with pilot contents]
 | *http://cdb.cognitics.net:3000/[Cognitics]*
@@ -27,7 +27,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Ecere[NA]
   | link:#Ecere-Ecere[NA]
   | link:#Hexagon-Ecere[pass with San Diego contents]
-  | link:#InfoDao-Ecere[passing]
+  | link:#InfoDao-Ecere[pass with San Diego contents]
   | link:#SimBlocks-Ecere[pass with San Diego contents]
   | link:#Steinbeis-Ecere[pass with San Diego contents]
 |  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
@@ -35,7 +35,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Ecere_Pilot[NA]
   | link:#Ecere-Ecere_Pilot[NA]
   | link:#Hexagon-Ecere_Pilot[NA]
-  | link:#InfoDao-Ecere_Pilot[NA]
+  | link:#InfoDao-Ecere_Pilot[pass with pilot contents]
   | link:#SimBlocks-Ecere_Pilot[pass with pilot contents]
   | link:#Steinbeis-Ecere_Pilot[pass with pilot contents]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[PyGeoAPI-InfoDao]*
@@ -43,7 +43,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-InfoDao[NA]
   | link:#Ecere-InfoDao[NA]
   | link:#Hexagon-InfoDao[NA]
-  | link:#InfoDao-InfoDao[NA]
+  | link:#InfoDao-InfoDao[using CDB server]
   | link:#SimBlocks-InfoDao[NA]
   | link:#Steinbeis-InfoDao[not pass]
 | *http://helyxisg.eastus.azurecontainer.io[Helyx]*
@@ -51,7 +51,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Helyx[NA]
   | link:#Ecere-Helyx[NA]
   | link:#Hexagon-Helyx[pass with pilot and San Diego contents]
-  | link:#InfoDao-Helyx[NA]
+  | link:#InfoDao-Helyx[pass with pilot and San Diego contents]
   | link:#SimBlocks-Helyx[pass with pilot and San Diego contents]
   | link:#Steinbeis-Helyx[pass with pilot and San Diego contents]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
@@ -59,7 +59,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Steinbeis_New[NA]
   | link:#Ecere-Steinbeis_New[NA]
   | link:#Hexagon-Steinbeis_New[NA]
-  | link:#InfoDao-Steinbeis_New[NA]
+  | link:#InfoDao-Steinbeis_New[pass with San Diego contents]
   | link:#SimBlocks-Steinbeis_New[pass with San Diego contents]
   | link:#Steinbeis-Steinbeis_New[pass with San Diego contents]
 | _(Pilot functions)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
@@ -67,7 +67,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
   | link:#Cognitics-Steinbeis_Existing[NA]
   | link:#Ecere-Steinbeis_Existing[NA]
   | link:#Hexagon-Steinbeis_Existing[NA]
-  | link:#InfoDao-Steinbeis_Existing[NA]
+  | link:#InfoDao-Steinbeis_Existing[pass with pilot contents]
   | link:#SimBlocks-Steinbeis_Existing[pass with pilot contents]
   | link:#Steinbeis-Steinbeis_Existing[pass with pilot contents]
 
