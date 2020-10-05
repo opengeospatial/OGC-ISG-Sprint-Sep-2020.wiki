@@ -24,7 +24,7 @@ dataset to create a single coherent OGC 3DTiles tileset.
 
 == Architecture / Wiring Diagram
 
-
+image::https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/blob/master/Sprint%20Report/images/HexagonCommunicationDiagram.png[communicationDiagram]
 
 == Sequence Diagram
 
