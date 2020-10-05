@@ -28,7 +28,7 @@ Abstract: This video describes the work undertaken in the OGC Interoperable Simu
 Author: Helyx SIS Ltd.
 Keywords: OGC, Khronos, ISG-Sprint, GeoVolumes, helyx, i3s, 3dTiles, CDB
 
-Once a final recording has been made ready for inclusion in the OGC YouTube Sprint playlist, you should upload it to the *_public_* Portal directory https://portal.ogc.org/index.php?m=projects&a=view&project_id=623&tab=2&artifact_id=95102[Videos for upload to public YouTube channel] .
+Once a final recording has been made ready for inclusion in the OGC YouTube Sprint playlist, you should upload it to the *_public_* Portal directory https://portal.ogc.org/index.php?m=projects&a=view&project_id=623&tab=2&artifact_id=95102[Videos for upload to public YouTube channel] . You can include the metadata in the *_Description_* field if you want (or email it to Scott separately).
 
 Here's the https://portal.ogc.org/index.php?m=projects&a=view&project_id=623&tab=2&artifact_id=95057[Temporary parking for draft versions of large video recordings] (those not yet ready for upload to YouTube).
 
