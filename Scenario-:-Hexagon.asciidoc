@@ -2,8 +2,28 @@ Hexagon's scenario and plans going into the Sprint
 
 == Scenario Summary Description
 
+Hexagon investigates how model and terrain updates, originating from a CDB data
+store and delivered as glTF or elevation, are integrated with background elevation and OGC 3D Tiles
+into the client environment.
+
+For a large data set, all the meshes from the CDB data store are converted to an OGC 3DTiles tileset.
+Displaying the resulting pre-processed OGC 3DTiles offers performance and visual quality advantages over reading the
+CDB data store directly. The increased efficiency is due to a better tiling scheme and mesh simplification.
+
+The question of generating tiles on the fly from the CDB data store is explored but the implementation could not
+be finished in time for the sprint.
+
+OGC 3DTiles can be automatically adapted to elevation updates, whether they come from a CDB data store or another source.
+This is achieved through a proxy service that reads B3DM files and
+adjusts the height of the vertices before forwarding them to the client. The possibility to do this at render time,
+on the client, using GPU evaluated expressions is also explored.
+
+Using GPU evaluated expressions, deletions/updates/additions in the CDB data store are handled by pushing down
+background OGC 3DTiles. The old and new models integrate seamlessly and there is no need to reprocess the entire
+dataset to create a single coherent OGC 3DTiles tileset.
 
 == Architecture / Wiring Diagram
+
 
 
 == Sequence Diagram
