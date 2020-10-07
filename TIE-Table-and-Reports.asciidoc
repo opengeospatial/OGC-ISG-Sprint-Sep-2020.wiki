@@ -202,7 +202,7 @@ anchor:Hexagon-InfoDao[]
 anchor:Hexagon-Steinbeis_New[]
 
 .*Hexagon-Steinbeis New*
-20.10.06:: problem with absolute references in tileset.json files (expected relative) which might be a problem in the Hexagon client.
+20.10.06:: Problem with absolute references in tileset.json files (expected relative) which might be a problem in the Hexagon client.
 
 anchor:Hexagon-Steinbeis_Existing[]
 
@@ -335,9 +335,6 @@ anchor:SimBlocks-Steinbeis_Existing[]
 * Able to communicate with the server to extract the b3dm files
 * Working:
 ** http://steinbeis-3dps.eu:8080/3DContainerTile/collections/NewYork/3DTiles/
-
-
-
 
 == *Steinbeis*
 
