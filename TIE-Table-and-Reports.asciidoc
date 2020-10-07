@@ -164,7 +164,9 @@ anchor:Ecere-Steinbeis_Existing[]
 anchor:Hexagon-Cesium[]
 
 .*Hexagon-Cesium*
-20.10.06:: New York : good.
+20.10.06::
+
+New York : good.
 
 Sidney: The glTF data is missing a primitive Type which in this case would be “triangles”. This might be a problem on both sides as “triangles” is generally the default. But in the glTF 2.0 spec, this parameter is not shown as being optional:
 
