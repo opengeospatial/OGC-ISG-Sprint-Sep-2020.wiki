@@ -10,7 +10,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
   | link:#Cognitics-Cesium[NA]
   | link:#Ecere-Cesium[NA]
-  | link:#Hexagon-Cesium[NA]
+  | link:#Hexagon-Cesium[pass (+ fdbk)]
   | link:#InfoDao-Cesium[pass with pilot contents]
   | link:#SimBlocks-Cesium[pass with pilot contents]
   | link:#Steinbeis-Cesium[pass with pilot contents]
@@ -18,7 +18,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
   | link:#Cognitics-Cognitics[NA]
   | link:#Ecere-Cognitics[NA]
-  | link:#Hexagon-Cognitics[NA]
+  | link:#Hexagon-Cognitics[pass with pilot contents]
   | link:#InfoDao-Cognitics[NA]
   | link:#SimBlocks-Cognitics[pass with pilot contents]
   | link:#Steinbeis-Cognitics[pass with pilot contents]
@@ -42,7 +42,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
   | link:#Cognitics-InfoDao[NA]
   | link:#Ecere-InfoDao[NA]
-  | link:#Hexagon-InfoDao[NA]
+  | link:#Hexagon-InfoDao[pass]
   | link:#InfoDao-InfoDao[using CDB server]
   | link:#SimBlocks-InfoDao[NA]
   | link:#Steinbeis-InfoDao[not pass]
@@ -58,7 +58,7 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 
   | link:#Cognitics-Steinbeis_New[NA]
   | link:#Ecere-Steinbeis_New[NA]
-  | link:#Hexagon-Steinbeis_New[NA]
+  | link:#Hexagon-Steinbeis_New[pass (+ fdbk)]
   | link:#InfoDao-Steinbeis_New[pass with San Diego contents]
   | link:#SimBlocks-Steinbeis_New[pass with San Diego contents]
   | link:#Steinbeis-Steinbeis_New[pass with San Diego contents]
@@ -164,7 +164,15 @@ anchor:Ecere-Steinbeis_Existing[]
 anchor:Hexagon-Cesium[]
 
 .*Hexagon-Cesium*
-20.09.21:: TBD
+20.10.06:: New York : good.
+
+Sidney: The glTF data is missing a primitive Type which in this case would be “triangles”. This might be a problem on both sides as “triangles” is generally the default. But in the glTF 2.0 spec, this parameter is not shown as being optional:
+
+“Each mesh primitive has a rendering mode, which is a constant indicating whether it should be rendered as POINTS, LINES, or TRIANGLES."
+
+Waratah Station: stuck at decoding the tileset.json.
+
+Note: the problems are with the 3DTiles tilesets, not with the GeoVolumes API.
 
 anchor:Hexagon-Cognitics[]
 
@@ -194,7 +202,7 @@ anchor:Hexagon-InfoDao[]
 anchor:Hexagon-Steinbeis_New[]
 
 .*Hexagon-Steinbeis New*
-20.09.21:: TBD
+20.10.06:: problem with absolute references in tileset.json files (expected relative) which might be a problem in the Hexagon client.
 
 anchor:Hexagon-Steinbeis_Existing[]
 
