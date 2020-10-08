@@ -2,70 +2,54 @@
 
 The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[Server Links] wiki page was used to initially populate the services, so these may need to be updated. Also here's the https://github.com/opengeospatial/3D-Data-Container-Tile-API-Pilot/wiki/TIE-Table-and-Reports[Pilot TIE Table].
 
-[cols="7",width="90%",options="header"]
+[cols="5",width="90%",options="header"]
 |===
-| Service\Client | *Cognitics* | *Ecere* | *Hexagon* | *InfoDao* | *SimBlocks* | *Steinbeis*
+| Service\Client | *Hexagon* | *InfoDao* | *SimBlocks* | *Steinbeis*
 
 | *https://3d.hypotheticalhorse.com/[Cesium]*
 
-  | link:#Cognitics-Cesium[NA]
-  | link:#Ecere-Cesium[NA]
   | link:#Hexagon-Cesium[pass (+ fdbk)]
   | link:#InfoDao-Cesium[pass with pilot contents]
   | link:#SimBlocks-Cesium[pass with pilot contents]
   | link:#Steinbeis-Cesium[pass with pilot contents]
 | *http://cdb.cognitics.net:3000/[Cognitics]*
 
-  | link:#Cognitics-Cognitics[NA]
-  | link:#Ecere-Cognitics[NA]
   | link:#Hexagon-Cognitics[pass with pilot contents]
   | link:#InfoDao-Cognitics[NA]
   | link:#SimBlocks-Cognitics[pass with pilot contents]
   | link:#Steinbeis-Cognitics[pass with pilot contents]
 | *http://maps.ecere.com/ogcapi[Ecere]*
 
-  | link:#Cognitics-Ecere[NA]
-  | link:#Ecere-Ecere[NA]
   | link:#Hexagon-Ecere[pass with San Diego contents]
   | link:#InfoDao-Ecere[pass with San Diego contents]
   | link:#SimBlocks-Ecere[pass with San Diego contents]
   | link:#Steinbeis-Ecere[pass with San Diego contents]
 |  _(Pilot functions)_ *https://maps.ecere.com/3DAPI/[Ecere]*
 
-  | link:#Cognitics-Ecere_Pilot[NA]
-  | link:#Ecere-Ecere_Pilot[NA]
   | link:#Hexagon-Ecere_Pilot[pass with pilot contents]
   | link:#InfoDao-Ecere_Pilot[pass with pilot contents]
   | link:#SimBlocks-Ecere_Pilot[pass with pilot contents]
   | link:#Steinbeis-Ecere_Pilot[pass with pilot contents]
 | *http://pygeoapi.isg-sprint-hub.infodaollc.com/stac/[PyGeoAPI-InfoDao]*
 
-  | link:#Cognitics-InfoDao[NA]
-  | link:#Ecere-InfoDao[NA]
   | link:#Hexagon-InfoDao[pass]
   | link:#InfoDao-InfoDao[using CDB server]
   | link:#SimBlocks-InfoDao[NA]
   | link:#Steinbeis-InfoDao[not pass]
 | *http://helyxisg.eastus.azurecontainer.io[Helyx]*
 
-  | link:#Cognitics-Helyx[NA]
-  | link:#Ecere-Helyx[NA]
   | link:#Hexagon-Helyx[pass with pilot and San Diego contents]
   | link:#InfoDao-Helyx[pass with pilot and San Diego contents]
   | link:#SimBlocks-Helyx[pass with pilot and San Diego contents]
   | link:#Steinbeis-Helyx[pass with pilot and San Diego contents]
 | *https://steinbeis-3dps.eu/3DGeoVolumes[Steinbeis New]*
 
-  | link:#Cognitics-Steinbeis_New[NA]
-  | link:#Ecere-Steinbeis_New[NA]
   | link:#Hexagon-Steinbeis_New[pass (+ fdbk)]
   | link:#InfoDao-Steinbeis_New[pass with San Diego contents]
   | link:#SimBlocks-Steinbeis_New[pass with San Diego contents]
   | link:#Steinbeis-Steinbeis_New[pass with San Diego contents]
 | _(Pilot functions)_ *http://steinbeis-3dps.eu:8080/3DContainerTile/[Steinbeis Existing]*
 
-  | link:#Cognitics-Steinbeis_Existing[NA]
-  | link:#Ecere-Steinbeis_Existing[NA]
   | link:#Hexagon-Steinbeis_Existing[pass with pilot contents]
   | link:#InfoDao-Steinbeis_Existing[pass with pilot contents]
   | link:#SimBlocks-Steinbeis_Existing[pass with pilot contents]
@@ -74,90 +58,6 @@ The https://github.com/opengeospatial/OGC-ISG-Sprint-Sep-2020/wiki/Server-Links[
 |===
 
 = TIE Reports
-
-== *Cognitics*
-
-anchor:Cognitics-Cesium[]
-
-.*Cognitics-Cesium*
-20.09.21:: TBD
-
-anchor:Cognitics-Cognitics[]
-
-.*Cognitics-Cognitics*
-20.09.21:: TBD
-
-anchor:Cognitics-Ecere[]
-
-.*Cognitics-Ecere*
-20.09.21:: TBD
-
-anchor:Cognitics-Ecere_Pilot[]
-
-.*Cognitics-Ecere_Pilot*
-20.09.21:: TBD
-
-anchor:Cognitics-Helyx[]
-
-.*Cognitics-Helyx*
-20.09.21:: TBD
-
-anchor:Cognitics-InfoDao[]
-
-.*Cognitics-InfoDao*
-20.09.21:: TBD
-
-anchor:Cognitics-Steinbeis_New[]
-
-.*Cognitics-Steinbeis New*
-20.09.21:: TBD
-
-anchor:Cognitics-Steinbeis_Existing[]
-
-.*Cognitics-Steinbeis Existing*
-20.09.21:: TBD
-
-== *Ecere*
-
-anchor:Ecere-Cesium[]
-
-.*Ecere-Cesium*
-20.09.21:: TBD
-
-anchor:Ecere-Cognitics[]
-
-.*Ecere-Cognitics*
-20.09.21:: TBD
-
-anchor:Ecere-Ecere[]
-
-.*Ecere-Ecere*
-20.09.21:: TBD
-
-anchor:Ecere-Ecere_Pilot[]
-
-.*Ecere-Ecere_Pilot*
-20.09.21:: TBD
-
-anchor:Ecere-Helyx[]
-
-.*Ecere-Helyx*
-20.09.21:: TBD
-
-anchor:Ecere-InfoDao[]
-
-.*Ecere-InfoDao*
-20.09.21:: TBD
-
-anchor:Ecere-Steinbeis_New[]
-
-.*Ecere-Steinbeis New*
-20.09.21:: TBD
-
-anchor:Ecere-Steinbeis_Existing[]
-
-.*Ecere-Steinbeis Existing*
-20.09.21:: TBD
 
 == *Hexagon*
 
